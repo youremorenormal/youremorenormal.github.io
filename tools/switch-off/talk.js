@@ -36,21 +36,21 @@ selfcritic: { name: 'being hard on yourself', ch: 6, page: 'why-am-i-so-hard-on-
 crying: { name: 'crying', ch: 7, page: 'why-does-a-small-thing-make-me-cry',
   w: ['cry:3','crying:3','cried:3','cries:3','tears:3','tearful:3','teary:3','sob:3','sobbing:3','weep:3','weeping:3','bawl:3','in tears:3','burst into tears:4','i broke down:4','broke down crying:4','broke down in tears:4','break down:2','breakdown:2','meltdown:2','well up:3','welled up:3','choked up:3','lump in my throat:3','over nothing:3','over something small:3','over something so small:4','small thing:2','tiny thing:2','silly thing:2','little thing:2','over a song:3','over an advert:3','cry easily:4','emotional:2','too sensitive:3','so sensitive:3','oversensitive:3','sensitive:2','can\'t stop crying:4','cant stop crying:4','crying at night:4','cry myself to sleep:4','ugly cry:3','waterworks:3','tearing up:3','crybaby:3','cry baby:3','criying:3','cyring:3','cryed:3']},
 imposter: { name: 'feeling like a fraud', ch: 8, page: 'why-do-i-feel-like-a-fraud-at-work',
-  w: ['oxford:3','cambridge:3','let me in:4','they let me in:5','mistake they:3','fraud:4','imposter:4','impostor:4','imposter syndrome:4','fake:2','faking it:4','faking:3','found out:1','get found out:4','be found out:4','they\'ll realise:4','theyll realise:4','they\'ll realize:4','they\'ll find out:4','theyll find out:4','don\'t deserve:3','dont deserve:3','don\'t belong:3','dont belong:3','not qualified:3','underqualified:3','under qualified:3','out of my depth:4','in over my head:3','luck:2','got lucky:4','just lucky:4','fluke:3','not as good as they think:4','not as smart as they think:4','hired by mistake:4','by mistake:2','everyone will see:3','winging it:3','wing it:2','no idea what i\'m doing:4','no idea what im doing:4','don\'t know what i\'m doing:4','dont know what im doing:4','pretending:3','impersonat:2','new role:2','new job:2','promotion:2','got promoted:3','first job:2','phd:2','deserve to be here:3','impostor syndrome:4','imposer:3','imposster:3','fraudulent:2']},
+  w: ['fraud at work:6','they think im good:5','they think i\'m good:5','oxford:3','cambridge:3','let me in:4','they let me in:5','mistake they:3','fraud:5','imposter:4','impostor:4','imposter syndrome:4','fake:2','faking it:4','faking:3','found out:1','get found out:4','be found out:4','they\'ll realise:4','theyll realise:4','they\'ll realize:4','they\'ll find out:4','theyll find out:4','don\'t deserve:3','dont deserve:3','don\'t belong:3','dont belong:3','not qualified:3','underqualified:3','under qualified:3','out of my depth:4','in over my head:3','luck:2','got lucky:4','just lucky:4','fluke:3','not as good as they think:4','not as smart as they think:4','hired by mistake:4','by mistake:2','everyone will see:3','winging it:3','wing it:2','no idea what i\'m doing:4','no idea what im doing:4','don\'t know what i\'m doing:4','dont know what im doing:4','pretending:3','impersonat:2','new role:2','new job:2','promotion:2','got promoted:3','first job:2','phd:2','deserve to be here:3','impostor syndrome:4','imposer:3','imposster:3','fraudulent:2']},
 goodthings: { name: 'the good bits slipping away', ch: 9, page: 'why-do-good-days-disappear',
   w: ['nothing good:3','nothing good ever:4','nothing good happens:4','never anything good:3','good things:2','good day:2','good days disappear:4','forget the good:4','only remember the bad:4','only see the bad:4','focus on the bad:4','focus on the negative:4','negative:2','always negative:3','grateful:2','gratitude:3','ungrateful:3','can\'t enjoy:3','cant enjoy:3','enjoy anything:2','no joy:3','joy:1','happy moments:3','small things:2','little things:1','appreciate:2','for granted:3','take for granted:3','bad stuff sticks:4','bad sticks:3','bad outweighs:3','one bad thing:3','one comment:2','ruined the whole day:4','ruins the whole day:4','ruined my whole day:4','whole day ruined:4','good news:2','celebrate:2','savour:3','savor:3','blessings:2','silver lining:2','glass half:3','pessimis:3','gratefull:3','postive:2']},
 lonely: { name: 'feeling alone', ch: 10, page: 'reaching-out-when-it-feels-awkward',
-  w: ['conversation with anyone:5','talked to anyone:5','spoken to anyone:5','nobody to see:5','no one to see:5','nobody to talk:5','no plans:3','weekends are the worst:4','sundays are:3','on my own again:4','alone again:4','all alone:4','no one around:4','nobody around:4','don\'t know anyone:4','dont know anyone:4','dont know a single person:5','don\'t know a single person:5','anyone will remember:4','no one will remember:4','nobody will remember:4','drifted off:4','drifted:3','messages me first:5','message me first:5','texts me first:5','always have to start:4','always the one to message:5','lonely:4','loneliness:4','lonley:4','lonly:4','alone:3','on my own:2','by myself:2','isolated:3','no friends:4','no one to talk to:4','nobody to talk to:4','noone to talk to:4','no one cares:3','nobody cares:3','noone cares:3','no one checks:3','nobody checks:3','no one texts:3','nobody texts:3','no one calls:3','left out:3','excluded:3','not invited:3','wasn\'t invited:3','wasnt invited:3','drifted apart:3','drifting apart:3','lost touch:4','lose touch:3','reach out:3','reaching out:3','text them:2','message them:2','haven\'t spoken:3','havent spoken:3','not spoken in:3','old friend:3','friendship:2','friendships:2','friends:1','miss my friends:4','miss them:2','miss having:2','disconnected:3','invisible:2','forgotten:2','nobody understands:3','no one understands:3','no support:3','no one to turn to:4','new city:2','moved away:2','homesick:3','awkward to text:4','feel awkward:2','too late to text:3','ask for help:2','asking for help:2','need someone:3','want someone to talk to:4','by my self:2','lonelyness:4']},
+  w: ['text me first:5','texts me first:5','no one ever texts:4','no one ever text:4','start conversations:4','have to start:3','conversation with anyone:5','talked to anyone:5','spoken to anyone:5','nobody to see:5','no one to see:5','nobody to talk:5','no plans:3','weekends are the worst:4','sundays are:3','on my own again:4','alone again:4','all alone:4','no one around:4','nobody around:4','don\'t know anyone:4','dont know anyone:4','dont know a single person:5','don\'t know a single person:5','anyone will remember:4','no one will remember:4','nobody will remember:4','drifted off:4','drifted:3','messages me first:5','message me first:5','texts me first:5','always have to start:4','always the one to message:5','lonely:4','loneliness:4','lonley:4','lonly:4','alone:3','on my own:2','by myself:2','isolated:3','no friends:4','no one to talk to:4','nobody to talk to:4','noone to talk to:4','no one cares:3','nobody cares:3','noone cares:3','no one checks:3','nobody checks:3','no one texts:3','nobody texts:3','no one calls:3','left out:3','excluded:3','not invited:3','wasn\'t invited:3','wasnt invited:3','drifted apart:3','drifting apart:3','lost touch:4','lose touch:3','reach out:3','reaching out:3','text them:2','message them:2','haven\'t spoken:3','havent spoken:3','not spoken in:3','old friend:3','friendship:2','friendships:2','friends:1','miss my friends:4','miss them:2','miss having:2','disconnected:3','invisible:2','forgotten:2','nobody understands:3','no one understands:3','no support:3','no one to turn to:4','new city:2','moved away:2','homesick:3','awkward to text:4','feel awkward:2','too late to text:3','ask for help:2','asking for help:2','need someone:3','want someone to talk to:4','by my self:2','lonelyness:4']},
 perfectionism: { name: 'needing it to be perfect', ch: 11, page: 'why-cant-i-finish-anything-perfectionism',
-  w: ['perfect:3','perfection:4','perfectionis:4','perfectionist:4','not perfect:3','has to be perfect:4','needs to be perfect:4','procrastinat:4','procastinat:4','procrastinate:4','putting it off:4','put it off:3','keep putting off:4','avoid:1','avoiding it:3','can\'t finish:4','cant finish:4','never finish:4','unfinished:4','half finished:3','half done:3','not done:2','to do list:3','to-do list:3','todo list:3','todo:2','too many tasks:3','so much to do:3','list of things:2','behind on:2','deadline:3','deadlines:3','due tomorrow:3','due date:2','not ready:2','start over:3','starting over:3','redo:2','redoing:3','rewrite:2','tweaking:3','polish:2','good enough:2','high standards:3','standards:2','details:1','every detail:3','every little detail:3','overprepare:3','over prepare:3','not started:3','haven\'t started:3','havent started:3','can\'t start:3','cant start:3','stuck on:2','blank page:3','project:1','essay:2','assignment:2','dissertation:2','report:1','presentation:1','portfolio:2','side project:3','perfecionist:4','procrastinaton:4','procrasinating:4']},
+  w: ['keep rewriting:5','rewriting:4','rewrote:3','for 2 hours:2','for hours:2','perfect:3','perfection:4','perfectionis:4','perfectionist:4','not perfect:3','has to be perfect:4','needs to be perfect:4','procrastinat:4','procastinat:4','procrastinate:4','putting it off:4','put it off:3','keep putting off:4','avoid:1','avoiding it:3','can\'t finish:4','cant finish:4','never finish:4','unfinished:4','half finished:3','half done:3','not done:2','to do list:3','to-do list:3','todo list:3','todo:2','too many tasks:3','so much to do:3','list of things:2','behind on:2','deadline:3','deadlines:3','due tomorrow:3','due date:2','not ready:2','start over:3','starting over:3','redo:2','redoing:3','rewrite:2','tweaking:3','polish:2','good enough:2','high standards:3','standards:2','details:1','every detail:3','every little detail:3','overprepare:3','over prepare:3','not started:3','haven\'t started:3','havent started:3','can\'t start:3','cant start:3','stuck on:2','blank page:3','project:1','essay:2','assignment:2','dissertation:2','report:1','presentation:1','portfolio:2','side project:3','perfecionist:4','procrastinaton:4','procrasinating:4']},
 spotlight: { name: 'feeling watched', ch: 12, page: 'do-people-notice-my-mistakes',
   w: ['waved at:4','waving at:3','voice shook:5','my voice shook:5','shaking voice:4','speech:3','my speech:4','gave a speech:4','awkward moment:4','said hi to:3','i embarrassed:4','replied all:5','meant for one person:3','in front of the whole:4','in front of everyone:4','whole class:3','laughed at the wrong:5','wrong moment:3','embarrass:3','embarass:3','embarras:3','humiliat:3','cringe:3','cringey:3','cringy:3','mortified:4','awkward:2','everyone saw:4','everyone noticed:4','everyone was looking:4','everyone was staring:4','staring at me:3','people noticed:3','people saw:3','what people think:4','what they think of me:4','what others think:4','what will people think:4','judge me:3','judging me:4','judged:3','laughing at me:4','laugh at me:3','talking about me:4','made a fool:4','fool of myself:4','said something stupid:4','said something weird:4','said the wrong thing:4','replay:3','replaying:4','keep replaying:4','play it back:3','going over it:3','going over and over:4','conversation:1','in the meeting:2','at the party:2','at dinner:2','tripped:2','stammer:2','stuttered:2','voice cracked:3','my face went red:3','blushed:2','went red:2','sent the wrong:3','typo:2','reply all:3','spelled:1','mispronounc:3','noticed my mistake:4','people remember:3','will remember:2','they hate me:3','everyone hates me:4','think i\'m weird:4','think im weird:4','think i\'m stupid:4','think im stupid:4','self conscious:4','self-conscious:4','selfconscious:4','spotlight:4','being watched:3','what i said:2','why did i say:4','shouldn\'t have said:4','shouldnt have said:4','overshared:3','overshare:3','embarrasing:3','embarassed:3']},
 work: { name: 'work', ch: 8, page: 'why-do-i-feel-like-a-fraud-at-work',
-  w: ['first day:4','new job tomorrow:5','starting a new job:5','start my new job:5','payroll:4','giving my projects:4','my projects:3','to my team:3','my team:2','work:2','job:2','boss:3','manager:3','my manager:3','line manager:3','colleague:3','coworker:3','co-worker:3','co worker:3','team:1','office:2','meeting:2','meetings:2','email:1','emails:2','inbox:2','client:2','clients:2','shift:2','shifts:2','workload:3','overtime:3','appraisal:3','performance review:3','review at work:3','probation:3','pip:2','hr:2','redundancies:2','career:2','promotion:2','raise:1','pay rise:2','salary:1','deadline at work:3','project at work:2','presentation at work:3','monday:2','sunday night:2','sunday scaries:3','back to work:3','hate my job:4','quit my job:3','quit:2','resign:3','interview:2','job interview:3','job hunt:3','job search:3','applications:2','cv:2','workplace:3','toxic job:3','micromanag:3','zoom:1','teams call:2','slack:1','shop floor:2','customers:2','nhs shift:2','night shift:3','at work:3','work tomorrow:3','wrok:2','wokr:2']},
+  w: ['first day:4','new job tomorrow:5','starting a new job:5','start my new job:5','payroll:4','giving my projects:4','my projects:3','to my team:3','my team:2','work:2','interview tomorrow:4','an interview:3','job:2','boss:3','manager:3','my manager:3','line manager:3','colleague:3','coworker:3','co-worker:3','co worker:3','team:1','office:2','meeting:2','meetings:2','email:1','emails:2','inbox:2','client:2','clients:2','shift:2','shifts:2','workload:3','overtime:3','appraisal:3','performance review:3','review at work:3','probation:3','pip:2','hr:2','redundancies:2','career:2','promotion:2','raise:1','pay rise:2','salary:1','deadline at work:3','project at work:2','presentation at work:3','monday:2','sunday night:2','sunday scaries:3','back to work:3','hate my job:4','quit my job:3','quit:2','resign:3','interview:2','job interview:3','job hunt:3','job search:3','applications:2','cv:2','workplace:3','toxic job:3','micromanag:3','zoom:1','teams call:2','slack:1','shop floor:2','customers:2','nhs shift:2','night shift:3','at work:3','work tomorrow:3','wrok:2','wokr:2']},
 money: { name: 'money', ch: 2, page: 'cant-stop-worrying-at-night',
   w: ['parking fine:4','cannot pay:4','can\'t pay:4','cant pay:4','lent:3','lent my:4','paying it back:4','pay me back:4','paid me back:4','borrowed:3','a fine:2','overdue:3','fees:2','money:3','cash:2','skint:3','broke:2','bills:3','bill:2','rent:3','mortgage:3','debt:3','debts:3','in debt:3','overdraft:3','overdrawn:3','loan:3','loans:3','credit card:3','credit score:3','payday:3','pay day:2','paycheck:3','salary:2','wages:2','afford:3','can\'t afford:4','cant afford:4','expensive:2','cost of living:3','prices:1','savings:3','no savings:3','budget:3','spending:2','spent too much:3','overspent:3','bank:2','bank account:3','balance:1','energy bill:3','council tax:3','student loan:3','finances:3','financial:3','financially:3','money worries:4','pay back:2','owe:3','owing:3','repay:2','bailiff:3','klarna:3','buy now pay later:3','bnpl:3','pension:2','tax return:3','hmrc:3','struggling to pay:4','behind on rent:4','behind on bills:4','tight this month:3','money is tight:4','moeny:3','mony:3']},
 health: { name: 'health', ch: 2, page: 'cant-stop-worrying-at-night',
-  w: ['my back:3','back pain:4','for weeks:2','aches:3','been hurting:3','my knee:3','my stomach:3','stomach:2','migraine:4','chest pains:4','my chest:3','my head hurts:4','more tests:4','tests on my:4','thyroid:4','blood:2','smear:4','flutter:4','fluttery:4','heart keeps:3','my heart:2','health :3','healthy:1','ill:2','illness:3','sick:1','poorly:2','pain:2','ache:2','aching:2','headache:3','chest pain:3','heart:1','lump:3','symptom:3','symptoms:3','googled my symptoms:4','googling symptoms:4','dr google:4','cancer:3','tumour:3','tumor:3','disease:3','diagnos:3','test results:4','blood test:3','scan:2','biopsy:3','gp:3','doctor:3','doctors:3','hospital:3','appointment:2','a&e:3','nhs:2','surgery:2','operation:3','medication:2','meds:2','pills:1','health anxiety:4','hypochondri:4','dying:2','something wrong with me:3','something is wrong with my body:4','my body:2','weight:2','sick note:2','covid:3','flu:2','infection:3','rash:3','mole:4','dizzy:3','palpitation:3','breathless:3','short of breath:3','tingling:3','numbness:3','pregnan:2','miscarri:2','my mum is ill:3','my dad is ill:3','sick relative:3','helth:3','docter:3']},
+  w: ['feel ill:3','feeling ill:3','my back:3','back pain:4','for weeks:2','aches:3','been hurting:3','my knee:3','my stomach:3','stomach:2','migraine:4','chest pains:4','my chest:3','my head hurts:4','more tests:4','tests on my:4','thyroid:4','blood:2','smear:4','flutter:4','fluttery:4','heart keeps:3','my heart:2','health :3','healthy:1','illness:3','sick:1','poorly:2','pain:2','ache:2','aching:2','headache:3','chest pain:3','heart:1','lump:3','symptom:3','symptoms:3','googled my symptoms:4','googling symptoms:4','dr google:4','cancer:3','tumour:3','tumor:3','disease:3','diagnos:3','test results:4','blood test:3','scan:2','biopsy:3','gp:3','doctor:3','doctors:3','hospital:3','appointment:2','a&e:3','nhs:2','surgery:2','operation:3','medication:2','meds:2','pills:1','health anxiety:4','hypochondri:4','dying:2','something wrong with me:3','something is wrong with my body:4','my body:2','weight:2','sick note:2','covid:3','flu:2','infection:3','rash:3','mole:4','dizzy:3','palpitation:3','breathless:3','short of breath:3','tingling:3','numbness:3','pregnan:2','miscarri:2','my mum is ill:3','my dad is ill:3','sick relative:3','helth:3','docter:3']},
 relationships: { name: 'relationships', ch: 10, page: 'reaching-out-when-it-feels-awkward',
   w: ['i love you:4','love you first:5','say it back:4','didn\'t say it back:5','didnt say it back:5','my wife says:4','my husband says:4','says i never:3','into him:4','into her:4','into me:3','she went quiet:4','he went quiet:4','suddenly went quiet:4','gone quiet on me:4','dates with:3','been seeing:3','this girl:3','this guy:3','on the sofa:3','boyfriend:3','girlfriend:3','bf:2','gf:2','partner:3','husband:3','wife:3','spouse:3','fiance:3','fiancé:3','relationship:3','relationships:3','dating:3','date:1','first date:3','tinder:3','hinge:3','bumble:3','dating app:3','crush:3','situationship:4','talking stage:3','texting me:2','texted me:2','argument:3','argue:3','arguing:3','row with:3','had a row:3','fight with:3','fighting:2','fell out:3','falling out:3','trust issues:3','jealousy:2','cheat:3','cheating:1','cheated:1','affair:3','love me:3','loves me:3','in love:3','fall out of love:4','does he like me:4','does she like me:4','he doesn\'t care:3','she doesn\'t care:3','mixed signals:3','attachment:3','clingy:3','needy:3','commitment:3','marriage:3','divorce:3','separated:2','my other half:3','soulmate:2','long distance:3','text back:3','texts back:3','replied late:3','seen my story:3','he said:1','she said:1','relationshp:3','realtionship:3','boyfreind:3','girlfreind:3']},
 exams: { name: 'exams', ch: 11, page: 'why-cant-i-finish-anything-perfectionism',
@@ -67,6 +67,10 @@ regret: { name: 'putting things right', ch: 5, page: 'coping-with-rejection-and-
   w: ['yelled at:4','shouted at my:4','screamed at:4','was rude to:4','i was horrible to:5','i was mean to:5','i ghosted:5','ghosted my friend:5','want to fix it:5','make it up to:5','i let her down:4','i let him down:4','i hurt her:4','i hurt him:4','i hurt my:4','what have i done:5','in a rage:3','lost my temper:4','bad decision:4','bad decisions:4','bad choice:4','bad choices:4','stupid decision:4','messed up:3','messed things up:4','messed it up:4','screwed up:3','screwed it up:4','screwed things up:4','undo:4','make it right:5','make things right:5','put it right:5','put things right:5','set things right:5','fix it:3','fix this:3','fix things:4','take it back:4','take back what i said:5','regret:4','regrets:4','regretting:4','wish i hadn\'t:4','wish i hadnt:4','wish i could go back:5','go back in time:4','turn back time:4','apologise:3','apologize:3','apology:3','say sorry:3','said sorry:2','how do i fix:4','repair:3','damage:2','hurt them:3','hurt her feelings:4','hurt his feelings:4','hurt my friend:4','made a mistake:3','made mistakes:3','my mistake:3','big mistake:4','huge mistake:4','biggest mistake:4','can\'t undo:5','cant undo:5','ruined everything:3','blew up at:4','snapped at:4','shouted at:3','said something i regret:5','rejret:3','regreat:3']},
 deceived: { name: 'being lied to', ch: 10, page: 'reaching-out-when-it-feels-awkward',
   w: ['has a wife:5','has a husband:5','has a girlfriend:4','has a boyfriend:4','told me he was single:5','told me she was single:5','said he was single:5','said she was single:5','said she was at:3','said he was at:3','out with her ex:4','out with his ex:4','asked me for money:5','asked for money:4','all fake:5','was fake:4','it was fake:4','not real:3','is married:4','he\'s married:4','hes married:4','apparently married:5','secretly married:5','everyone knew:3','everyone knew except me:5','lying to me:5','lied to me:5','been lying:5','lies to me:5','lying about:4','lied about:4','lies:2','lied:3','lying:1','liar:4','fake:2','catfish:5','catfished:5','catfishing:5','not who she said:5','not who he said:5','not who they said:5','about who she is:5','about who he is:5','about who they are:5','who she really is:4','who he really is:4','who they really are:4','fake profile:5','fake account:5','fake photos:5','fake pictures:5','someone else\'s photos:5','cheated on me:5','betray:5','used me:5','played me:5','two faced:4','two-faced:4','scam:3','scammed:4','manipulat:4','gaslight:4','deceiv:5','deception:5','dishonest:4','behind my back:5','not honest:4','wasn\'t honest:4','wasnt honest:4','hasn\'t been honest:5','hasnt been honest:5','secret:2','hiding something:4','hid it:3','trust her again:4','trust him again:4','trust them again:4','can\'t trust:4','cant trust:4','lyin:3','lyed:3']},
+friendrift: { name: 'a friendship that feels off', ch: 10, page: 'reaching-out-when-it-feels-awkward',
+  w: ['hasn\'t spoken to me:5','hasnt spoken to me:5','not speaking to me:4','isn\'t speaking to me:4','isnt speaking to me:4','stopped talking to me:5','stopped replying:4','fell out with:4','falling out:4','upset her:4','upset him:4','upset them:4','i upset:4','friend is mad at me:5','mad at me:4','cold with me:4','best friend hasn:4','friend hasn:3','friend is ignoring:5','ignoring me:4','friendship is over:5','lost a friend:4']},
+home: { name: 'things at home', ch: 10, page: 'reaching-out-when-it-feels-awkward',
+  w: ['drinks and shouts:6','my dad drinks:5','my mum drinks:5','my mom drinks:5','he drinks:3','she drinks:3','drunk again:4','gets drunk:4','shouts at night:4','shouts at me:4','screams at me:4','yells at me:4','throws things:5','smashes things:5','scared of my dad:6','scared of my mum:6','scared of my mom:6','scared of my stepdad:6','scared to go home:6','dont want to go home:5','don\'t want to go home:5','violent:4','my stepdad:3','parents fighting:4','parents screaming:5','hear them fighting:5']},
 grief: { name: 'grief', ch: 7, page: 'why-does-a-small-thing-make-me-cry',
   w: ['dad passed:5','mum passed:5','mom passed:5','nan passed:5','nani passed:5','grandad passed:5','grandma passed:5','brother passed:5','sister passed:5','friend passed:4','anniversary:3','a year since:3','put down:3','put to sleep:3','rest in peace:4','died:4','passed away:5','passed on:3','funeral:3','grief:5','grieving:5','griev:4','bereave:5','lost my mum:5','lost my mom:5','lost my dad:5','lost my nan:5','lost my grandma:5','lost my grandad:5','lost my friend:4','since she died:5','since he died:5','death:3','miss her so much:4','miss him so much:4']},
 caring: { name: 'someone you love being unwell', ch: 10, page: 'reaching-out-when-it-feels-awkward',
@@ -86,8 +90,8 @@ comparison: { b: 'And comparing yourself to everyone else makes all of it heavie
   'Being somewhere different isn\'t the same as being behind. There\'s no shared timetable, even if it feels like there is at 1am. What\'s one thing in your own life you wouldn\'t swap?',
   'The book has a line for this: just make the comparison fair. Their good day against your good day. What does your good day look like?'],
   f: ['It stings, doesn\'t it, especially when it\'s someone close. What is it about their life that you actually want?',
-  'That makes sense. Comparison usually points at something you want, it just says it rudely. What\'s the want underneath?',
-  'Fair enough. If a friend said this about themselves, what would you tell them?'] },
+  'Comparison usually points at something you want, it just says it rudely. What\'s the want underneath?',
+  'If a friend felt this way about their own life, what would you tell them?'] },
 worry: { b: 'And no wonder your mind\'s running ahead of you.', r: [
   'Your mind\'s doing its job, just at the wrong hour. It rings the same alarm for burnt toast as for a fire. Out of ten, how big is this worry really?',
   'Worrying feels like effort, so it feels like you\'re handling it. Mostly it\'s just another lap of the same loop. Is there one small thing you could actually do about it tomorrow?',
@@ -95,8 +99,8 @@ worry: { b: 'And no wonder your mind\'s running ahead of you.', r: [
   'Everything\'s bigger at night. The same thought at ten in the morning is usually smaller and more ordinary. Could you write it down and let the morning look at it first?',
   'What\'s the worst bit of it, the part your mind keeps going back to?',
   'What would you say to a friend lying awake with this exact thought?'],
-  f: ['Yeah, that loop is exhausting. If it did go wrong, what would you actually do next?',
-  'That makes sense. Has this kind of worry come true before, or does it mostly fizzle out?',
+  f: ['That loop is exhausting. What\'s the thought it keeps landing on?',
+  'Has this kind of worry come true before, or does it mostly fizzle out?',
   'Okay. Could you give it fifteen minutes tomorrow instead of tonight?'] },
 indecision: { b: 'And there\'s a decision tangled up in this too.', r: [
   'When you ask everyone, your own view gets buried under theirs. If a friend brought you this exact choice, what would you tell them?',
@@ -106,7 +110,7 @@ indecision: { b: 'And there\'s a decision tangled up in this too.', r: [
   'Most choices like this aren\'t right versus wrong, just two decent options. What would good enough look like here?'],
   f: ['Mm, that\'s the tricky bit. What scares you most about the option you\'re leaning towards?',
   'Okay. If nobody else\'s opinion counted, which way would you go?',
-  'That makes sense. What would you regret more in a year, trying or not trying?'] },
+  'What would you regret more in a year, trying or not trying?'] },
 grey: { b: 'And on a grey day like this, everything else looks heavier.', r: [
   'Grey days pick out the bad bits and leave the rest in the dark. Was there one moment today, however small, that wasn\'t grey?',
   'That sounds like a heavy, flat sort of day. You don\'t have to fix the whole mood tonight. What\'s one kind thing you could do for yourself before bed?',
@@ -122,10 +126,10 @@ setback: { b: 'And there\'s a real loss in this too, which deserves some care.',
   'A no is a no to one thing, on one day. It\'s not a verdict on all of you. Which part is the actual loss, and which part is the story about you?',
   'It hurts because it mattered. That\'s not weakness, it\'s proof you were really trying. What did it show you about what you want?',
   'Checking the feeling again and again, like pressing a bruise, keeps it sore. Could you leave it alone just for tonight?',
-  'When did you find out?',
+  'I\'m sorry. That\'s still really raw. How are you doing with it tonight?',
   'Almost everyone you admire has a pile of rejections you never saw. Who could you tell tomorrow who\'d be kind about it?'],
   f: ['That makes complete sense. What\'s the next line in the story, even a small one?',
-  'Yeah. Give yourself a bit of time with it. What would be kind to yourself tomorrow?',
+  'Give yourself a bit of time with it. What would be kind to yourself tomorrow?',
   'I\'m sorry. What\'s the part that stings most right now?'] },
 selfcritic: { b: 'And listen to how harshly you\'re talking to yourself about it.', r: [
   'You\'d never talk to a friend the way you\'re talking to yourself right now. What would you say if a friend told you this?',
@@ -142,7 +146,7 @@ crying: { b: 'And if it brings tears, that\'s allowed.', r: [
   'Tears aren\'t a failure to cope. They\'re one of the ways people cope. Is there somewhere you can let them come without hurrying?',
   'Being moved easily isn\'t a flaw. It usually means you notice what other people walk past. What did the small thing remind you of?',
   'You don\'t have to explain the tears to anyone tonight, not even yourself. What would help you feel looked after right now?',
-  'Who\'d you feel safe crying in front of?'],
+  'That sounds like a hard day. You don\'t owe anyone a reason for crying. Has a lot been piling up lately?'],
   f: ['That\'s okay. A cry often helps more when someone\'s kind about it, and that can be you. How are you feeling now?',
   'Mm. Has it been building for a while?',
   'Thanks for telling me. Could you get a glass of water and something warm before bed?'] },
@@ -152,9 +156,9 @@ imposter: { b: 'And that fear of being found out is far more common than people 
   'Almost everyone in a new role is working it out as they go. You\'re just seeing your own learning from the inside. Who could you ask one honest question tomorrow?',
   'What do you think would really happen if someone saw you didn\'t know something?',
   'Not knowing everything is part of the job, not proof you shouldn\'t have it. What do you know now that you didn\'t a year ago?'],
-  f: ['That makes sense. Has anyone actually said you\'re not up to it, or is it the voice in your head?',
+  f: ['Has anyone actually said you\'re not up to it, or is it the voice in your head?',
   'Okay. What would you tell a new colleague who felt exactly like this?',
-  'Yeah. Which bit of the job do you quietly know you\'re good at?'] },
+  'Which bit of the job do you quietly know you\'re good at?'] },
 goodthings: { b: 'And the good bits of today were probably there too, just quieter.', r: [
   'Bad moments stick harder than good ones; that\'s just how minds are built. What were three small good things today, however tiny?',
   'One unkind comment can drown out ten kind ones by bedtime. What\'s one kind thing someone said or did today?',
@@ -173,7 +177,7 @@ lonely: { b: 'And you don\'t have to carry this on your own.', r: [
   'Connection can start tiny: a chat with a neighbour, a reply in a group chat. What\'s one small way you could be around people this week?'],
   f: ['I\'m glad you said it here. Is there anyone you used to be close to that you miss?',
   'Okay. What\'s stopping you from messaging them, do you think?',
-  'That makes sense. What would a good, ordinary bit of company look like for you?'] },
+  'What would a good, ordinary bit of company look like for you?'] },
 perfectionism: { b: 'And it sounds like the job keeps growing every time you get close.', r: [
   'Each time you get close, the job grows. What would done, not perfect, look like?',
   'Putting it off is usually about the feeling around the task, not laziness. What\'s a first step so small it\'s almost silly?',
@@ -181,7 +185,7 @@ perfectionism: { b: 'And it sounds like the job keeps growing every time you get
   'Which part could you let be good enough?',
   'High standards aren\'t the problem; it\'s when nothing ever meets them. What would you need to see to call it finished?'],
   f: ['Okay. Could you put that one step on tomorrow\'s list and let it go for tonight?',
-  'That makes sense. Who\'s actually going to notice the bits you\'re worried about?',
+  'Who\'s actually going to notice the bits you\'re worried about?',
   'Mm. When\'s it really due, and how much time does it actually need?'] },
 spotlight: { b: 'And far fewer people noticed than it feels like.', r: [
   'The line to remember: fewer people are watching than you think. Do you remember the small slips other people made that day?',
@@ -190,9 +194,9 @@ spotlight: { b: 'And far fewer people noticed than it feels like.', r: [
   'Oof, that cringe feeling at night is the worst. In daylight it shrinks to its real size. Could you let this one wait until morning?',
   'A little awkwardness makes people seem more human, not less. What would you say if a friend told you they did this?',
   'Is there anything that actually needs fixing, or is it just the replay?'],
-  f: ['Yeah, that loop is horrible. Do you think they\'ve thought about it since?',
+  f: ['That loop is horrible. Do you think they\'ve thought about it since?',
   'Okay. If it does need fixing, a short message tomorrow will do. What would it say?',
-  'That makes sense. How much will this matter in a week?'] },
+  'How much will this matter in a week?'] },
 work: { b: 'And work has a way of following you home.', r: [
   'That\'s a horrible feeling, especially when you can\'t check until tomorrow. What\'s actually happened, in one plain sentence?',
   'Work worries love the hours when you can\'t do anything about them. What\'s the one work thing you\'d most like off your mind tonight?',
@@ -202,7 +206,7 @@ work: { b: 'And work has a way of following you home.', r: [
   'When you picture walking in tomorrow, what\'s the bit you\'re dreading?'],
   f: ['That\'s a lot to carry at this hour. Is there anything concrete behind it, or is it more of a feeling?',
   'Okay. If you asked them about it straight, what do you think they\'d say?',
-  'That makes sense. Could you write down what you\'d say to them, and leave it there till morning?'] },
+  'Could you write down what you\'d say to them, and leave it there till morning?'] },
 money: { b: 'And money worries are louder at night.', r: [
   'Money worries feel endless at night because the numbers just go round. In daylight, on paper, they have edges. Could you write the real numbers down tomorrow?',
   'You\'re far from alone with this; it\'s one of the most common things people lie awake over. Which bill or payment is worrying you most?',
@@ -211,7 +215,7 @@ money: { b: 'And money worries are louder at night.', r: [
   'Free debt advice services exist for exactly this, and calling one is sensible, not a failure. Could looking one up go on tomorrow\'s list?'],
   f: ['That sounds really stressful. When\'s the next payment actually due?',
   'Okay. Is there anything you could pause or move, even for a month?',
-  'That makes sense. Does anyone know you\'re dealing with this?'] },
+  'Does anyone know you\'re dealing with this?'] },
 health: { b: 'And worries about your body are always sharper in the dark.', r: [
   'Health worries grow fast at night, especially after searching symptoms. Searches show the rarest, worst answers first. Could the search wait, and a call to your GP go on tomorrow\'s list?',
   'Waiting for results is one of the most draining kinds of waiting there is. What would help you get through tomorrow?',
@@ -219,15 +223,25 @@ health: { b: 'And worries about your body are always sharper in the dark.', r: [
   'That sounds scary. How long has it been bothering you?',
   'You can take a symptom seriously and still let tonight be for sleep. What would help you rest, knowing it\'s on tomorrow\'s list?'],
   f: ['Okay. Has a doctor seen it yet, or is that still to come?',
-  'That makes sense. Is anyone around who could go with you?',
-  'Yeah. What\'s the scariest thought about it, the one you keep coming back to?'] },
+  'Is anyone around who could go with you?',
+  'What\'s the scariest thought about it, the one you keep coming back to?'] },
+friendrift: { b: 'And a friendship that feels off sits heavy at night.', r: [
+  'A month of silence from someone close is really unsettling, especially when you don\'t know why. What was the last proper conversation you had?',
+  'Silence from a friend makes your mind fill in the worst reasons. Often the real one is smaller, or not about you at all. Have you been able to ask them?',
+  'That kind of distance hurts. A short, honest message can open the door: "I miss you. Have I upset you?" Would something like that feel okay to send?'],
+  f: ['If you did upset them, saying so plainly usually goes a long way. What do you think it might have been?', 'Okay. What would you want them to know, if they read one message from you?', 'Mm. Is there a chance something\'s going on for them that isn\'t about you?'] },
+home: { b: 'And home not feeling safe makes everything harder.', r: [
+  'That sounds really frightening, and you shouldn\'t have to feel like this at home. Is there an adult you trust, like a teacher, relative or a friend\'s parent, you could tell?',
+  'Thank you for telling me. Nobody should have to lie awake listening for shouting. If you\'re under 19 in the UK, Childline is free on 0800 1111, any time. Are you safe right now?',
+  'Living with someone who drinks and shouts is a lot to carry, and none of it is your fault. Is there somewhere you can go, or someone you can be with, when it gets bad?'],
+  f: ['Okay. If it ever feels dangerous, call 999 straight away. Is there someone you could talk to tomorrow?', 'Does anyone else know what it\'s like at home?', 'You\'re not overreacting. What usually helps you get through nights like this?'] },
 grief: { b: 'And grief has its own timetable, which is fine.', r: [
   'I\'m so sorry. Grief doesn\'t come in a tidy order, and nights can be when it\'s loudest. How are you holding up tonight?',
   'There\'s no right way to do this, whether it\'s your own loss or you\'re there for someone else. Is this your loss, or someone close to you who\'s grieving?',
   'When someone\'s grieving, being there usually matters more than finding the right words. Could you send a short message just saying you\'re thinking of them?',
   'That\'s a heavy thing to carry. Who\'s around you that you can lean on this week?',
   'Tears, numbness, even laughing at odd moments are all part of it. What would help you get through tomorrow?'],
-  f: ['Mm. Would it help to say a bit about them?', 'That makes sense. Have you eaten and had some water today?', 'Okay. Is there something small you could do tomorrow that they\'d have liked?'] },
+  f: ['Mm. Would it help to say a bit about them?', 'Have you eaten and had some water today?', 'Okay. Is there something small you could do tomorrow that they\'d have liked?'] },
 caring: { b: 'And worrying about someone you love on top of it all is a lot.', r: [
   'Oh, that\'s a lot to carry. Worrying about someone you love is its own kind of tired. How are they doing tonight?',
   'Of course you can\'t switch off. When someone you love is ill, your mind keeps one ear open all night. Who\'s looking after you while you look after them?',
@@ -236,7 +250,7 @@ caring: { b: 'And worrying about someone you love on top of it all is a lot.', r
   'You don\'t have to be strong all the time for them. Who could you lean on a bit this week?'],
   f: ['That\'s a lot. Have you had a chance to eat or rest yourself today?',
   'Okay. What\'s the next thing you\'re waiting to hear?',
-  'That makes sense. Is there someone else in the family you can share some of this with?'] },
+  'Is there someone else in the family you can share some of this with?'] },
 relationships: { b: 'And the people closest to us can keep us up the longest.', r: [
   'At night your mind fills the silence with the worst reading. What would you most like to ask them, if you could ask it simply?',
   'You can\'t know what\'s in someone\'s head from a late reply. What do you actually know, apart from the guesses?',
@@ -246,7 +260,7 @@ relationships: { b: 'And the people closest to us can keep us up the longest.', 
   'How long has it felt like this between you?'],
   f: ['That sounds painful. Have you been able to talk to them about it?',
   'Okay. What would a good outcome look like for you?',
-  'Yeah, that\'s hard to sit with. Is this new, or has it happened before?'] },
+  'That\'s hard to sit with. Is this new, or has it happened before?'] },
 exams: { b: 'And there\'s exam pressure in the mix too.', r: [
   'An exam measures how one paper went on one day. It doesn\'t measure you. What\'s one thing you do know well for this?',
   'Revising in a panic at midnight rarely sticks; sleep is when your brain files things away. Could you stop now and pick one topic to start with in the morning?',
@@ -254,8 +268,8 @@ exams: { b: 'And there\'s exam pressure in the mix too.', r: [
   'If it doesn\'t go to plan, there\'s nearly always another route: resits, other courses, other ways in. What would plan B look like, just so it exists?',
   'What\'s the subject that\'s worrying you most?'],
   f: ['Okay. How many days have you actually got left?',
-  'That makes sense. What\'s the smallest piece you could do tomorrow?',
-  'Yeah. Who could you revise with, or ask for help?'] },
+  'What\'s the smallest piece you could do tomorrow?',
+  'Who could you revise with, or ask for help?'] },
 family: { b: 'And family stuff presses on the oldest buttons we\'ve got.', r: [
   'Family worries reach the oldest parts of us, which is why they feel so big at night. You\'re allowed to love people and still find them hard. What part of this hurts most?',
   'Living up to family expectations can feel like a weight nobody else can see. What do you want, apart from what they want?',
@@ -264,7 +278,7 @@ family: { b: 'And family stuff presses on the oldest buttons we\'ve got.', r: [
   'Is there something you\'d like to say to them when things are calmer?'],
   f: ['That sounds really hard. Has it always been like this, or is it newer?',
   'Okay. Is there anyone in the family who gets it?',
-  'That makes sense. What would a bit of peace look like with them?'] },
+  'What would a bit of peace look like with them?'] },
 sleep: { b: 'And no wonder sleep isn\'t coming.', r: [
   'Being awake at this hour makes every thought bigger and more urgent than it is. That\'s the hour talking, not the facts. What\'s the thought that keeps coming back?',
   'Trying hard to sleep tends to push it away. Resting with your eyes closed still does you good. Could rest be enough for now?',
@@ -273,17 +287,17 @@ sleep: { b: 'And no wonder sleep isn\'t coming.', r: [
   'One poor night is rotten, but you\'ll get through tomorrow. What could make tomorrow a bit gentler if you\'re tired?',
   'What\'s keeping you up, do you think?'],
   f: ['Okay. Could you write that down and give it to the morning?',
-  'That makes sense. Is it more your head racing, or your body that won\'t settle?',
-  'Yeah. What usually helps you drift off on a good night?'] },
+  'Is it more your head racing, or your body that won\'t settle?',
+  'What usually helps you drift off on a good night?'] },
 future: { b: 'And the future feels big and blurry at this hour.', r: [
   'Nobody\'s been to the future yet, so your mind fills it with guesses, and at night they come out darker. What\'s one thing about next week, not next decade, you could plan?',
   'Lives rarely go to plan, and lots of people end up somewhere they\'re glad of and never predicted. What\'s gone better than you expected before?',
   'Big life questions are worth asking, just not all at once at midnight. What\'s the smallest piece you could look at tomorrow?',
   'You don\'t need the whole route to take the next step. What\'s the step that\'s in front of you?',
   'Caring about the world is a good thing, and you can still put it down for the night. What\'s one thing in your own corner you can look after?'],
-  f: ['That makes sense. What would a good enough version of the next year look like?',
+  f: ['What would a good enough version of the next year look like?',
   'Okay. What do you actually want, if nobody was watching?',
-  'Yeah, that\'s a big one. Who could you talk it through with in daylight?'] },
+  'That\'s a big one. Who could you talk it through with in daylight?'] },
 regret: { b: 'And some of this sounds like it can still be put right.', r: [
   'That sounds like a rough day, and it\'s clear you care about putting it right. That matters. Which of these can actually be repaired, and which just need letting go?',
   'Most things feel more broken at night than in daylight. Some can be mended with a message or an apology; some just have to be lived with and learned from. What\'s one small repair you could make tomorrow?',
@@ -292,8 +306,8 @@ regret: { b: 'And some of this sounds like it can still be put right.', r: [
   'You don\'t have to fix everything tomorrow, just one thing. Which one would make the biggest difference?',
   'If a friend told you they\'d had a day like this, you\'d help them find one thing to do next, not list everything they got wrong. What\'s the one thing?'],
   f: ['Okay. Would a short message or an apology help with any of it?',
-  'That makes sense. And the parts you can\'t fix, what would it take to let them be?',
-  'Yeah. When tomorrow could you do that one small thing?'] },
+  'And the parts you can\'t fix, what would it take to let them be?',
+  'When tomorrow could you do that one small thing?'] },
 deceived: { b: 'And being lied to by someone you trusted hurts on top of everything.', r: [
   'Finding out {N} hasn\'t been honest with you is a real shock, especially when you\'d started to like them. The hurt and the confusion both make sense. What do you know for sure about {N} right now?',
   'Liking someone who lied to you doesn\'t make you foolish. You liked who {N} seemed to be, and that says something good about you. Which parts of what {N} told you do you think were true?',
@@ -301,32 +315,44 @@ deceived: { b: 'And being lied to by someone you trusted hurts on top of everyth
   'That\'s a lot to take in. You don\'t have to decide tonight what it means or what to do. Has anything they said been checked, like a video call or meeting in person?',
   'It makes sense to feel hurt and a bit foolish, but trusting people isn\'t a flaw. The lying is on them, not you. Who could you talk this through with, someone who\'d be on your side?',
   'Oh, that hurts. How did you find out?'],
-  f: ['That makes sense. Have you ever spoken on a video call or met in person?',
+  f: ['Have you ever spoken on a video call or met in person?',
   'Okay. What would you need from them before you could trust anything they say now?',
-  'Yeah, that\'s a lot to hold. Is any money or personal information involved that you\'d want to protect?'] },
+  'That\'s a lot to hold. Is any money or personal information involved that you\'d want to protect?'] },
 social: { b: 'And other people are thinking about you far less than you fear.', r: [
   'Most people at a gathering are busy wondering how they came across. Who did you have a decent moment with?',
   'Feeling awkward around people is really common, even for people who look relaxed. What would you like to be a bit easier next time?',
   'You don\'t have to be the funniest person in the room to be liked. Who\'s one person you feel at ease with?',
   'Fitting in is less about being the same and more about finding the few who get you. Where have you felt most like yourself with people?',
   'A quiet night in isn\'t failing at being social. What kind of company do you actually enjoy?'],
-  f: ['That makes sense. What\'s the bit you\'re dreading most?',
+  f: ['What\'s the bit you\'re dreading most?',
   'Okay. Could you plan a way to leave early, just so you know it\'s there?',
-  'Yeah. Has it ever gone better than you expected?'] }
+  'Has it ever gone better than you expected?'] }
 };
 
 /* Replies to short follow-ups that keep the current topic. */
 var FOLLOW = {
+  greet: ['Hi. I\'m here. What\'s on your mind tonight?', 'Hello. How are you doing tonight, honestly?', 'Hey. What\'s keeping you up?'],
+  notgreat: ['I\'m sorry it\'s not a good night. What\'s going on?', 'Ah, I\'m sorry. Do you want to tell me what\'s been happening?', 'That\'s okay, you don\'t have to be fine. What\'s weighing on you?'],
+  ok: ['Good. Is anything else still on your mind before you try to rest?', 'Okay. Be kind to yourself tonight. Is there anything else going round?'],
   thanks: ['You\'re welcome. Is there anything else still going round?', 'Any time. Do you feel a little lighter, or is there more?'],
-  silence: ['Ah, so you\'re still waiting to hear back. Silence gets really loud at night, but most of the time it just means someone\'s busy. When would you normally expect a reply?',
-    'Waiting on a reply is horrible, because your mind writes the answer for them. What\'s the most ordinary reason they might not have replied yet?',
+  silence: ['Waiting to hear back is horrible, and silence gets loud at night. When would you normally expect a reply?',
+    'Your mind\'s writing their answer for them. What\'s the most ordinary reason they might not have replied yet?',
     'That silence is doing a lot of work in your head tonight. Is there anything you can do before they reply, or is it just waiting?'],
-  idk: ['That\'s fine, you don\'t have to know tonight. What\'s the smallest bit of it you do know?', 'Not knowing is allowed. If you had to guess, what would you say?', 'That\'s okay. Shall we just park it on tomorrow\'s list?'],
+  idk: ['That\'s fine, you don\'t have to know tonight. What\'s the smallest bit of it you do know?', 'Not knowing is allowed. If you had to guess, what would you say?', 'That\'s okay. What does it feel like, even if you can\'t explain it?'],
+  whatdo: ['You don\'t have to work it all out tonight. What\'s one thing you\'re sure you want, or don\'t want?', 'That\'s a hard place to be. What would a kind next step for yourself look like, even a small one?', 'Let\'s not solve all of it now. What\'s the very next thing, just for tomorrow morning?'],
+  shouldtext: ['If it\'s playing on your mind, a short, light message usually helps more than it costs. Something like "Hope that didn\'t come out wrong earlier" is plenty. Would that feel okay to send tomorrow?',
+    'You could, and it doesn\'t need to be a big apology. Would a quick, friendly message in the morning feel better than one sent now?',
+    'If you\'d feel lighter for sending it, it\'s probably worth it; just keep it short. Could it wait until the morning, when it\'ll come out kinder?'],
   no: ['Okay, fair enough. What would help a bit more right now?', 'That\'s alright. What feels more true, then?', 'Fair. What\'s the part that\'s bothering you most?'],
-  yes: ['Okay. Can you tell me a bit more about that?', 'Good, hold on to that. What would make tomorrow a bit easier?', 'Okay. Could you write that down so your head can let go of it for now?', 'That\'s worth noticing. How does it feel to say it?'],
+  yes: ['Okay. Can you tell me a bit more about that?', 'Okay. What would that look like tomorrow, in practice?', 'Mm, okay. What\'s the first small bit of it you could do?'],
   more: ['Go on, I\'m listening. What happened next?', 'That sounds like it\'s been building. What\'s the hardest bit?', 'Mm. How are you feeling about it right now, this minute?']
 };
 var KINDS = [
+  ['greet', /^ ?(hi|hey|hello|hiya|heya|yo|evening|good evening|hi there|hey there|hello there)\s*$/],
+  ['notgreat', /^ ?(not (great|good|ok|okay|well|so good|too good|amazing|the best)|bad|awful|rubbish|crap|terrible|meh|been better|could be better|struggling)\b/],
+  ['shouldtext', /\bshould i (text|message|msg|call|ring|reply|say sorry|apologi[sz]e|reach out|say something)\b/],
+  ['whatdo', /\b(don'?t|dont|do not) know what to do\b|\bwhat (do|should) i do\b|\bwhat now\b/],
+  ['ok', /^ ?(ok|okay|k|alright|sure|will do|i will|i'?ll try|ill try|fair|fair enough)\s*$/],
   ['thanks', /\b(thanks|thank you|ty|cheers|thx)\b/],
   ['silence', /\b(didn'?t|hasn'?t|haven'?t|hadn'?t|never|not|won'?t|wont) (reply|replied|respond|responded|answer|answered|text(ed)? (me )?back|got back|get back|message(d)? (me )?back|call(ed)? (me )?back)\b|\bon (read|seen)\b|\bignor(ed|ing) (me|my)\b|\bno (reply|response|answer)\b|\bstill waiting\b/],
   ['idk', /^ ?(idk|dunno|i don'?t know|i dont know|not sure|no idea|i'?m not sure|im not sure|no clue)\b/],
@@ -334,8 +360,53 @@ var KINDS = [
   ['yes', /^ ?(yes|yeah|yea|yep|ya|yh|yup|sure|i guess|maybe|kind of|kinda|probably|true|exactly|right|ok|okay)\b/]
 ];
 
-var ACKS = ['That\'s a lot to carry at this hour.', 'Oh, that sounds hard.', 'Thank you for telling me.', 'I\'m glad you wrote it down.', 'That sounds really hard to sit with.', 'Nights are the worst for this.'];
+/* Openers are rare and never twice in a row; most replies just start. */
+var ACKS = ['Oh, that sounds hard.', 'Thank you for telling me.', 'I\'m glad you wrote it down.', 'That\'s a lot.', 'I hear you.', 'Ah, that\'s rough.'];
 var ECHO = ['"{E}." That\'s a hard thought to have on a loop.', '"{E}." I can see why that\'s keeping you up.', '"{E}." That\'s a heavy one for this hour.'];
+
+/* Self-worth words get their own replies. {F} is how it feels, {Q} the word itself (only for single adjectives). */
+var SW = ['Feeling {F} is a horrible weight to carry at night, and it\'s almost never the whole truth about a person. What\'s made you feel like this today?',
+  '"{Q}" is a big, harsh word for a tired brain to use. If a friend said it about themselves, would you agree with them?',
+  'That feeling lies, especially late at night. What\'s one thing you did today, however small, that says otherwise?'];
+var SW_FEEL = { 'a failure': 'like a failure', 'a burden': 'like a burden', 'hate myself': 'this way about yourself', 'hate my self': 'this way about yourself', 'hate myself': 'this way about yourself', 'good for nothing': 'good for nothing', 'waste of space': 'like a waste of space' };
+
+/* Extra replies some topics have: p = [pattern, reply] for a specific moment, t = when they give a time ({T}), n = "what do I do now". */
+var EXTRA = {
+  comparison: { p: [[/\b(engaged|married|pregnant|promoted|bought a house|new job)\b/, 'That can sting even when you\'re happy for them. Both feelings are allowed at once. What is it about their news that hits hardest?']] },
+  lonely: { p: [[/\b(text|texts|message|messages) me first|start (the )?conversations?|have to start|always the one/, 'Always being the one who reaches out is tiring, and it can start to feel like proof nobody cares. Often it just means the other person is more passive, not that they don\'t like you. Who\'s someone who does reply warmly when you start?'],
+    [/\b(don'?t|dont) (like|want) me|hate me|find me annoying|i'?m annoying/, 'That\'s the fear talking, and it\'s a convincing one at night. If they really didn\'t like you, would they still reply when you message?']] },
+  spotlight: { p: [[/\b(didn'?t|did not|never) say anything|nobody said|no one said/, 'If nobody said anything, the look might have been about something else entirely: their day, their inbox, their own worries. What would you think if a colleague told you this story?']] },
+  crying: { p: [[/(don'?t|dont) (even )?know why|no reason|over nothing/, 'You don\'t need a reason. Sometimes tears are just the body letting go of a lot at once. Has it been a heavy few weeks?']] },
+  perfectionism: { p: [[/\b(rewrit\w*|rewrote|redo\w*|reword\w*|tweak\w*) /, 'That long on one thing usually means it stopped being about the thing a while ago. What would a version that\'s just clear, not perfect, look like?'],
+    [/\bperfect\b/, 'Most people read a message once, quickly, and move on. What\'s the worst realistic thing that happens if it\'s just good?']] },
+  work: { p: [[/\binterview/, 'Nearly everyone\'s nervous before an interview, and the people interviewing expect it. What\'s the question you\'re most worried they\'ll ask?'],
+    [/\b(freeze|go blank|goes blank|mind blank|forget what to say)/, 'If you freeze, you can pause, breathe and say "Let me think about that for a second." It reads as thoughtful, not lost. Could you practise that one line before you go?']] },
+  worry: { p: [[/\b(freeze|go blank|goes blank|mind blank|forget what to say)/, 'If you freeze, you can pause, breathe and say "Let me think about that for a second." It reads as thoughtful, not lost. Could you practise that one line before you go?']] },
+  imposter: { p: [[/\b(promot\w*|got the job|hired|offered|passed|award|praised|good feedback|pay rise)\b/, 'That\'s evidence, not luck. Nobody gets promoted by accident; someone looked at your work and decided. What did they see that you\'re not giving yourself credit for?']] },
+  caring: { p: [[/\b(serious|bad news|worse|spread|not good|cancer|critical)\b/, 'Oh, that\'s frightening to hear. Whatever happens next, you don\'t have to hold it on your own. Who\'s with you in this?']],
+    t: ['Waiting until {T} is its own kind of hard, especially at night. What would help you get through the days until then?'],
+    n: ['Mostly, just being there is the thing, and you already are. What would help you feel less alone with it?'] },
+  money: { t: ['{T} gives you a bit of room, which helps. {WHO} will usually take a call before it\'s due much better than silence after. Could you ring them tomorrow?'],
+    n: ['Start with the most urgent one and a single phone call. Free debt advice services can help you work out the rest. Which one is most urgent?'] },
+  health: { t: ['So, {T}. Waiting is often the hardest part. What could help you get through until then?'] },
+  exams: { t: ['{T} isn\'t long, but it\'s enough to do something useful. Which topic would help most to look at first?'] },
+  deceived: { p: [[/\b(married|has a wife|has a husband|has a girlfriend|has a boyfriend|engaged)\b/, 'That\'s a big lie, not a small one. It\'s fair to feel shocked, hurt and a bit foolish all at once, even though you\'re not. How are you feeling about it right now?']],
+    n: ['You don\'t have to decide anything tonight. When someone\'s lied about who they are, it\'s fair to step back until you know what\'s real. What would you need to know before deciding?',
+    'It\'s okay to protect yourself first while you work out what\'s true. Is there someone you trust who could help you look at it clearly?'] },
+  regret: { n: ['Start with the one that matters most; usually that\'s a person, not a thing. Who would you want to put it right with first?'] },
+  friendrift: { p: [[/\b(upset (her|him|them)|my fault|did something|said something)\b/, 'Not knowing what you did is horrible, because you can\'t fix it or let it go. Could you send a short message saying you\'ve noticed and you\'d like to understand?']],
+    n: ['A short, honest message is usually the way in: "I feel like something\'s off between us. Have I upset you?" Would you feel okay sending something like that?'] },
+  setback: { p: [[/\b(broke up|broken up|dumped|ended it|ended things|split up|left me|break ?up)\b/, 'I\'m so sorry. A breakup leaves a strange quiet, especially at night when you\'d normally have talked. How are you doing with it tonight?'],
+    [/\b(checking|check|stalking|looking at|keep looking at) (her|his|their)\b/, 'Checking their page keeps the wound open, even though it feels like it\'ll help. Could you mute them for a while, just for your own sake?']] },
+  relationships: { p: [[/\b(checking|check|stalking|looking at|keep looking at) (her|his|their)\b/, 'Checking their page at night only feeds the worry. Could you put the phone in another room for tonight?']] },
+  home: { n: ['If you\'re ever in danger, call 999. Otherwise, the next step is telling one adult you trust. Who could that be?'] }
+};
+
+var TIME = /\b(today|tonight|tomorrow|(?:on |this |next )?(?:monday|tuesday|wednesday|thursday|friday|saturday|sunday)|next (?:week|month)|(?:in )?(?:a|one|two|three|four|five|six|\d+|a few|a couple of) (?:days?|weeks?|months?))\b/;
+var YOUNG = /\b(?:i'?m|im|i am) (1[0-7]|[89])\b|\b(1[0-7]) ?(?:y\/?o|years old)\b/;
+var YOUNG_HOME = 'Thank you for telling me. At {AGE} you shouldn\'t have to deal with this on your own. Childline is free on 0800 1111, day or night, or online at childline.org.uk, and a teacher or another adult you trust can help too. If you\'re ever in danger, call 999. Is there somewhere you feel safe tonight?';
+/* Topics that are context more than the point: never added as a second line. */
+var NO_BRIDGE = { work: 1 };
 
 /* Language-pattern cues: small notes added once when a pattern shows up. */
 var CUES = [
@@ -415,7 +486,7 @@ function echoOf(text) {
 function splitQ(s) { var m = s.match(/^(.*[.!;])\s+([^.!?;]*\?)$/); return m ? [m[1], m[2]] : ['', s]; }
 
 var MOOD = { worry: 1, sleep: 1 };
-var PERSON = { grief: 1, caring: 1, relationships: 1, family: 1, deceived: 1 };
+var PERSON = { friendrift: 1, home: 1, grief: 1, caring: 1, relationships: 1, family: 1, deceived: 1 };
 var NOT_NAMES = /^(I|Im|Ive|Id|Ill|My|Me|She|He|They|Her|His|Their|We|You|Your|The|A|An|It|Its|And|But|So|Or|If|When|Why|What|How|Who|Talking|Today|Tonight|Yesterday|Tomorrow|Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday|January|February|March|April|May|June|July|August|September|October|November|December|God|Allah|OK|Ok|Okay|Mum|Mom|Dad|English|Instagram|Insta|Facebook|Snapchat|Tinder|Hinge|Bumble|Whatsapp|WhatsApp|Google|Christmas|Eid|Ramadan|London|Lahore|Karachi|Islamabad|Uni|University|School|Please|Sorry|Thanks|Hi|Hello|Just|Also|Now|Then|This|That|There|Lol|Idk|Not|No|Yes|Yeah)$/;
 
 /* A first name, if the message gives one, for replies that use it. Letters only. */
@@ -452,61 +523,94 @@ Conversation.prototype.reply = function (text) {
   if (isUnsafe(text)) return { safety: true, text: SAFE_REPLY, topics: [] };
   var nm = nameOf(text); if (nm) this.name = nm;
   var n = norm(text), words = n.trim().split(' ').length, r = rank(text), self = this;
+  this.context = (this.context || '') + n;
   var top = r[0] && r[0].score >= 2 ? r[0] : null;
-  var kind0 = kindOf(norm(text));
+  var kind = kindOf(n), rep = null, prefix = '', mode = 'topic', care = false;
   /* short asides and silence inside a conversation stay with the active topic */
-  var strong = top && (top.score >= 3 || words > 12) && !(this.topic && (kind0 === 'silence' || words <= 5 && top.score < 4));
-  var kind = kindOf(n), rep = null, prefix = '', mode;
+  var strong = top && (top.score >= 3 || words > 12) && !(this.topic && (kind === 'silence' || words <= 5 && top.score < 4));
   /* "useless", "a burden" and the like always get a self-worth reply, even after "idk" or "lol" */
-  var selfWorth = SELF_WORTH.test(n);
-  if (selfWorth) { top = { topic: 'selfcritic', score: 9 }; strong = true; kind = 'more'; }
+  var sw = n.match(SELF_WORTH);
+  if (sw) { top = { topic: 'selfcritic', score: 9 }; strong = true; }
   /* "she has tests on friday" after talking about mum stays about mum, and tests mean medical ones */
-  if (!selfWorth && this.topic && PERSON[this.topic] && (THIRD.test(n) || this.topic === 'caring' && MEDICAL.test(n))) {
-    top = { topic: this.topic, score: top ? top.score : 3 };
+  if (!sw && this.topic && PERSON[this.topic] && (THIRD.test(n) || this.topic === 'caring' && MEDICAL.test(n))) {
+    top = { topic: this.topic, score: top ? top.score : 3 }; strong = false;
     r = r.filter(function (x) { return x.topic !== 'health' && x.topic !== 'exams'; });
   }
   /* a short "what if it goes wrong" or "can't sleep" inside a bigger topic stays with the bigger topic */
-  if (top && this.topic && MOOD[top.topic] && !MOOD[this.topic] && words <= 10) top = { topic: this.topic, score: top.score };
+  if (top && this.topic && MOOD[top.topic] && !MOOD[this.topic] && words <= 10) { top = { topic: this.topic, score: top.score }; strong = false; }
+  var young = n.match(YOUNG);
 
-  if (this.topic && words <= 14 && (!strong || top.topic === this.topic && kind !== 'more')) {
-    /* A follow-up: stay on the active topic. */
+  if (young && (this.topic === 'home' || top && top.topic === 'home')) {
+    rep = YOUNG_HOME.replace('{AGE}', young[1] || young[2]); top = { topic: 'home' }; mode = 'care'; care = true;
+  } else if (sw) {
+    var w = sw[1], adj = /^(useless|worthless|pathetic)$/.test(w);
+    rep = this.pick(SW.filter(function (x) { return adj || x.indexOf('{Q}') < 0; }));
+    if (rep) rep = rep.replace('{F}', SW_FEEL[w] || w).replace('{Q}', w.charAt(0).toUpperCase() + w.slice(1));
+    else rep = this.pick(VOICE.selfcritic.f) || this.pick(VOICE.selfcritic.r);
     mode = 'follow';
-    rep = (kind === 'more' ? this.pick(VOICE[this.topic].f) : this.pick(FOLLOW[kind])) || this.pick(VOICE[this.topic].f) || this.pick(VOICE[this.topic].r) || this.pick(FOLLOW.more);
-    top = { topic: this.topic, score: 0 };
+  } else if (!top && (kind === 'greet' || kind === 'notgreat') && !this.topic) {
+    rep = this.pick(FOLLOW[kind]); mode = 'plain';
+  } else if (this.topic && words <= 8 && r.length >= 2 && r[1].score >= 2 && r[0].topic !== this.topic && r[1].topic !== this.topic && !MOOD[r[0].topic] && !MOOD[r[1].topic]) {
+    /* "work mostly. and my dad": two new things named in a short answer */
+    var a1 = T[r[0].topic].name, b1 = T[r[1].topic].name;
+    rep = a1.charAt(0).toUpperCase() + a1.slice(1) + ' and ' + b1 + ', that\'s two heavy things at once. Which one\'s louder tonight?';
+    top = r[0]; mode = 'follow';
+  } else if (this.topic && words <= 14 && (!strong || top.topic === this.topic)) {
+    mode = 'follow';
+    var tp = this.topic, ex = EXTRA[tp] || {}, others = r.filter(function (x) { return x.score >= 2 && x.topic !== tp; });
+    var tm = n.match(TIME);
+    if (!rep && ex.p) for (var i = 0; i < ex.p.length && !rep; i++) if (ex.p[i][0].test(n) && !this.said[ex.p[i][1]]) { rep = ex.p[i][1]; this.said[rep] = 1; }
+    if (!rep && tm && ex.t) {
+      var who = /rent|landlord/.test(this.context) ? 'Your landlord' : /loan|credit|klarna|lender/.test(this.context) ? 'The lender' : 'Whoever it\'s owed to';
+      var tw = tm[1].replace(/^(on|this|in) /, '');
+      tw = /day$/.test(tw) ? tw.charAt(0).toUpperCase() + tw.slice(1) : tw;
+      rep = this.pick(ex.t); if (rep) rep = rep.replace('{T}', tw).replace('{WHO}', who).replace(/^([a-z])/, function (c) { return c.toUpperCase(); });
+    }
+    if (!rep && kind === 'whatdo') rep = this.pick(ex.n) || this.pick(FOLLOW.whatdo);
+    if (!rep && kind === 'shouldtext') rep = this.pick(FOLLOW.shouldtext);
+    /* a bare "yeah" gets a short follow-up; anything with more in it gets the topic's own */
+    if (!rep && (kind === 'thanks' || kind === 'silence' || kind === 'ok' || words <= 6 && FOLLOW[kind] && kind !== 'more')) rep = this.pick(FOLLOW[kind]);
+    rep = rep || this.pick(VOICE[tp].f) || this.pick(VOICE[tp].r) || this.pick(FOLLOW.more);
+    top = { topic: tp, score: 0 };
   } else if (top) {
-    mode = 'topic';
-    rep = this.pick(VOICE[top.topic].r) || this.pick(VOICE[top.topic].f);
+    if (kind === 'shouldtext') rep = this.pick(FOLLOW.shouldtext);
+    var ep = (EXTRA[top.topic] || {}).p || [];
+    for (var j = 0; j < ep.length && !rep; j++) if (ep[j][0].test(n) && !this.said[ep[j][1]]) { rep = ep[j][1]; this.said[rep] = 1; }
+    rep = rep || this.pick(VOICE[top.topic].r) || this.pick(VOICE[top.topic].f);
     if (!rep && r[1] && r[1].score >= 2) { top = r[1]; rep = this.pick(VOICE[top.topic].r); }
   } else if (this.topic) {
     mode = 'follow';
-    rep = this.pick(VOICE[this.topic].f) || this.pick(FOLLOW.more);
+    rep = (kind === 'whatdo' && (this.pick((EXTRA[this.topic] || {}).n) || this.pick(FOLLOW.whatdo))) || this.pick(VOICE[this.topic].f) || this.pick(FOLLOW.more);
     top = { topic: this.topic, score: 0 };
   }
   if (!rep) {
     var f = FALLBACK[Math.min(this.fb++, FALLBACK.length - 1)];
     return { safety: false, text: f, topics: [], fallback: true };
   }
+  if (mode === 'plain') return { safety: false, text: rep, topics: [] };
 
   var changed = top.topic !== this.topic;
-  if (mode === 'topic') {
-    /* Sometimes hand their words back, sometimes acknowledge first, sometimes just answer. */
+  var sq = splitQ(rep), body = sq[0], len = (body.match(/[.!;](\s|$)/g) || []).length;
+  if (mode === 'topic' && len <= 2 && !this.lastPrefix) {
+    /* Sometimes hand their words back, sometimes acknowledge, mostly just answer. */
     var e = changed ? echoOf(text) : '', roll = Math.random();
-    if (e && roll < 0.5) prefix = (this.pick(ECHO) || '').replace('{E}', e);
-    else if ((changed || roll < 0.75) && !/^(Oh|Oof|That|Of course|Yeah|Honestly)/.test(rep)) prefix = this.lastPrefix && !changed ? '' : (this.pick(ACKS) || '');
+    if (e && roll < 0.4) prefix = (this.pick(ECHO) || '').replace('{E}', e);
+    else if (roll < (changed ? 0.35 : 0.15) && !/^(Oh|Oof|Ah|That|Of course|Yeah|Honestly|I'm)/.test(rep) && !/\b(lol|lmao|haha|im fine|i'm fine)\b/.test(n)) prefix = this.pick(ACKS) || '';
   }
   this.lastPrefix = prefix;
-  var sq = splitQ(rep), parts = [prefix, sq[0]];
-  if (mode === 'topic') {
+  var parts = [prefix, body];
+  if (mode === 'topic' && len <= 1) {
+    /* a second topic only when it's clearly part of what they meant */
     var second = r.filter(function (x) { return x.topic !== top.topic; })[0];
-    if (second && second.score >= 2 && second.score >= top.score * 0.6) parts.push(VOICE[second.topic].b);
-    CUES.forEach(function (c, i) { if (!self.cued[i] && c[0].test(n)) { self.cued[i] = 1; parts.push(c[1]); } });
+    if (second && second.score >= 4 && second.score >= top.score * 0.8 && !NO_BRIDGE[second.topic] && VOICE[second.topic]) parts.push(VOICE[second.topic].b);
+    else CUES.forEach(function (c, i) { if (!self.cued[i] && c[0].test(n) && parts.length < 3) { self.cued[i] = 1; parts.push(c[1]); } });
   }
   parts.push(sq[1]);
   this.topic = top.topic;
-  return { safety: false, text: parts.filter(Boolean).join(' ').replace(/{N}/g, this.name), topics: r.map(function (x) { return x.topic; }), topic: top.topic, changed: changed,
-    page: T[top.topic].page, ch: T[top.topic].ch, name: T[top.topic].name };
+  return { safety: false, care: care, text: parts.filter(Boolean).join(' ').replace(/{N}/g, this.name), topics: r.map(function (x) { return x.topic; }), topic: top.topic, changed: changed,
+    page: care ? '' : T[top.topic].page, ch: T[top.topic].ch, name: T[top.topic].name };
 };
 
-var api = { isUnsafe: isUnsafe, rank: rank, score: score, Conversation: Conversation, TOPICS: T, VOICE: VOICE, FOLLOW: FOLLOW, ACKS: ACKS, ECHO: ECHO, FALLBACK: FALLBACK, SAFE_REPLY: SAFE_REPLY };
+var api = { EXTRA: EXTRA, SW: SW, isUnsafe: isUnsafe, rank: rank, score: score, Conversation: Conversation, TOPICS: T, VOICE: VOICE, FOLLOW: FOLLOW, ACKS: ACKS, ECHO: ECHO, FALLBACK: FALLBACK, SAFE_REPLY: SAFE_REPLY };
 if (typeof module !== 'undefined' && module.exports) module.exports = api; else root.TalkEngine = api;
 })(this);
