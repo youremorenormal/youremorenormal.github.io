@@ -127,19 +127,23 @@ function saveImage(L) {
 draw();
 
 /* ---------- Part 3: talk it through ---------- */
-var conv = new TalkEngine.Conversation(), chat = $('chat');
-function add(cls, h) { var d = document.createElement('div'); d.className = 'msg ' + cls; d.innerHTML = h; chat.appendChild(d); chat.scrollTop = chat.scrollHeight; }
-add('bot', 'Hello. What is still going round your head tonight? Write it however it comes out.');
+var conv = new TalkEngine.Conversation(), chat = $('chat'), sent = 0, busy = false;
+function add(cls, h) { var d = document.createElement('div'); d.className = 'msg ' + cls; d.innerHTML = h; chat.appendChild(d); chat.scrollTop = chat.scrollHeight; return d; }
+add('bot', 'Hello. What’s still going round your head tonight? Write it however it comes out.');
 $('talk-form').addEventListener('submit', function (e) {
-  e.preventDefault(); var v = $('say').value.trim(); if (!v) return;
+  e.preventDefault(); var v = $('say').value.trim(); if (!v || busy && !TalkEngine.isUnsafe(v)) return; /* a crisis message is never held back */
   add('me', esc(v)); $('say').value = '';
   var r = conv.reply(v);
   if (r.safety) {
     add('bot safe', esc(r.text).replace('findahelpline.com', '<a href="https://findahelpline.com/" rel="noopener" target="_blank">findahelpline.com</a>').replace('116 123', '<a href="tel:116123">116 123</a>').replace('0311 7786264', '<a href="tel:+923117786264">0311 7786264</a>').replace('text 988', 'text <a href="tel:988">988</a>'));
     return;
   }
-  var more = r.page ? '<br><span class="small">More on ' + esc(r.name) + ': <a href="' + F + r.page + '/">Chapter ' + r.ch + '</a></span>' : '';
-  add('bot', esc(r.text) + more);
+  sent++;
+  /* the chapter link only when the topic changes, or every third reply */
+  var more = r.page && (r.changed || sent % 3 === 0) ? '<br><span class="small">More on ' + esc(r.name) + ': <a href="' + F + r.page + '/">Chapter ' + r.ch + '</a></span>' : '';
+  busy = true;
+  var dots = add('bot typing', '<span aria-label="Typing">&hellip;</span>');
+  setTimeout(function () { dots.remove(); add('bot', esc(r.text) + more); busy = false; }, Math.min(900 + 25 * r.text.length, 3500));
 });
 $('say').addEventListener('keydown', function (e) { if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); $('talk-form').requestSubmit(); } });
 })();
