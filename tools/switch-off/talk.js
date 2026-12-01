@@ -380,6 +380,10 @@ function echoOf(text) {
 function splitQ(s) { var m = s.match(/^(.*[.!;])\s+([^.!?;]*\?)$/); return m ? [m[1], m[2]] : ['', s]; }
 
 var MOOD = { worry: 1, sleep: 1 };
+var PERSON = { caring: 1, relationships: 1, family: 1 };
+var THIRD = /^ ?(she|he|they|her|his|their|she's|he's|they're|shes|hes|theyre)\b/;
+var MEDICAL = /\b(tests?|results?|scans?|appointments?|biopsy|operation|surgery|bloods|consultant|ward|doctors?|treatment)\b/;
+var SELF_WORTH = /\b(useless|worthless|a failure|pathetic|a burden|hate myself|hate my ?self|good for nothing|waste of space)\b/;
 
 function kindOf(n) { for (var i = 0; i < KINDS.length; i++) if (KINDS[i][1].test(n)) return KINDS[i][0]; return 'more'; }
 
@@ -402,15 +406,21 @@ Conversation.prototype.reply = function (text) {
   /* short asides and silence inside a conversation stay with the active topic */
   var strong = top && (top.score >= 3 || words > 12) && !(this.topic && (kind0 === 'silence' || words <= 5 && top.score < 4));
   var kind = kindOf(n), rep = null, prefix = '', mode;
-  /* "she has an operation" after talking about mum stays about mum */
-  if (top && this.topic === 'caring' && top.topic === 'health') { top = { topic: 'caring', score: top.score }; r = r.filter(function (x) { return x.topic !== 'health'; }); }
+  /* "useless", "a burden" and the like always get a self-worth reply, even after "idk" or "lol" */
+  var selfWorth = SELF_WORTH.test(n);
+  if (selfWorth) { top = { topic: 'selfcritic', score: 9 }; strong = true; kind = 'more'; }
+  /* "she has tests on friday" after talking about mum stays about mum, and tests mean medical ones */
+  if (!selfWorth && this.topic && PERSON[this.topic] && (THIRD.test(n) || this.topic === 'caring' && MEDICAL.test(n))) {
+    top = { topic: this.topic, score: top ? top.score : 3 };
+    r = r.filter(function (x) { return x.topic !== 'health' && x.topic !== 'exams'; });
+  }
   /* a short "what if it goes wrong" or "can't sleep" inside a bigger topic stays with the bigger topic */
   if (top && this.topic && MOOD[top.topic] && !MOOD[this.topic] && words <= 10) top = { topic: this.topic, score: top.score };
 
   if (this.topic && words <= 14 && (!strong || top.topic === this.topic && kind !== 'more')) {
     /* A follow-up: stay on the active topic. */
     mode = 'follow';
-    rep = this.pick(FOLLOW[kind]) || this.pick(VOICE[this.topic].f) || this.pick(VOICE[this.topic].r) || this.pick(FOLLOW.more);
+    rep = (kind === 'more' ? this.pick(VOICE[this.topic].f) : this.pick(FOLLOW[kind])) || this.pick(VOICE[this.topic].f) || this.pick(VOICE[this.topic].r) || this.pick(FOLLOW.more);
     top = { topic: this.topic, score: 0 };
   } else if (top) {
     mode = 'topic';
