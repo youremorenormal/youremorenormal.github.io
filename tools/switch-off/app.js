@@ -73,7 +73,9 @@ QS.forEach(function (q, i) {
   q[1].forEach(function (a, j) { html += '<label><input type="radio" name="q' + i + '" value="' + a[1] + '" required> ' + esc(a[0]) + '</label>'; });
   html += '</fieldset>';
 });
-form.innerHTML = html + '<button class="btn btn1" type="submit">See my result</button>';
+/* the page ships these pre-rendered (stamp-tool.py) so nothing jumps on load; built here only if missing */
+var QUIZ_HTML = html + '<button class="btn btn1" type="submit">See my result</button>';
+if (!form.querySelector('fieldset')) form.innerHTML = QUIZ_HTML;
 function list(a) { return '<ul>' + a.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul>'; }
 function showResult(answers) {
   var count = {}, best = null;
