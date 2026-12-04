@@ -4,20 +4,57 @@ var F = 'https://youremorenormal.com/feelings/';
 function $(id) { return document.getElementById(id); }
 function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
 
+/* ---------- saved on this device only ---------- */
+var KEY = 'ymn-switch-off', STATE = 'ymn-switch-off-state';
+function load(k, d) { try { return JSON.parse(localStorage.getItem(k)) || d; } catch (e) { return d; } }
+function put(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); $('fresh').hidden = false; } catch (e) { /* private mode: things just live on the page */ } }
+var state = load(STATE, {});
+function keep() { put(STATE, state); }
+
 /* ---------- Part 1: quiz ---------- */
 var TYPES = {
   r: { name: 'The Replayer', page: 'do-people-notice-my-mistakes', ch: 12, title: 'No One’s Watching',
-    text: 'At night your mind presses play on the day: the thing you said, the look on someone’s face, the email you sent. Each replay makes the moment feel bigger, though most people noticed far less than you think. The line to remember: fewer people are watching than you think.' },
+    feels: 'You get into bed and your mind presses play. The thing you said at lunch, the pause after your joke, the way someone glanced at their phone while you were talking. Each time it runs, the moment gets a little bigger and you get a little smaller in it.',
+    why: 'Psychologists call this the spotlight effect: the feeling that a light follows you around, showing every slip to the whole room. In studies by Thomas Gilovich and colleagues, people wearing an embarrassing T‑shirt guessed that far more people would remember it than actually did. Everyone else is busy under their own spotlight. Replaying feels like making sense of it, but mostly it just turns the volume up.',
+    tonight: ['Say the moment once, in one plain sentence, out loud or on paper. Then stop there.', 'Ask yourself: if a friend had done exactly this, how long would I think about it? Give yourself the same.', 'If something genuinely needs putting right, write the one-line message you’ll send tomorrow, and leave it there.', 'Put your phone face down for ten minutes and do nothing for anyone. Notice that nobody is watching.'],
+    week: ['Next time you hold back because people might see, write down who you expected to notice, and whether they did.', 'Notice one small slip someone else makes this week, and notice how quickly you forget it.'],
+    line: 'Fewer people are watching than you think.',
+    lean: 'Part of you also replays moments afterwards. Far fewer people noticed than it feels like at night.' },
   w: { name: 'The What-If-er', page: 'cant-stop-worrying-at-night', ch: 2, title: 'Your Brain Is Built to Worry',
-    text: 'Your mind runs ahead to everything that could go wrong tomorrow. That is not a flaw; it is an alarm doing its job at the wrong hour, sounding the same for burnt toast as for a fire. Worry feels like effort, so it feels like handling it. Giving the worry a size, rather than a fight, is usually what quietens it.' },
-  j: { name: 'The Self-Judge', page: 'why-am-i-so-hard-on-myself', ch: 6, title: 'The Voice in Your Head',
-    text: 'When the house goes quiet, a voice starts marking your day, and it marks hard. It says things you would never say to a friend. That voice is loud, but it is not the most accurate one you have, and you are allowed to answer it back in a kinder one.' },
-  c: { name: 'The Comparer', page: 'everyone-else-seems-to-have-it-figured-out', ch: 1, title: 'Why It’s Normal',
-    text: 'Late at night you line your life up against other people’s, usually their best bits against your tired ones. That comparison is never fair. Most of the people you measure yourself against are lying awake wondering the same thing about someone else.' },
+    feels: 'A message lands late, or something is planned for tomorrow, and within ten minutes you’ve been through every way it could go wrong. Your chest tightens as if it’s already happening. It feels like preparing. Mostly it’s going round the same loop.',
+    why: 'Your brain has an alarm built for danger, and like a good smoke alarm it goes off for burnt toast, because an alarm that waits until it’s sure is no use to anybody. Bad also weighs more than good in the mind; one long review of the research was simply called “Bad Is Stronger Than Good”. And when Lucas LaFreniere and Michelle Newman had people write their worries down and check them later, about nine in ten never came true.',
+    tonight: ['Set a timer for two minutes. Say the fear out loud, then say what you actually know. They’re often two different sentences.', 'Breathe out slowly, longer than the breath in, and say: “My alarm is doing its job.”', 'Ask: is there anything I can act on today? If not, it goes on tomorrow’s list in the sorter below.', 'Give the worry a size from one to ten. Night nearly always guesses high.'],
+    week: ['Write one worry down each day and check it a week later. Count how many came true.', 'Give worry a fifteen-minute slot in the daytime, so it has somewhere to go that isn’t bedtime.'],
+    line: 'Your alarm went off today, and you’re still here.',
+    lean: 'Part of you also runs ahead to what might go wrong. Most of those worries never arrive.' },
+  j: { name: 'The Self-Judge', page: 'why-am-i-so-hard-on-myself', ch: 6, title: 'Voice in Your Head',
+    feels: 'The house goes quiet and a voice starts marking your day. You forgot to reply, you sounded stupid, you should have done more. It speaks in your own voice, so it sounds like the truth. You’d never say any of it to a friend.',
+    why: 'Everyone talks to themselves, and plenty of it is useful. The trouble is the lines that arrive as verdicts. Across seven studies, Ethan Kross and colleagues found that people who talked to themselves using “you” or their own name, instead of “I”, stepped back from the situation and handled it more calmly. Distance doesn’t mean pretending it’s fine. It means hearing yourself the way a friend would.',
+    tonight: ['Catch the harshest line from today and write it down exactly as the voice said it.', 'Underneath, answer it the way a friend would, using your name. Keep the true part, drop the verdict.', 'Say your next thought about today in the third person: “Sam is tired and had a hard day.” Notice the difference.', 'Ask yourself whose voice that harsh line really sounds like.'],
+    week: ['For one day, keep a tally of the harsh lines. A number on a page is easier to argue with than a hum in your head.', 'Pick three of them and answer each one as a friend would, by name.'],
+    line: 'Keep the true part. Drop the verdict.',
+    lean: 'Part of you also marks your day harshly. Try answering that voice the way a friend would.' },
+  c: { name: 'The Comparer', page: 'everyone-else-seems-to-have-it-figured-out', ch: 1, title: 'Why It’s Normal to Feel Not Normal',
+    feels: 'Late at night you scroll, or you just think, and everyone seems further ahead: the house, the partner, the job, the calm. You hold your tired, messy inside up against their best outside, and you lose every time.',
+    why: 'In 2011 a team led by Alexander Jordan at Stanford found that people underestimate how often others feel bad, and see their own low feelings as more private than their good ones. So you see everyone else’s highlights and your own whole story. Researchers have also linked heavy social media use with more comparisons to people who seem to be doing better, and with lower self-esteem.',
+    tonight: ['Put your phone in another room for the last half hour before sleep.', 'Take the person you compared yourself to and imagine their whole day, not the photo: the bus, the bills, the 3am.', 'Write down one role you play and what it makes you hide. Other people are doing the same.', 'Make the comparison fair: your good day against their good day.'],
+    week: ['Next time someone asks how you are, try a true answer instead of “fine”. You may find you’re not the only one.', 'Notice what a comparison points at. If it’s something you want, write one small step towards it.'],
+    line: 'Just make the comparison fair.',
+    lean: 'Part of you also measures yourself against other people. Remember you’re seeing their outside, not their inside.' },
   d: { name: 'The Second-Guesser', page: 'how-to-decide-when-you-keep-asking-everyone', ch: 3, title: 'You May Already Know the Answer',
-    text: 'Your mind goes back and forth over a choice, then back again, as if one more lap will settle it. Often you already know what you would tell a friend in four minutes flat; it just gets buried under everyone else’s opinions.' },
+    feels: 'You lie there weighing it again: stay or go, send it or don’t, this one or that one. You’ve asked everyone. Each new opinion pulls you a different way, and your own view ends up buried somewhere underneath.',
+    why: 'Igor Grossmann and Ethan Kross called it Solomon’s Paradox: people reason more wisely about a friend’s problem than about their own. When they asked people to think about their own problem from the outside, in the third person, those people reasoned about it as wisely as others did about a friend’s. You may already know the answer; it’s just too close to see.',
+    tonight: ['Imagine a friend brought you this exact choice. Set a timer for three minutes and write what you’d tell them.', 'Read it back once. Notice which way you lean.', 'Write down the one piece of information you’re genuinely missing, if there is one.', 'Stop asking for tonight. No new opinion is coming at 1am.'],
+    week: ['Write a short letter from your clear-headed self, starting “Dear me”, with one step for this week.', 'Make one small decision quickly on purpose, and notice that nothing terrible happens.'],
+    line: 'You may already know the answer.',
+    lean: 'Part of you also goes back and forth on choices. Try answering as if a friend had asked you.' },
   l: { name: 'The List-Keeper', page: 'why-cant-i-finish-anything-perfectionism', ch: 11, title: 'Perfectly Unfinished',
-    text: 'At night your head becomes a to do list that never ends, full of things not finished and things not quite good enough. Each time you get close, the job grows. Deciding what done looks like, and writing the next step down, gives your mind permission to stop.' }
+    feels: 'Your head turns into a to do list that won’t end: the email you’ve rewritten four times, the project that’s nearly ready, the thing that isn’t good enough yet. Each time you get close, the job seems to grow.',
+    why: 'High standards aren’t the problem. Researchers describe a kind of perfectionism where your sense of worth rides on meeting the standard, so missing it turns into self-criticism and stopping feels unsafe. Large reviews that pool many studies have linked that pattern with stress and low mood. The answer isn’t lower standards; it’s deciding what done means before you start.',
+    tonight: ['Pick one unfinished thing and write what done means for it, in one line.', 'Write its very next step on tomorrow’s list in the sorter below, so your head can put it down.', 'Notice the thought “just five more minutes”, and stop anyway.', 'Name one thing you finished today, however small.'],
+    week: ['Leave three things at good enough on purpose. Before each, write what done means; after, write what actually happened.', 'Set a timer for one task and stop when it rings, even if part of you wants more.'],
+    line: 'Fix the finish line before you start, not while you work.',
+    lean: 'Part of you also keeps an endless list. Deciding what done means can let you stop.' }
 };
 var QS = [
   ['When you switch the light off, what usually comes first?', [['A moment from today that I keep seeing again', 'r'], ['Something that might go wrong tomorrow', 'w'], ['A list of what I didn’t get done', 'l'], ['A choice I still haven’t made', 'd']]],
@@ -36,25 +73,35 @@ QS.forEach(function (q, i) {
   html += '</fieldset>';
 });
 form.innerHTML = html + '<button class="btn btn1" type="submit">See my result</button>';
+function list(a) { return '<ul>' + a.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul>'; }
+function showResult(answers) {
+  var count = {}, best = null;
+  answers.forEach(function (v) { count[v] = (count[v] || 0) + 1; });
+  /* ties go to the type picked first in the quiz */
+  answers.forEach(function (v) { if (!best || count[v] > count[best]) best = v; });
+  var T = TYPES[best], out = $('quiz-result');
+  /* split answers: a second type picked at least twice */
+  var second = Object.keys(count).filter(function (x) { return x !== best && count[x] >= 2; }).sort(function (a, b) { return count[b] - count[a]; })[0];
+  out.innerHTML = '<p class="step">Your result</p><h3>' + T.name + '</h3><p>' + esc(T.feels) + '</p>' +
+    '<h4>Why it happens</h4><p>' + esc(T.why) + '</p>' +
+    '<h4>Try tonight</h4>' + list(T.tonight) + '<h4>Try this week</h4>' + list(T.week) +
+    '<blockquote><p>' + esc(T.line) + '</p><p class="small">A line to keep</p></blockquote>' +
+    '<p>This is the subject of Chapter ' + T.ch + ', &ldquo;' + esc(T.title) + '&rdquo;. <a href="' + F + T.page + '/">Read about this feeling</a>.</p>' +
+    (second ? '<h4>You also lean towards ' + TYPES[second].name + '</h4><p>' + esc(TYPES[second].lean) + ' <a href="' + F + TYPES[second].page + '/">Chapter ' + TYPES[second].ch + '</a></p>' : '') +
+    '<p><a class="btn btn2" href="#sorter">Next: empty your head</a></p>';
+  out.hidden = false;
+  return T.name;
+}
 form.addEventListener('submit', function (e) {
   e.preventDefault();
-  var count = {}, best = null;
-  for (var i = 0; i < QS.length; i++) { var v = form['q' + i].value; count[v] = (count[v] || 0) + 1; }
-  /* ties go to the type picked first in the quiz */
-  for (var k = 0; k < QS.length; k++) { var t = form['q' + k].value; if (!best || count[t] > count[best]) best = t; }
-  var T = TYPES[best], out = $('quiz-result');
-  var others = Object.keys(count).filter(function (x) { return x !== best; }).sort(function (a, b) { return count[b] - count[a]; });
-  out.innerHTML = '<p class="step">Your result</p><h3>' + T.name + '</h3><p>' + esc(T.text) + '</p>' +
-    (others.length ? '<p class="small">You also have a little of ' + others.slice(0, 2).map(function (x) { return TYPES[x].name; }).join(' and ') + '. Most people are a mix.</p>' : '') +
-    '<p>This is the subject of Chapter ' + T.ch + ', &ldquo;' + esc(T.title) + '&rdquo;. <a href="' + F + T.page + '/">Read about this feeling</a>.</p>' +
-    '<p><a class="btn btn2" href="#sorter">Next: empty your head</a></p>';
-  out.hidden = false; out.focus();
+  var answers = QS.map(function (q, i) { return form['q' + i].value; });
+  state.quiz = answers; keep();
+  showResult(answers); $('quiz-result').focus();
 });
 
 /* ---------- Part 2: sorter ---------- */
-var KEY = 'ymn-switch-off', items = [];
-try { items = JSON.parse(localStorage.getItem(KEY)) || []; } catch (e) { items = []; }
-function save() { try { localStorage.setItem(KEY, JSON.stringify(items)); } catch (e) { /* private mode: list just lives on the page */ } }
+var items = load(KEY, []);
+function save() { put(KEY, items); }
 function draw() {
   $('items').innerHTML = items.map(function (it, i) {
     return '<li class="' + (it.s === 'l' ? 'let' : '') + '"><span>' + esc(it.t) + '</span><div class="pick" role="group" aria-label="Sort this item">' +
@@ -81,13 +128,13 @@ var LINES = [
   'Done is a place you are allowed to stop.',
   'Small good things count, even on a grey day.'
 ];
-var line = LINES[Math.floor(Math.random() * LINES.length)];
+var line = state.morning || LINES[Math.floor(Math.random() * LINES.length)];
 function listText() {
   var t = items.filter(function (x) { return x.s === 't'; }), l = items.filter(function (x) { return x.s === 'l'; });
   return { t: t, l: l, text: 'My morning list\n' + (t.length ? t.map(function (x, i) { return (i + 1) + '. ' + x.t; }).join('\n') : 'Nothing that needs doing. Lovely.') +
     (l.length ? '\n\nLet go tonight: ' + l.length + (l.length === 1 ? ' thing' : ' things') : '') + '\n\n' + line + '\nyouremorenormal.com/tools/switch-off/' };
 }
-$('make').addEventListener('click', function () {
+function makeList() {
   var m = $('morning'), L = listText();
   if (!items.length) { m.innerHTML = '<p>Add a few things first, even small ones. Getting them out of your head is the point.</p>'; m.hidden = false; return; }
   var unsorted = items.filter(function (x) { return !x.s; }).length;
@@ -95,14 +142,16 @@ $('make').addEventListener('click', function () {
     '<h3>Your morning list</h3>' + (L.t.length ? '<ol>' + L.t.map(function (x) { return '<li>' + esc(x.t) + '</li>'; }).join('') + '</ol>' : '<p>Nothing that needs doing. Lovely.</p>') +
     (L.l.length ? '<p class="small">Let go tonight: ' + L.l.length + (L.l.length === 1 ? ' thing' : ' things') + '. They don&rsquo;t need you before morning.</p>' : '') +
     '<p><em>' + esc(line) + '</em></p><div class="row"><button class="btn btn1" type="button" id="copy">Copy</button><button class="btn btn2" type="button" id="img">Save as image</button><button class="btn btn2" type="button" id="clear">Start again</button></div><p class="small" id="note" aria-live="polite"></p>';
-  m.hidden = false; m.focus();
+  m.hidden = false;
+  state.morning = line; keep();
   $('copy').onclick = function () {
     var done = function () { $('note').textContent = 'Copied. It’s safe until morning.'; };
     if (navigator.clipboard) navigator.clipboard.writeText(L.text).then(done, function () { $('note').textContent = 'Copy did not work here. Try Save as image.'; });
   };
   $('img').onclick = function () { saveImage(L); };
-  $('clear').onclick = function () { items = []; save(); draw(); m.hidden = true; };
-});
+  $('clear').onclick = function () { items = []; save(); draw(); m.hidden = true; delete state.morning; keep(); };
+}
+$('make').addEventListener('click', function () { makeList(); $('morning').focus(); });
 function wrap(ctx, text, max) {
   var words = text.split(' '), out = [], cur = '';
   words.forEach(function (w) { var t = cur ? cur + ' ' + w : w; if (ctx.measureText(t).width > max && cur) { out.push(cur); cur = w; } else cur = t; });
@@ -127,23 +176,46 @@ function saveImage(L) {
 draw();
 
 /* ---------- Part 3: talk it through ---------- */
-var conv = new TalkEngine.Conversation(), chat = $('chat'), sent = 0, busy = false;
+var conv = new TalkEngine.Conversation(), chat = $('chat'), busy = false;
 function add(cls, h) { var d = document.createElement('div'); d.className = 'msg ' + cls; d.innerHTML = h; chat.appendChild(d); chat.scrollTop = chat.scrollHeight; return d; }
-add('bot', 'Hello. What’s still going round your head tonight? Write it however it comes out.');
+function show(m) {
+  if (m.me) return add('me', esc(m.t));
+  if (m.safe) return add('bot safe', esc(m.t).replace('findahelpline.com', '<a href="https://findahelpline.com/" rel="noopener" target="_blank">findahelpline.com</a>').replace('116 123', '<a href="tel:116123">116 123</a>').replace('0311 7786264', '<a href="tel:+923117786264">0311 7786264</a>').replace('text 988', 'text <a href="tel:988">988</a>'));
+  add('bot', esc(m.t) + (m.page ? '<br><span class="small">More on ' + esc(m.name) + ': <a href="' + F + esc(m.page) + '/">Chapter ' + esc(m.ch) + '</a></span>' : ''));
+}
+add('bot', 'Hello. What\u2019s still going round your head tonight? Write it however it comes out.');
+var log = state.chat || [], sent = state.sent || 0;
+Object.assign(conv, state.conv);
 $('talk-form').addEventListener('submit', function (e) {
   e.preventDefault(); var v = $('say').value.trim(); if (!v || busy && !TalkEngine.isUnsafe(v)) return; /* a crisis message is never held back */
-  add('me', esc(v)); $('say').value = '';
-  var r = conv.reply(v);
-  if (r.safety) {
-    add('bot safe', esc(r.text).replace('findahelpline.com', '<a href="https://findahelpline.com/" rel="noopener" target="_blank">findahelpline.com</a>').replace('116 123', '<a href="tel:116123">116 123</a>').replace('0311 7786264', '<a href="tel:+923117786264">0311 7786264</a>').replace('text 988', 'text <a href="tel:988">988</a>'));
-    return;
+  var mine = { me: 1, t: v }; show(mine); $('say').value = '';
+  var r = conv.reply(v), m = { t: r.text, safe: r.safety };
+  if (!r.safety) {
+    sent++;
+    /* the chapter link only when the topic changes, or every third reply */
+    if (r.page && (r.changed || sent % 3 === 0)) { m.page = r.page; m.ch = r.ch; m.name = r.name; }
   }
-  sent++;
-  /* the chapter link only when the topic changes, or every third reply */
-  var more = r.page && (r.changed || sent % 3 === 0) ? '<br><span class="small">More on ' + esc(r.name) + ': <a href="' + F + r.page + '/">Chapter ' + r.ch + '</a></span>' : '';
+  /* saved before the typing delay, so a reload cannot lose the reply */
+  log.push(mine, m); state.chat = log; state.conv = conv; state.sent = sent; keep();
+  if (r.safety) { show(m); return; }
   busy = true;
   var dots = add('bot typing', '<span aria-label="Typing">&hellip;</span>');
-  setTimeout(function () { dots.remove(); add('bot', esc(r.text) + more); busy = false; }, Math.min(900 + 25 * r.text.length, 3500));
+  setTimeout(function () { dots.remove(); show(m); busy = false; }, Math.min(900 + 25 * r.text.length, 3500));
 });
 $('say').addEventListener('keydown', function (e) { if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); $('talk-form').requestSubmit(); } });
+
+/* ---------- welcome back ---------- */
+var back = [];
+if (state.quiz) {
+  state.quiz.forEach(function (v, i) { var el = form.querySelector('[name="q' + i + '"][value="' + v + '"]'); if (el) el.checked = true; });
+  back.push('<a href="#quiz">your result, ' + showResult(state.quiz) + '</a>');
+}
+if (items.length) back.push('<a href="#sorter">your list of ' + items.length + (items.length === 1 ? ' thing' : ' things') + '</a>');
+if (state.morning && items.length) makeList();
+if (log.length) { log.forEach(show); back.push('<a href="#talk">our conversation</a>'); }
+if (back.length) { $('welcome').innerHTML = '<b>Welcome back.</b> Still here: ' + back.join(', ') + '.'; $('fresh').hidden = false; }
+$('fresh').addEventListener('click', function () {
+  try { localStorage.removeItem(KEY); localStorage.removeItem(STATE); } catch (e) { /* nothing was saved */ }
+  form.reset(); location.reload();
+});
 })();
