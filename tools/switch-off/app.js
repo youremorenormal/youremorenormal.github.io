@@ -9,6 +9,7 @@ var KEY = 'ymn-switch-off', STATE = 'ymn-switch-off-state';
 function load(k, d) { try { return JSON.parse(localStorage.getItem(k)) || d; } catch (e) { return d; } }
 function put(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); $('fresh').hidden = false; } catch (e) { /* private mode: things just live on the page */ } }
 var state = load(STATE, {});
+if (!state || typeof state !== 'object' || Array.isArray(state)) state = {};
 function keep() { put(STATE, state); }
 
 /* ---------- Part 1: quiz ---------- */
@@ -101,6 +102,7 @@ form.addEventListener('submit', function (e) {
 
 /* ---------- Part 2: sorter ---------- */
 var items = load(KEY, []);
+items = (Array.isArray(items) ? items : []).filter(function (x) { return x && typeof x.t === 'string'; }).map(function (x) { return { t: x.t.slice(0, 200), s: x.s === 't' || x.s === 'l' ? x.s : '' }; });
 function save() { put(KEY, items); }
 function draw() {
   $('items').innerHTML = items.map(function (it, i) {
@@ -128,7 +130,7 @@ var LINES = [
   'Done is a place you are allowed to stop.',
   'Small good things count, even on a grey day.'
 ];
-var line = state.morning || LINES[Math.floor(Math.random() * LINES.length)];
+var line = typeof state.morning === 'string' && state.morning || LINES[Math.floor(Math.random() * LINES.length)];
 function listText() {
   var t = items.filter(function (x) { return x.s === 't'; }), l = items.filter(function (x) { return x.s === 'l'; });
   return { t: t, l: l, text: 'My morning list\n' + (t.length ? t.map(function (x, i) { return (i + 1) + '. ' + x.t; }).join('\n') : 'Nothing that needs doing. Lovely.') +
@@ -154,7 +156,14 @@ function makeList() {
 $('make').addEventListener('click', function () { makeList(); $('morning').focus(); });
 function wrap(ctx, text, max) {
   var words = text.split(' '), out = [], cur = '';
-  words.forEach(function (w) { var t = cur ? cur + ' ' + w : w; if (ctx.measureText(t).width > max && cur) { out.push(cur); cur = w; } else cur = t; });
+  words.forEach(function (w) {
+    while (ctx.measureText(w).width > max) {
+      var k = w.length; while (k > 1 && ctx.measureText(w.slice(0, k)).width > max) k--;
+      if (cur) { out.push(cur); cur = ''; }
+      out.push(w.slice(0, k)); w = w.slice(k);
+    }
+    var t = cur ? cur + ' ' + w : w; if (ctx.measureText(t).width > max && cur) { out.push(cur); cur = w; } else cur = t;
+  });
   if (cur) out.push(cur); return out;
 }
 function saveImage(L) {
@@ -178,14 +187,29 @@ draw();
 /* ---------- Part 3: talk it through ---------- */
 var conv = new TalkEngine.Conversation(), chat = $('chat'), busy = false;
 function add(cls, h) { var d = document.createElement('div'); d.className = 'msg ' + cls; d.innerHTML = h; chat.appendChild(d); chat.scrollTop = chat.scrollHeight; return d; }
+/* helpline numbers in any reply become tap-to-call links */
+function links(h) {
+  return h.replace('findahelpline.com', '<a href="https://findahelpline.com/" rel="noopener" target="_blank">findahelpline.com</a>').replace('116 123', '<a href="tel:116123">116 123</a>')
+    .replace('0311 7786264', '<a href="tel:+923117786264">0311 7786264</a>').replace('text 988', 'text <a href="tel:988">988</a>')
+    .replace('0800 1111', '<a href="tel:08001111">0800 1111</a>').replace('childline.org.uk', '<a href="https://www.childline.org.uk/" rel="noopener" target="_blank">childline.org.uk</a>');
+}
 function show(m) {
   if (m.me) return add('me', esc(m.t));
-  if (m.safe) return add('bot safe', esc(m.t).replace('findahelpline.com', '<a href="https://findahelpline.com/" rel="noopener" target="_blank">findahelpline.com</a>').replace('116 123', '<a href="tel:116123">116 123</a>').replace('0311 7786264', '<a href="tel:+923117786264">0311 7786264</a>').replace('text 988', 'text <a href="tel:988">988</a>'));
-  add('bot', esc(m.t) + (m.page ? '<br><span class="small">More on ' + esc(m.name) + ': <a href="' + F + esc(m.page) + '/">Chapter ' + esc(m.ch) + '</a></span>' : ''));
+  if (m.safe) return add('bot safe', links(esc(m.t)));
+  add('bot', links(esc(m.t)) + (m.page ?'<br><span class="small">More on ' + esc(m.name) + ': <a href="' + F + esc(m.page) + '/">Chapter ' + esc(m.ch) + '</a></span>' : ''));
 }
 add('bot', 'Hello. What\u2019s still going round your head tonight? Write it however it comes out.');
-var log = state.chat || [], sent = state.sent || 0;
-Object.assign(conv, state.conv);
+var log = (Array.isArray(state.chat) ? state.chat : []).filter(function (m) { return m && typeof m.t === 'string'; }),
+  sent = typeof state.sent === 'number' ? state.sent : 0, c0 = state.conv;
+/* copy only known fields, so stored data can't reach the engine's prototype */
+if (c0 && typeof c0 === 'object') {
+  ['said', 'answered', 'cued'].forEach(function (k) { if (c0[k] && typeof c0[k] === 'object' && !Array.isArray(c0[k])) conv[k] = c0[k]; });
+  ['name', 'who', 'context', 'last', 'lastPrefix'].forEach(function (k) { if (typeof c0[k] === 'string') conv[k] = c0[k]; });
+  ['turns', 'fb'].forEach(function (k) { if (typeof c0[k] === 'number') conv[k] = c0[k]; });
+  if (Object.prototype.hasOwnProperty.call(TalkEngine.TOPICS, c0.topic)) conv.topic = c0.topic;
+  if (Array.isArray(c0.pro) && c0.pro.length === 2) conv.pro = [String(c0.pro[0]), String(c0.pro[1])];
+  conv.far = c0.far === true;
+}
 $('talk-form').addEventListener('submit', function (e) {
   e.preventDefault(); var v = $('say').value.trim(); if (!v || busy && !TalkEngine.isUnsafe(v)) return; /* a crisis message is never held back */
   var mine = { me: 1, t: v }; show(mine); $('say').value = '';
@@ -206,7 +230,7 @@ $('say').addEventListener('keydown', function (e) { if (e.key === 'Enter' && !e.
 
 /* ---------- welcome back ---------- */
 var back = [];
-if (state.quiz) {
+if (Array.isArray(state.quiz) && state.quiz.length === QS.length && state.quiz.every(function (v) { return Object.prototype.hasOwnProperty.call(TYPES, v); })) {
   state.quiz.forEach(function (v, i) { var el = form.querySelector('[name="q' + i + '"][value="' + v + '"]'); if (el) el.checked = true; });
   back.push('<a href="#quiz">your result, ' + showResult(state.quiz) + '</a>');
 }
