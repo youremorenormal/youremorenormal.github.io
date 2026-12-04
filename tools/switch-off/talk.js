@@ -510,9 +510,46 @@ function kindOf(n) { for (var i = 0; i < KINDS.length; i++) if (KINDS[i][1].test
 /* A conversation keeps its own memory: the active topic and everything already said, so nothing repeats. */
 function Conversation() { this.said = {}; this.topic = null; this.turns = 0; this.cued = {}; this.fb = 0; this.lastPrefix = ''; }
 
+/* Hearing what was actually said. */
+var WHO = /\bmy (?:best |close |old )?(friend|mate|brother|sister|mum|mom|dad|cousin|partner|boyfriend|girlfriend|husband|wife|nan|grandma)\b/;
+var FAR = /\b(far|unreachable|abroad|another (country|city)|moved away|overseas|can'?t reach|miles away|long distance)\b/;
+var AGAIN = /\b(like i (said|told)|as i said|i (just|already) (said|told)|i told you|i said (that|this) already|you'?re not (listening|hearing)|you are not (listening|hearing)|you (didn'?t|did not|don'?t) (listen|hear|read))\b/;
+var SOMEONE = /^ ?(just |maybe |probably )?(having )?(someone|somebody|a person) (i can |to )?(talk|speak)( to| with)?\b/;
+/* what they've told us already, and the questions that would ask it again */
+var ANSWERED = {
+  who: [/\b(someone i can|somebody to|talking to my|my (best )?friend)\b/, /\b(is there (anyone|someone|anybody)|who'?d want to know|who could you (tell|talk|ask|lean)|who would be glad|who'?d be glad|who'?s one person|who'?s around you|anyone you (used|miss)|does anyone)\b/i],
+  long: [/\b(for (weeks|months|years|days|ages|a while)|a (few|couple of) (weeks|months|days)|since (last|monday|january))\b/, /\b(how long|heavy few weeks|building for a while)\b/i],
+  flat: [/\b(tired|sad|exhausted)\b/, /tired flat or sad flat/i]
+};
+
+Conversation.prototype.heard = function (text, n) {
+  var w = n.match(WHO), p = /\b(he|him|his)\b/.test(n) ? ['he', 'him'] : /\b(she|her)\b/.test(n) ? ['she', 'her'] : null;
+  if (w && !OTHERS_ILL.test(n)) { this.who = w[1]; }
+  if (p && this.who) this.pro = p;
+  var he = (this.pro || ['they', 'them'])[0], him = (this.pro || ['they', 'them'])[1], they = he === 'they';
+  var list = null;
+  if (AGAIN.test(n)) {
+    if (this.who) list = ['Sorry, you did say, and I missed it. It\'s your ' + this.who + ' you want to talk to' + (this.far ? ', and ' + he + (they ? '\'re' : '\'s') + ' far away' : '') + '. What would you want to tell ' + him + ', if ' + he + ' could hear it tonight?',
+      'You\'re right, sorry. You want your ' + this.who + '. What do you miss most about talking to ' + him + '?'];
+    else if (this.last) list = ['Sorry, I missed that. You told me: "' + this.last + '". What do you most want me to understand about it?', 'You\'re right, sorry. Tell me the part I got wrong?'];
+    else list = ['Sorry, I don\'t think I caught it. Could you tell me once more, in your own words?'];
+  } else if (this.who && FAR.test(n) && (w || p) && !OTHERS_ILL.test(n)) {
+    this.far = true;
+    list = ['That\'s hard, when the one person you want is far away. You must miss ' + him + '. Could you send ' + him + ' a message ' + he + ' can answer whenever ' + he + (they ? ' are' : ' is') + ' able?',
+      'Missing the person you\'d normally talk to is its own kind of lonely. If ' + he + ' were here tonight, what would you tell ' + him + '?'];
+  } else if (SOMEONE.test(n)) {
+    list = ['That makes sense; some things need a person. Who comes to mind first, even if they\'re not close by?'];
+  }
+  if (!AGAIN.test(n)) this.last = String(text).replace(/["\u201c\u201d]/g, '').trim().replace(/[.!?\s]+$/, '').slice(0, 120);
+  var rep = list && this.pick(list);
+  if (!rep) return null;
+  this.topic = 'lonely';
+  return { safety: false, text: rep, topics: ['lonely'], topic: 'lonely', changed: false, page: T.lonely.page, ch: T.lonely.ch, name: T.lonely.name };
+};
+
 Conversation.prototype.pick = function (list) {
   /* replies that use a name are only for when we have one */
-  var self = this, free = (list || []).filter(function (x) { return !self.said[x] && (self.name || x.indexOf('{N}') < 0); });
+  var self = this, free = (list || []).filter(function (x) { return !self.said[x] && (self.name || x.indexOf('{N}') < 0) && !Object.keys(self.answered || {}).some(function (k) { return ANSWERED[k][1].test(x); }); });
   if (!free.length) return null;
   var x = free[Math.floor(Math.random() * free.length)];
   this.said[x] = 1; return x;
@@ -523,6 +560,10 @@ Conversation.prototype.reply = function (text) {
   if (isUnsafe(text)) return { safety: true, text: SAFE_REPLY, topics: [] };
   var nm = nameOf(text); if (nm) this.name = nm;
   var n = norm(text), words = n.trim().split(' ').length, r = rank(text), self = this;
+  this.answered = this.answered || {};
+  Object.keys(ANSWERED).forEach(function (k) { if (ANSWERED[k][0].test(n)) self.answered[k] = 1; });
+  var h = this.heard(text, n);
+  if (h) return h;
   this.context = (this.context || '') + n;
   var top = r[0] && r[0].score >= 2 ? r[0] : null;
   var kind = kindOf(n), rep = null, prefix = '', mode = 'topic', care = false;
