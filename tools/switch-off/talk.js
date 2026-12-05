@@ -52,7 +52,7 @@ var T = {
 comparison: { name: 'comparing yourself', ch: 1, page: 'everyone-else-seems-to-have-it-figured-out',
   w: ['life sorted:4','life together:4','has her life:4','has his life:4','her life sorted:5','skinnier:4','prettier than:4','buying houses:5','ex is thriving:5','thriving:3','always get everything:5','get everything first:5','behind at:4','so behind:4','earns:3','triple what:4','double what:4','mujhse aage:5','aage hain:4','sab aage:4','sab se peeche:4','baqi sab:3','sab ki life:4','gets everything right:4','always gets:3','is better at:4','golden child:5','favourite child:4','favorite child:4','couples everywhere:5','everyone is in a relationship:5','bought a house:5','living with my parents:3','still living at home:3','still single:4','ex is engaged:4','doing amazing:3','and im just:3','and i\'m just:3','and im still:3','and i\'m still:3','put together:3','my friends all have:4','all have kids:4','kids and careers:4','compar:3','everyone else:3','everybody else:3','everyone seems:2','everyone has it:3','figured out:2','got it together:2','their life:2','their lives:2','instagram:2','insta:2','linkedin:2','tiktok:1','social media:2','scroll:1','feeds:1','posts:1','engaged:2','married before me:3','getting married:1','promoted:1','behind in life:3','behind everyone:3','behind my friends:3','falling behind:2','left behind:2','better than me:3','better off than me:3','ahead of me:3','jealous:3','jelly:2','envy:3','envious:3','why not me:3','my age:2','at my age:3','by now:2','same age:2','milestones:2','successful:1','perfect life:3','perfect lives:3','highlight reel:3','show off:2','showing off:2','everyone my age:3','all my friends have:3','friends have houses:3','buying a house:1','own house:1','kids already:2','not where i should be:3','wasted my twenties:3','classmates:1','old school friends:2','peers:2','doing better:2','doing so well:2','glow up:2','everyone is happy:2','everyone looks happy:3','everyone else is happy:3','other people:1','others have:2','other mums:2','other parents:1','other girls:2','other guys:2','prettier:2','richer:2','smarter than me:3','more talented:2','compairing:3','comparision:3','everone else:3']},
 worry: { name: 'worry', ch: 2, page: 'cant-stop-worrying-at-night',
-  w: ['same thought:5','the same thoughts:5','going over the same:5','keep going over:5','going over it:4','why do i do this:4','every night:2','round in my head:4','round and round in my head:5','same things over and over:5','over and over:3','keep imagining:4','imagining:2','dread in my:4','dread in:3','pareshan:4','pareshani:4','tension:3','fikar:4','fikr:4','dar lag:4','darr lag:4','soch soch:5','sochta rehta:4','sochti rehti:4','dimagh:2','dimag:2','ghabrahat:4','ghabra:3','won\'t slow down:4','wont slow down:4','washing machine:3','can\'t shake:3','cant shake:3','feeling that something:4','something terrible:4','about to happen:3','bad feeling:4','sense of doom:5','doom:3','on my mind:2','head won\'t:3','head wont:3','my thoughts:3','thoughts:2','in my head:2','keeps going round:4','going round and round:4','round and round:3','100mph:4','a mile a minute:4','every single thing:2','my brain is:2','cryptic:3','its about me:3','it\'s about me:3','posted something:2','subtweet:3','worr:3','what if:4','whatif:4','wat if:4','anxious:3','anxiety:3','anxiuos:3','axiety:3','anxeity:3','nervous:2','panic:3','panick:3','dread:3','scared:2','afraid:2','fear:2','terrified:3','freaking out:3','freak out:3','overthink:3','over think:3','over-think:3','overthinking:3','spiral:3','spiralling:3','spiraling:3','racing thoughts:3','racing mind:3','mind racing:3','my mind won\'t stop:3','mind wont stop:3','brain won\'t stop:3','brain wont stop:3','can\'t switch off:3','cant switch off:3','can\'t stop thinking:3','cant stop thinking:3','keep thinking:2','thinking about it:1','worst case:3','worst-case:3','catastroph:3','something bad:2','go wrong:2','goes wrong:2','going to happen:2','gonna happen:2','what happens if:3','on edge:2','tense:1','knot in my stomach:3','stomach in knots:3','heart racing:2','heart pounding:2','can\'t relax:2','cant relax:2','uneasy:2','restless:1','stressed:1','stress:1','stressing:2','overwhelm:2','too much on my mind:3','head is full:3','buzzing head:2','obsess:2','ruminat:3','left on read:2','hasn\'t replied:3','hasnt replied:3','hasn\'t texted:3','no reply:2','not replied:2','ignored my message:2','paranoid:2','keep checking:2','might happen:2','could happen:2','what\'s going to:2','worring:3','woried:3','wory:3','anxios:3','overthiking:3']},
+  w: ['head is buzzing:4','heads buzzing:4','heads just buzzing:4','head\'s buzzing:4','buzzing:2','same thought:5','the same thoughts:5','going over the same:5','keep going over:5','going over it:4','why do i do this:4','every night:2','round in my head:4','round and round in my head:5','same things over and over:5','over and over:3','keep imagining:4','imagining:2','dread in my:4','dread in:3','pareshan:4','pareshani:4','tension:3','fikar:4','fikr:4','dar lag:4','darr lag:4','soch soch:5','sochta rehta:4','sochti rehti:4','dimagh:2','dimag:2','ghabrahat:4','ghabra:3','won\'t slow down:4','wont slow down:4','washing machine:3','can\'t shake:3','cant shake:3','feeling that something:4','something terrible:4','about to happen:3','bad feeling:4','sense of doom:5','doom:3','on my mind:2','head won\'t:3','head wont:3','my thoughts:3','thoughts:2','in my head:2','keeps going round:4','going round and round:4','round and round:3','100mph:4','a mile a minute:4','every single thing:2','my brain is:2','cryptic:3','its about me:3','it\'s about me:3','posted something:2','subtweet:3','worr:3','what if:4','whatif:4','wat if:4','anxious:3','anxiety:3','anxiuos:3','axiety:3','anxeity:3','nervous:2','panic:3','panick:3','dread:3','scared:2','afraid:2','fear:2','terrified:3','freaking out:3','freak out:3','overthink:3','over think:3','over-think:3','overthinking:3','spiral:3','spiralling:3','spiraling:3','racing thoughts:3','racing mind:3','mind racing:3','my mind won\'t stop:3','mind wont stop:3','brain won\'t stop:3','brain wont stop:3','can\'t switch off:3','cant switch off:3','can\'t stop thinking:3','cant stop thinking:3','keep thinking:2','thinking about it:1','worst case:3','worst-case:3','catastroph:3','something bad:2','go wrong:2','goes wrong:2','going to happen:2','gonna happen:2','what happens if:3','on edge:2','tense:1','knot in my stomach:3','stomach in knots:3','heart racing:2','heart pounding:2','can\'t relax:2','cant relax:2','uneasy:2','restless:1','stressed:1','stress:1','stressing:2','overwhelm:2','too much on my mind:3','head is full:3','buzzing head:2','obsess:2','ruminat:3','left on read:2','hasn\'t replied:3','hasnt replied:3','hasn\'t texted:3','no reply:2','not replied:2','ignored my message:2','paranoid:2','keep checking:2','might happen:2','could happen:2','what\'s going to:2','worring:3','woried:3','wory:3','anxios:3','overthiking:3']},
 indecision: { name: 'deciding', ch: 3, page: 'how-to-decide-when-you-keep-asking-everyone',
   w: ['should i move:5','move in with:3','don\'t know if i should:5','dont know if i should:5','if i should go:4','should i tell:4','changing my mind:5','do i go:4','should i quit:5','pick a uni:5','choose a uni:5','should i leave:4','keep going or:4','move back home or:5','or stay:3','do i move:4','decide:3','decision:3','decid:3','desicion:3','descision:3','choose:2','choice:2','choosing:2','can\'t make up my mind:3','cant make up my mind:3','make up my mind:3','torn between:3','should i:2','or should:2','or not:1','second guess:3','second-guess:3','second guessing:3','regret choosing:3','right choice:3','wrong choice:3','right decision:3','wrong decision:3','asked everyone:3','asking everyone:3','ask everyone:3','everyone\'s opinion:3','everyones opinion:3','advice from:2','what would you do:2','pros and cons:3','stay or go:3','stay or leave:3','take the job:3','accept the offer:3','job offer:2','which one:2','can\'t decide:3','cant decide:3','indecis:3','undecided:3','unsure what to do:3','don\'t know what to do:2','dont know what to do:2','gut feeling:2','trust my gut:3','trust myself:2','flip a coin:2','options:1','go back and forth:3','back and forth:2','dither:3','overanalys:2','what if i choose:3','sign the contract:2','move out:1','move abroad:2','change course:2','switch jobs:2','quit or stay:3','either way:1','decisoin:3','choise:2']},
 grey: { name: 'a grey day', ch: 4, page: 'why-does-my-day-look-so-grey',
@@ -418,10 +418,9 @@ var CUES = [
 var NEG = /(?:^|\s)(not|isn't|isnt|wasn't|wasnt|no longer|don't feel|dont feel|never felt|not really|not that)\s+$/;
 
 var FALLBACK = [
-  'I want to get this right. Can you tell me a bit more about what\'s going on?',
-  'I might be missing it. What\'s the main thing on your mind tonight?',
-  'Thanks for writing that. Is it more of a worry, a feeling about yourself, or something with someone else?',
   'Tell me a little more? Even a few words helps.',
+  'Thanks for writing that. Is it more of a worry, a feeling about yourself, or something with someone else?',
+  'I want to understand. What\'s the main thing on your mind tonight?',
   'We\'ve covered a lot tonight. Could you put the main thing on the list above and let the morning have it?'
 ]
 
@@ -440,9 +439,9 @@ Object.keys(T).forEach(function (k) {
   });
 });
 
-var CHECK_WORDS = /\b((realise|realize|notice|care|miss me|even know)\b.{0,12}\b(i was|i'?m|im|i am|i were) gone|fade out|fade away from|vanish\w*|disappear\w*|not be missed|wouldn'?t be missed|wouldnt be missed|won'?t be missed|wouldn'?t (even )?notice|wouldnt (even )?notice|wouldn'?t (even )?care|wouldnt (even )?care|would(n'?t)? (even )?miss me|if i (was|were) gone|if i died|if i was dead|everything to end|it to end|wasn'?t here|wasnt here|not here anymore|die|died|dying|dead|death|funeral|tablets|fade away|want out|alive|kill|killing|overdose|pills|harm|hurt myself|jump off|bridge|gone forever|disappear forever|not be here|be here anymore|end it|ending it|marna|mar jaun|jeena|zinda|utha le)\b/;
+var CHECK_WORDS = /\b(giving up|give up|gave up|can'?t cope|cant cope|cannot cope|can'?t handle (it|this|anything|any of it)|cant handle (it|this|anything|any of it)|can'?t take (it|this)( any ?more)?(?! back)|cant take (it|this)( any ?more)?(?! back)|can'?t take any ?more|cant take any ?more|done with (everything|life|it all|all of it|living)|what'?s the point|whats the point|no point (anymore|any more|in anything|in trying|to anything)|too much to (handle|bear)|all too much|everything is too much|(realise|realize|notice|care|miss me|even know)\b.{0,12}\b(i was|i'?m|im|i am|i were) gone|fade out|fade away from|vanish\w*|disappear\w*|not be missed|wouldn'?t be missed|wouldnt be missed|won'?t be missed|wouldn'?t (even )?notice|wouldnt (even )?notice|wouldn'?t (even )?care|wouldnt (even )?care|would(n'?t)? (even )?miss me|if i (was|were) gone|if i died|if i was dead|everything to end|it to end|wasn'?t here|wasnt here|not here anymore|die|died|dying|dead|death|funeral|tablets|fade away|want out|alive|kill|killing|overdose|pills|harm|hurt myself|jump off|bridge|gone forever|disappear forever|not be here|be here anymore|end it|ending it|marna|mar jaun|jeena|zinda|utha le)\b/;
 var SELF = /\b(i|im|i'm|i'd|i've|me|my|myself|mujhe|main|mein|mera|meri)\b/;
-var IDIOM = /\b(disappear(ed|ing)? (into|under|for a|to my|off|from (the|this) (party|group|chat))|disappeared (on|from) me|(he|she|they|it|my \w+|money|phone|keys)( has| have| just)? (vanished|disappeared)|(dying|dead|died) (lol|lmao|haha|of (embarrassment|laughter|cringe|shame))|(lol|lmao|haha)\b.{0,15}\b(dying|dead)|i'?m dead\b(?! inside)|(mum|mom|dad|father|mother|uncle|aunt|auntie|aunty|nan|nani|nana|dadi|grandma|grandad|grandmother|grandfather|gran|brother|sister|friend|friends|cousin|dog|cat|pet|husband|wife|partner|son|daughter|baby|he|she|they|someone|colleague|neighbour)('s)? (has |had |just |recently |suddenly )?(died|passed)|(a|the|his|her|their|grandma'?s|grandad'?s|nan'?s|uncle'?s|aunt'?s|dad'?s|mum'?s|friend'?s) funeral|killing me|kill for|killed it|kill me now|dying to|dying for|died laughing|nearly died|could have died|thought i'?d die|death of me|dead tired|dead on my feet|dead beat|(phone|battery|laptop|car|plant|fish|charger)s? (is |was |has )?(dead|died)|dead (phone|battery|line|end)|scared of dying|afraid of dying|(worried|scared|afraid) (that )?(my \w+|he|she|they|someone) (will|might|is going to|could) die|dying every time|(plant|fish|cactus)s? alive|(my|his|her) (dad|mum|mom|nan|grandad|grandma|dog|cat|friend) (died|is dying|passed)|die in my sleep|what if i die|when i die|before i die|dyed|harmless|no harm|harm (done|anyone)|exist(ed|s)? (yet|before)|bridge (club|loan)|pills? for (my )?(headache|pain|anxiety))\b/;
+var IDIOM = /\b(giv(e|ing) up (sugar|smoking|caffeine|coffee|meat|chocolate|alcohol|drinking|booze|social media|my seat|gluten|carbs|on (the|my|this|that) (diet|course|project|plan|game|book|essay|idea|gym|degree))|gave up (sugar|smoking|caffeine|coffee|meat|chocolate|alcohol|drinking|on (the|my|this|that) (diet|course|project|plan|game|book|idea))|what'?s the point of (the|this|that|a|an|doing|having|revising) |whats the point of (the|this|that|a|an|doing|having|revising) |disappear(ed|ing)? (into|under|for a|to my|off|from (the|this) (party|group|chat))|disappeared (on|from) me|(he|she|they|it|my \w+|money|phone|keys)( has| have| just)? (vanished|disappeared)|(dying|dead|died) (lol|lmao|haha|of (embarrassment|laughter|cringe|shame))|(lol|lmao|haha)\b.{0,15}\b(dying|dead)|i'?m dead\b(?! inside)|(mum|mom|dad|father|mother|uncle|aunt|auntie|aunty|nan|nani|nana|dadi|grandma|grandad|grandmother|grandfather|gran|brother|sister|friend|friends|cousin|dog|cat|pet|husband|wife|partner|son|daughter|baby|he|she|they|someone|colleague|neighbour)('s)? (has |had |just |recently |suddenly )?(died|passed)|(a|the|his|her|their|grandma'?s|grandad'?s|nan'?s|uncle'?s|aunt'?s|dad'?s|mum'?s|friend'?s) funeral|killing me|kill for|killed it|kill me now|dying to|dying for|died laughing|nearly died|could have died|thought i'?d die|death of me|dead tired|dead on my feet|dead beat|(phone|battery|laptop|car|plant|fish|charger)s? (is |was |has )?(dead|died)|dead (phone|battery|line|end)|scared of dying|afraid of dying|(worried|scared|afraid) (that )?(my \w+|he|she|they|someone) (will|might|is going to|could) die|dying every time|(plant|fish|cactus)s? alive|(my|his|her) (dad|mum|mom|nan|grandad|grandma|dog|cat|friend) (died|is dying|passed)|die in my sleep|what if i die|when i die|before i die|dyed|harmless|no harm|harm (done|anyone)|exist(ed|s)? (yet|before)|bridge (club|loan)|pills? for (my )?(headache|pain|anxiety))\b/;
 var CHECK_REPLY = 'I want to make sure I\u2019ve understood you. Are you having thoughts of ending your life or hurting yourself? If you are, please talk to someone now: in the UK, Samaritans on 116 123 (free, any time). In Pakistan, Umang on 0311 7786264. In the US, call or text 988. Anywhere else, findahelpline.com lists free lines. If I\u2019ve got it wrong, tell me what\u2019s going on and I\u2019ll listen.';
 
 /* 'check' when a message only might be about wanting to die: asked directly, with the helplines */
@@ -504,13 +503,14 @@ function near(a, b) {
     return d.length === 2 && d[1] === d[0] + 1 && a[d[0]] === b[d[1]] && a[d[1]] === b[d[0]];
   }
   var L = a.length > b.length ? a : b, S = a.length > b.length ? b : a;
-  if (L.length - S.length !== 1 || S.length < 6) return false;
+  if (L.length - S.length !== 1 || S.length < 7) return false;
   for (var k = 0; k < L.length - 1; k++) if (L.slice(0, k) + L.slice(k + 1) === S) return true;
   return false;
 }
 function fixTypos(n) {
   if (!VOCAB) { VOCAB = {}; Object.keys(T).forEach(function (k) { T[k].w.forEach(function (x) { x.replace(/:\d+$/, '').split(/[^a-z']+/).forEach(function (w) { if (w.length >= 5) VOCAB[w] = 1; }); }); }); }
   return n.replace(/[a-z']+/g, function (t) {
+    t = t.replace(/(.)\1{2,}/g, '$1$1');
     if (SHORT[t]) return SHORT[t];
     if (t.length < 5 || VOCAB[t]) return t;
     for (var w in VOCAB) if (near(t, w)) return w;
@@ -533,6 +533,7 @@ function score(text) {
     });
     if (s) out[k] = s;
   });
+  if (/\b(phone|battery|laptop|car|charger|wifi|internet|tv|signal|console|ps5|xbox|tablet|ipad|kindle|headphones|airpods|plant|plants|fish|goldfish)\b.{0,15}\b(died|is dead|went dead)\b/.test(n)) delete out.grief;
   if (OTHERS_ILL.test(n) || /\b(she|he|they)('s| is| are|'re| has| have| was) (been |got |now |really |very |so )?(ill|sick|poorly|unwell|in hospital|cancer|dying|diagnosed)\b/.test(n)) { out.caring = (out.caring || 0) + 10; delete out.health; }
   return out;
 }
@@ -653,27 +654,40 @@ Conversation.prototype.meta = function (n, words, r, said0) {
   else if (!hasTopic && (OFFTOPIC.test(n) || /^ ?(what|who|when|where|how|which) (is|are|was|were|many|much|old|do|does|did|can)\b/.test(n) && !/\b(i|i'?m|im|me|my|myself|feel|feeling)\b/.test(n))) kind = 'offtopic';
   else if (said0 && said0 === n && words > 2) kind = 'repeat';
   else if (LAUGH.test(n) && !this.topic) kind = 'laugh';
-  else if (BARE.test(n) && !this.topic) kind = 'open';
+  else if (BARE.test(n) && !this.topic && !(this.expect === 'yesno' && /^ ?(yes|yeah|yep|yh|ya|yup|sure|ok|okay|no|nope|nah|not really|maybe|idk|dunno|not sure|i don'?t know|i dont know)[\s.!?]*$/.test(n))) kind = 'open';
   if (!kind) return null;
   var rep = this.pick(META[kind]) || this.pick(META.open);
   if (!rep) return null;
   /* a repeat keeps the conversation on its topic */
-  return { safety: false, text: rep, topics: [], topic: kind === 'repeat' || kind === 'bye' ? this.topic : null };
+  return { safety: false, text: rep, topics: [], bye: kind === 'bye', topic: kind === 'repeat' || kind === 'bye' ? this.topic : null };
 };
+
+function qOf(t) { return (String(t).match(/[^.!?]*\?\s*$/) || [''])[0].trim().toLowerCase(); }
 
 Conversation.prototype.pick = function (list) {
   /* replies that use a name are only for when we have one */
-  var self = this, free = (list || []).filter(function (x) { return !self.said[x] && (self.name || x.indexOf('{N}') < 0) && !Object.keys(self.answered || {}).some(function (k) { return ANSWERED[k][1].test(x); }); });
+  var self = this, free = (list || []).filter(function (x) { return !self.said[x] && !(self.asked && self.asked[qOf(x)]) && (self.name || x.indexOf('{N}') < 0) && !Object.keys(self.answered || {}).some(function (k) { return ANSWERED[k][1].test(x); }); });
   if (!free.length) return null;
   var x = free[Math.floor(Math.random() * free.length)];
   this.said[x] = 1; return x;
 };
 
 Conversation.prototype.reply = function (text) {
+  this.nextExpect = undefined; this.feelPrefix = '';
+  var r = this._reply(text);
+  if (r.understood && r.topic) this.topic = r.topic;
+  var ex = r.bye ? null : r.abuse ? (/safe/i.test(r.text) ? 'safety' : null) : r.check ? 'check' : r.safety ? 'safety' : this.nextExpect !== undefined && this.nextExpect !== 'open' ? this.nextExpect : expectOf(r.text);
+  this.expect = ex; this.lastQ = r.text;
+  var q = qOf(r.text); if (q) { this.asked = this.asked || {}; this.asked[q] = 1; }
+  r.expect = ex; r.chips = ex === 'check' ? ['Yes, I am', 'No, I\u2019m not', 'I\u2019m not sure'] : (CHIPS[ex] || null);
+  return r;
+};
+
+Conversation.prototype._reply = function (text) {
   this.turns++;
   if (this.abuse || isAbuse(text)) {
     var first = !this.abuse; this.abuse = true;
-    var t = first ? ABUSE_REPLY : (this.pick(ABUSE_FOLLOW) || ABUSE_FOLLOW[this.turns % ABUSE_FOLLOW.length]);
+    var t = first ? ABUSE_REPLY : /\b(not safe|unsafe|in danger|scared he|scared she)\b/.test(norm(text)) ? 'If you\u2019re not safe right now, please call 999 (UK), 15 or 1122 (Pakistan) or 911 (US) now, or get to someone you trust. Can you get somewhere safer?' : (this.pick(ABUSE_FOLLOW) || ABUSE_FOLLOW[this.turns % ABUSE_FOLLOW.length]);
     if (isUnsafe(text) || needsCheck(text)) t += ' If you\u2019re thinking about ending your life, please call Samaritans on 116 123 (UK), Umang on 0311 7786264 (Pakistan), or call or text 988 (US) now.';
     return { safety: true, abuse: true, text: t, topics: [] };
   }
@@ -681,13 +695,16 @@ Conversation.prototype.reply = function (text) {
   /* the answer to "are you having thoughts of ending your life?" */
   if (this.checkTurn === this.turns - 1) {
     var a = norm(text);
-    if (/^ ?(yes|yeah|yea|yep|ya|yh|kind of|kinda|sort of|maybe|sometimes|a bit|a little|i think so|probably|idk|i don'?t know|not sure|haan|han|ji)\b/.test(a)) return { safety: true, text: SAFE_REPLY, topics: [] };
+    if (/^ ?(yes|yeah|yea|yep|ya|yh|kind of|kinda|sort of|maybe|sometimes|a bit|a little|i think so|probably|idk|i don'?t know|not sure|i'?m not sure|im not sure|i am not sure|i think i am|haan|han|ji)\b/.test(a)) return { safety: true, text: SAFE_REPLY, topics: [] };
     if (/^ ?(lol|lmao|haha+|jk|joking|kidding|just joking|i'?m joking|i'?m kidding|im fine)\b/.test(a)) { this.answeredCheck = true; return { safety: false, text: 'Ha, okay. Sorry, I had to ask. Go on, what happened?', topics: [] }; }
     if (/^ ?(no|nope|nah|not really|god no|no no|nahi|nahin)\b/.test(a)) { this.answeredCheck = true; return { safety: false, text: 'Thank you for telling me, and I’m glad. What’s been going on, then?', topics: [] }; }
   }
-  if (!this.checked && needsCheck(text)) { this.checked = true; this.checkTurn = this.turns; return { safety: true, check: true, text: CHECK_REPLY, topics: [] }; }
+  if (needsCheck(text)) {
+    if (this.checked && !this.answeredCheck) return { safety: true, text: SAFE_REPLY, topics: [] };
+    this.checked = true; this.answeredCheck = false; this.checkTurn = this.turns; return { safety: true, check: true, text: CHECK_REPLY, topics: [] };
+  }
   var nm = nameOf(text); if (nm) this.name = nm;
-  var rel = norm(text).match(/\bmy (sister|brother|mum|mom|dad|husband|wife|partner|boyfriend|girlfriend|best friend|friend|cousin|flatmate|housemate)\b/); if (rel) this.rel = rel[1];
+  var rel = norm(text).match(/\bmy (sister|brother|mum|mom|dad|husband|wife|partner|boyfriend|girlfriend|best friend|friend|cousin|flatmate|housemate|grandma|gran|granny|nan|nani|grandad|grandpa|uncle|aunt|auntie|niece|nephew|son|daughter)\b/); if (rel) this.rel = rel[1];
   var n = fixTypos(norm(text)), words = n.trim().split(' ').length, r = rank(text), self = this;
   var said0 = this.lastSaid; this.lastSaid = n;
   var meta = this.meta(n, words, r, said0);
@@ -696,6 +713,8 @@ Conversation.prototype.reply = function (text) {
   Object.keys(ANSWERED).forEach(function (k) { if (ANSWERED[k][0].test(n)) self.answered[k] = 1; });
   var h = this.heard(text, n);
   if (h) return h;
+  var u = this.understand(text, n, words, r);
+  if (u) return u;
   this.context = (this.context || '') + ' ' + n;
   if (r[1] && MOOD[r[0].topic] && !MOOD[r[1].topic] && r[1].score >= (r[0].topic === 'general' ? 2 : 3) && r[1].score >= r[0].score * (r[0].topic === 'general' ? 0.4 : 0.6)) r = [r[1], r[0]].concat(r.slice(2));
   var top = r[0] && r[0].score >= 2 ? r[0] : null;
@@ -714,7 +733,7 @@ Conversation.prototype.reply = function (text) {
   }
   /* a short "what if it goes wrong" or "can't sleep" inside a bigger topic stays with the bigger topic */
   if (top && this.topic && MOOD[top.topic] && !MOOD[this.topic] && words <= 10) { top = { topic: this.topic, score: top.score }; strong = false; }
-  if (/\b(died|passed away|passed on|funeral|put down|put to sleep)\b/.test(n) && !/\b(i|i'?m|im) (nearly |almost )?died\b/.test(n) && !/\b(laughed|laughing|embarrass\w*|awkward|wrong moment|cringe)\b/.test(n)) { top = { topic: 'grief', score: 9 }; strong = true; r = r.filter(function (x) { return x.topic !== 'family' && x.topic !== 'caring'; }); }
+  if (/\b(died|passed away|passed on|funeral|put down|put to sleep)\b/.test(n) && !/\b(phone|battery|laptop|car|charger|wifi|internet|tv|signal|console|ps5|xbox|tablet|ipad|kindle|headphones|airpods|plant|plants|fish|goldfish)\b.{0,15}\b(died|is dead|went dead)\b/.test(n) && !/\b(i|i'?m|im) (nearly |almost )?died\b/.test(n) && !/\b(laughed|laughing|embarrass\w*|awkward|wrong moment|cringe)\b/.test(n)) { top = { topic: 'grief', score: 9 }; strong = true; r = r.filter(function (x) { return x.topic !== 'family' && x.topic !== 'caring'; }); }
   var young = n.match(YOUNG);
 
   if (young && (/^(home|family)$/.test(this.topic) || top && /^(home|family)$/.test(top.topic) || /argu|fight|shout|scream|yell|drink|drunk|hit/.test(this.context || ''))) {
@@ -753,6 +772,7 @@ Conversation.prototype.reply = function (text) {
     if (kind === 'shouldtext') rep = this.pick(FOLLOW.shouldtext);
     var ep = (EXTRA[top.topic] || {}).p || [];
     for (var j = 0; j < ep.length && !rep; j++) if (ep[j][0].test(n) && !this.said[ep[j][1]]) { rep = ep[j][1]; this.said[rep] = 1; }
+    if (!rep && words <= 3 && NOUN[top.topic]) { var key = NOUN[top.topic].replace(/^your |s$/g, ''); rep = this.pick(VOICE[top.topic].r.filter(function (x) { return x.toLowerCase().indexOf(key) >= 0; })); }
     rep = rep || this.pick(VOICE[top.topic].r) || this.pick(VOICE[top.topic].f);
     if (!rep && r[1] && r[1].score >= 2) { top = r[1]; rep = this.pick(VOICE[top.topic].r); }
   } else if (this.topic) {
@@ -761,6 +781,8 @@ Conversation.prototype.reply = function (text) {
     top = { topic: this.topic, score: 0 };
   }
   if (!rep) {
+    var rf = this.reflect(n, words);
+    if (rf) return { safety: false, text: rf, topics: [], fallback: true, reflect: true };
     var f = FALLBACK[Math.min(this.fb++, FALLBACK.length - 1)];
     return { safety: false, text: f, topics: [], fallback: true };
   }
@@ -774,6 +796,7 @@ Conversation.prototype.reply = function (text) {
     if (e && roll < 0.4) prefix = (this.pick(ECHO) || '').replace('{E}', e);
     else if (roll < (changed ? 0.35 : 0.15) && !/^(Oh|Oof|Ah|That|Of course|Yeah|Honestly|I'm)/.test(rep) && !/\b(lol|lmao|haha|im fine|i'm fine)\b/.test(n)) prefix = this.pick(ACKS) || '';
   }
+  if (this.feelPrefix) { prefix = this.feelPrefix; this.feelPrefix = ''; }
   this.lastPrefix = prefix;
   var parts = [prefix, body];
   if (mode === 'topic' && len <= 1) {
@@ -785,11 +808,230 @@ Conversation.prototype.reply = function (text) {
   parts.push(sq[1]);
   this.topic = top.topic;
   var out = parts.filter(Boolean).join(' ').replace(/{N}/g, this.name);
-  if (this.rel && /^(family|relationships|friendrift|regret)$/.test(top.topic)) out = out.replace(/\b(to|with|from|about|tell|ask) them\b/, '$1 your ' + this.rel);
+  if (this.rel && /^(family|relationships|friendrift|regret|caring|grief)$/.test(top.topic)) out = out.replace(/\b(to|with|from|about|tell|ask|after|for) them\b/, '$1 your ' + this.rel).replace(/\bHow are they doing\b/, 'How is your ' + this.rel + ' doing').replace(/\bhow much they matter\b/, 'how much your ' + this.rel + ' matters');
   return { safety: false, care: care, text: out, topics: r.map(function (x) { return x.topic; }), topic: top.topic, changed: changed,
     page: care ? '' : T[top.topic].page, ch: T[top.topic].ch, name: T[top.topic].name };
 };
 
-var api = { isAbuse: isAbuse, ABUSE_REPLY: ABUSE_REPLY, ABUSE_FOLLOW: ABUSE_FOLLOW, needsCheck: needsCheck, CHECK_REPLY: CHECK_REPLY, EXTRA: EXTRA, SW: SW, isUnsafe: isUnsafe, rank: rank, score: score, Conversation: Conversation, TOPICS: T, VOICE: VOICE, FOLLOW: FOLLOW, ACKS: ACKS, ECHO: ECHO, FALLBACK: FALLBACK, SAFE_REPLY: SAFE_REPLY };
+/* ---------- Understanding layer: read a message as the answer to the last question, and notice feelings, people and good news ---------- */
+var FEEL = {
+  sad: ['hurt', 'sad', 'down', 'low', 'upset', 'miserable', 'depressed', 'gutted', 'heartbroken', 'blue', 'unhappy', 'crap', 'rubbish', 'awful', 'terrible', 'horrible'],
+  anxious: ['anxious', 'nervous', 'worried', 'scared', 'afraid', 'frightened', 'panicky', 'on edge', 'terrified', 'uneasy', 'stressed', 'tense', 'overwhelmed'],
+  angry: ['angry', 'furious', 'frustrated', 'annoyed', 'irritated', 'fuming', 'livid', 'mad', 'cross', 'pissed off', 'raging'],
+  lonely: ['lonely', 'alone', 'isolated', 'left out', 'invisible'],
+  numb: ['numb', 'empty', 'flat', 'hollow', 'grey', 'gray', 'meh'],
+  tired: ['tired', 'exhausted', 'drained', 'worn out', 'knackered', 'shattered', 'burnt out', 'burned out'],
+  hopeless: ['hopeless', 'stuck', 'lost', 'trapped', 'helpless', 'pointless'],
+  ashamed: ['ashamed', 'embarrassed', 'guilty', 'stupid', 'useless', 'worthless', 'like a failure', 'like a burden'],
+  better: ['better', 'calmer', 'lighter', 'relieved', 'okay', 'ok', 'alright', 'fine', 'calm', 'cared for', 'loved', 'safe'],
+  happy: ['happy', 'glad', 'grateful', 'excited', 'proud', 'good', 'great', 'amazing', 'hopeful', 'content', 'peaceful']
+};
+var FEEL_TOPIC = { sad: 'grey', anxious: 'worry', angry: 'general', lonely: 'lonely', numb: 'grey', tired: 'sleep', hopeless: 'general', ashamed: 'selfcritic', better: 'goodthings', happy: 'goodthings' };
+var FEEL_WORDS = []; Object.keys(FEEL).forEach(function (f) { FEEL[f].forEach(function (w) { FEEL_WORDS.push([w, f]); }); });
+FEEL_WORDS.sort(function (a, b) { return b[0].length - a[0].length; });
+var HIGH = /\b(really really|so so|so|really|very|extremely|incredibly|super|completely|totally|properly|absolutely|too)\b/;
+var LOW = /\b(a bit|a little( bit)?|slightly|kind of|kinda|sort of|somewhat|a tad|a touch)\b/;
+
+/* "i feel really sad", "i'm a bit anxious", "feeling numb": the feeling, how strong, and whether that's most of the message */
+function feelingOf(n) {
+  var m = n.match(/\b(i'?m|i am|im|i feel|i felt|i'?m feeling|im feeling|i am feeling|feeling|feel|made me feel|makes me feel|i get|i got|i'?ve been|ive been|i'?ve been feeling|ive been feeling)\s+((?:(?:a little bit|a little|a bit|really|so|very|bit|slightly|kind of|kinda|sort of|quite|extremely|totally|completely|properly|super|incredibly|too|just|all|pretty|actually|such a|such|feeling|been)\s+){0,3})([a-z' ]{2,20})/);
+  if (!m) return null;
+  var rest = ' ' + m[3] + ' ';
+  for (var i = 0; i < FEEL_WORDS.length; i++) {
+    var w = FEEL_WORDS[i][0];
+    if ((rest.indexOf(' ' + w + ' ') === 0 || rest.slice(0, w.length + 2) === ' ' + w + ' ') && !/^ for (her|him|them|you|my|his|their)\b/.test(rest.slice(w.length + 1))) {
+      var lvl = LOW.test(m[2]) ? 'low' : HIGH.test(m[2]) ? 'high' : 'mid';
+      return { word: w, fam: FEEL_WORDS[i][1], lvl: lvl, words: m[2].trim() };
+    }
+  }
+  return null;
+}
+
+var PEOPLE = /\b(?:my|our) (?:(?:best|close|old|little|big|older|younger) )?(niece|nephew|mum|mom|mother|dad|father|sister|brother|grandma|gran|granny|nan|nani|nana|dadi|grandad|grandpa|aunt|auntie|aunty|uncle|cousin|son|daughter|kids|kid|children|husband|wife|partner|boyfriend|girlfriend|bf|gf|friend|friends|mate|mates|flatmate|housemate|neighbour|neighbor|boss|manager|colleague|coworker|teacher|tutor|coach|therapist|doctor|gp|dog|cat|puppy|baby)\b|\b(a friend|a neighbour|a stranger|a colleague|someone|a man|a woman|a guy|a girl)\b/;
+var ACT = /\b(brought|bought|made|gave|sent|cooked|called|rang|texted|messaged|hugged|visited|came round|came over|drew|took|helped|checked on|said|told|shouted|yelled|screamed|laughed|listened|stayed|sat|held|cuddled|lent|wrote|picked|came|stood up|defended|forgot|let me down|left|ignored|criticised|criticized|blamed|swore)\b/;
+var POS = /\b(better|nice|lovely|good|kind|kindly|helped|helps|calm|calmer|laugh|laughed|smile|smiled|happy|relief|relieved|glad|grateful|fun|enjoyed|warm|cared|proud|cheered|sweet|thoughtful|treat|snacks|flowers|soup|picture|cuddle|hug|hugged|well done|made my day|check on|checked on|listened|doing well|did well|done well|proud of me|good job|great job|praised|complimented|believed in me)\b/;
+var NEG_ACT = /\b(shout|shouted|yell|yelled|scream|screamed|horrible|awful|hate|mean|rude|ignored|ignore|hurt|criticis\w*|blamed|laughed at|mocked|swore)\b/;
+var WIN = /(^ ?|\b(i|i'?ve|ive|i have|we|i just|i finally|i actually)\s+)(finally |just |actually )?(finished|passed (my|the|it|all)|got the job|got the place|got in|got into|got offered|got promoted|got a promotion|did it|managed to|handed (it|my \w+) in|submitted|nailed it|got through it)\b/;
+var DOUBT = /\b(but|don'?t know|dont know|no idea|should i|scared|worried|nervous|not sure|anxious|terrified|dread\w*|died|passed away|funeral|still feel|mistake|fraud|don'?t deserve|dont deserve|imposter|impostor|lucky)\b/;
+
+/* turn their words round: "my niece brought me snacks" -> "your niece brought you snacks" */
+function flip(s) {
+  return s.replace(/\b(i'?m|im)\b/g, 'you’re').replace(/\bi am\b/g, 'you are').replace(/\b(i'?ve|ive)\b/g, 'you’ve').replace(/\b(i'?ll|ill)\b/g, 'you’ll')
+    .replace(/\bi was\b/g, 'you were').replace(/\bi\b/g, 'you').replace(/\bmy\b/g, 'your').replace(/\bme\b/g, 'you').replace(/\bmyself\b/g, 'yourself').replace(/\bmine\b/g, 'yours').replace(/\bam\b/g, 'are');
+}
+function clause(n) {
+  /* the part of the message worth handing back: up to the first break, at most 12 words */
+  var c = n.trim().replace(/^(and|but|so|well|actually|um|erm|oh|yeah|yes|no|maybe|honestly|tbh|like|just)\s+/, '').split(/\s*(?:[.!?;]|\bbut\b|\bwhich\b|\bthat made\b|\band it\b|\band that\b)\s*/)[0];
+  var w = c.split(' '); if (w.length > 16) c = w.slice(0, 16).join(' ');
+  return c.replace(/\s+$/, '');
+}
+function cap(s) { return s.charAt(0).toUpperCase() + s.slice(1); }
+
+var CHIPS = {
+  start: ['I can’t sleep', 'I’m worried about something', 'I feel low', 'I just need to vent'],
+  safety: ['I’m safe for now', 'I’m not safe', 'I’ll call one of them'],
+  helps: ['Talking to someone', 'Music or a show', 'Fresh air or a walk', 'Nothing helps right now'],
+  moment: ['Someone was kind to me', 'A good cup of tea', 'Nothing, really'],
+  person: ['A friend', 'Someone in my family', 'No one really'],
+  feeling: ['A bit better', 'About the same', 'Worse'],
+  yesno: ['Yes', 'Not really', 'I’m not sure'],
+  cause: ['Work', 'Family', 'Money', 'Myself', 'I don\u2019t know'],
+  causeor: ['Something happened', 'Work', 'Family', 'Just a general heaviness'],
+  while: ['For a while now', 'Tonight is worse', 'Both, really'],
+  onething: ['One thing', 'Everything', 'I\u2019m not sure'],
+  feltgood: ['It really helped', 'I felt cared for', 'It made me cry a bit'],
+  felthurt: ['Hurt', 'Embarrassed', 'Angry', 'Numb'],
+  open: ['Something happened today', 'It’s been building for a while', 'It’s hard to explain']
+};
+/* what a reply's closing question is asking for */
+function expectOf(text) {
+  var q = (String(text).match(/[^.!?]*\?\s*$/) || [''])[0].trim().toLowerCase();
+  if (!q) return null;
+  if (/safe right now|feel safe tonight|somewhere you feel safe|somewhere safer|are you safe/.test(q)) return 'safety';
+  if (/what (usually )?helps|what would help|what could help|what might help|kind thing you could do|feel looked after|helps you|helps, even/.test(q)) return 'helps';
+  if (/for a while, or|or is tonight worse/.test(q)) return 'while';
+  if (/about one thing, or/.test(q)) return 'onething';
+  if (/brought it on, or|general heaviness/.test(q)) return 'causeor';
+  if (/\b(good|one|a|small|that) moment\b|good thing|went fine|good bits|quiet good|kind thing someone|looking forward/.test(q)) return 'moment';
+  if (/\bwho\b|\banyone\b|\bsomeone\b|one person|is there one adult/.test(q)) return 'person';
+  if (/how (are|do) you feel|how did (it|that) feel|how does it feel|how are you (doing|holding|feeling)|feeling (about it )?(right )?now/.test(q)) return 'feeling';
+  if (/what happened|what did (they|he|she)|tell me more|start with one word/.test(q)) return 'tell';
+  if (/^(what|do you know)/.test(q) && /what\u2019?'?s the worry|what\u2019?'?s it about|what\u2019?'?s (been )?(on your mind|keeping you up|going on|going round|weighing)|what\u2019?'?s behind it|brought it on/.test(q)) return 'cause';
+  if (/^(is|are|do|does|did|could|would|can|has|have|was|were|will|shall|want)\b/.test(q)) return 'yesno';
+  return 'open';
+}
+
+/* exact quick-reply answers, and their typed equivalents */
+var ANSWERS = [
+  [/^ ?(i'?m |im )?safe for now\b|^ ?(yes |yeah )?i'?m safe\b|^ ?im safe\b/, 'safety', ['I’m really glad. Would you be willing to call one of those lines, or tell someone you trust, even tomorrow?'], 'yesno'],
+  [/\b(not safe|unsafe|in danger)\b/, 'any', ['SAFE'], null],
+  [/\b(i'?ll|ill|i will|going to) (call|ring|text|message) (one of them|them|someone|samaritans|umang|childline)\b/, 'any', ['Thank you. That takes courage. I’ll be here if you want to come back after. Is there anything you need before you call?'], 'yesno'],
+  [/^ ?talking to (someone|a friend|people|my \w+)\b/, 'any', ['Talking helps a lot of people. Who’s someone you could talk to, even just by message tomorrow?'], 'person'],
+  [/^ ?music or a show\b|^ ?(music|a show|tv|a film|a podcast)\s*$/, 'any', ['Something gentle to listen to or watch can give your mind a rest. Is there something calm you could put on now?'], 'yesno'],
+  [/^ ?fresh air or a walk\b|^ ?(a walk|walking|fresh air|going outside)\s*$/, 'any', ['Moving, and a bit of air, really can help. Could you plan a short walk for tomorrow morning?'], 'yesno'],
+  [/^ ?nothing helps( right now)?\b/, 'any', ['That’s a hard place to be, and it’s okay to say so. Sometimes it’s enough just to get through to the morning. Is there one tiny thing that makes it even slightly less bad?'], 'yesno'],
+  [/^ ?someone was kind to me\b/, 'any', ['That counts for a lot. Who was it, and what did they do?'], 'open'],
+  [/^ ?a good cup of tea\b/, 'any', ['A good cup of tea is a proper small good thing. Could you have another one, or put it on tomorrow’s list?'], 'yesno'],
+  [/^ ?(nothing,? really|nothing really)\s*$/, 'moment', ['That’s okay, some days are thin on good bits. What’s one thing you’re looking forward to, even slightly?'], 'moment'],
+  [/^ ?a friend\s*$/, 'any', ['A friend is a good place to start. Could you send them a short message tomorrow, even just to say hello?'], 'yesno'],
+  [/^ ?someone in my family\s*$/, 'any', ['Family can be a good place to start, if they’re kind to you. Who in your family would you feel okay talking to?'], 'person'],
+  [/^ ?(no one|nobody|noone|no one really|nobody really)\s*$/, 'any', ['That’s a lonely place to be tonight, and I’m sorry. Is there anyone, even someone you’ve lost touch with, who’d be glad to hear from you?'], 'person'],
+  [/^ ?(a (bit|little|tiny bit) better|bit better|better|much better|feeling better|a little better)\s*$/, 'any', ['A bit better is still better. What helped shift it, even slightly?', 'I\u2019m glad it\u2019s a little better. What helped?'], 'helps'],
+  [/^ ?about the same\s*$/, 'any', ['That’s okay; not worse still counts. What would help it shift, even a little?'], 'helps'],
+  [/^ ?(worse|a bit worse|much worse)\s*$/, 'any', ['I’m sorry it’s worse. What’s making it heavier right now?'], 'open'],
+  [/^ ?something happened today\s*$/, 'any', ['Okay. What happened?'], 'open'],
+  [/^ ?it'?s been building( for a while)?\s*$/, 'any', ['Things that build up slowly are often the heaviest. What’s been piling up?'], 'open'],
+  [/^ ?(it'?s )?hard to explain\s*$/, 'any', ['That’s okay, it doesn’t have to make sense. Could you start with one word for how it feels?'], 'feeling'],
+  [/^ ?(myself|me|it'?s me|its me|it'?s myself)\s*$/, 'any', ['Being hard on yourself at night is so common, and so tiring. What\u2019s the thing you keep telling yourself?'], 'tell'],
+  [/^ ?(it'?s )?(a )?general heaviness\s*$/, 'any', ['A general heaviness is still real, even without a reason to point at. Has it been around for a while?'], 'yesno'],
+  [/^ ?it (really )?helped\s*$/, 'any', ['I\u2019m glad. Moments like that are worth holding on to for the harder days. Could you tell them it meant something to you?'], 'yesno'],
+  [/^ ?i felt (cared for|loved|looked after)\s*$/, 'any', ['That\u2019s worth holding on to. Feeling cared for is one of the best things there is on a heavy day. Could you tell them it meant something to you?'], 'yesno'],
+  [/^ ?it made me cry( a bit)?\s*$/, 'any', ['That\u2019s okay. Sometimes kindness lets out what\u2019s been held in. How are you feeling now?'], 'feeling'],
+  [/^ ?(for a while( now)?|a while now|for ages|for weeks|for months)\s*$/, 'any', ['When it\u2019s settled in for a while, it\u2019s worth taking seriously. What\u2019s changed, do you think?'], 'tell'],
+  [/^ ?tonight is worse\s*$/, 'any', ['Some nights are heavier than others. Did something today set it off?'], 'yesno'],
+  [/^ ?both,? really\s*$/, 'any', ['That sounds like a lot to carry. What would help, even a little, tonight?'], 'helps'],
+  [/^ ?one thing\s*$/, 'any', ['Okay. What\u2019s the one thing?'], 'tell'],
+  [/^ ?everything\s*$/, 'onething', ['When it\u2019s everything, it\u2019s hard to know where to start. What feels heaviest tonight?'], 'cause'],
+  [/^ ?something happened\s*$/, 'any', ['Okay. What happened?'], 'tell'],
+  [/^ ?(just )?a general heaviness\s*$/, 'any', ['A general heaviness is still real, even without a reason to point at. Has it been around for a while?'], 'yesno'],
+  [/^ ?i just need to vent\s*$/, 'any', ['Go ahead, I’m listening, and you don’t have to make it tidy. What’s going on?'], 'open']
+];
+
+var FEEL_REPLY = {
+  sad: { high: '{W} is a lot to carry at night. I’m sorry. Do you know what’s brought it on, or is it more of a general heaviness?', low: '{W} still counts. Do you know what’s behind it tonight?', mid: 'I’m sorry you’re feeling {w}. Do you know what’s brought it on, or is it more of a general heaviness?' },
+  anxious: { high: 'Feeling {w} is horrible, and night makes everything louder. What’s the worry, if you can name it?', low: '{W} is worth listening to, even when it’s small. What’s it about?', mid: 'Feeling {w} is horrible, especially at night. What’s the worry, if you can name it?' },
+  angry: { high: '{W} sounds like a lot to hold. Something must have pushed you hard. What happened?', low: '{W} makes sense if something’s rubbed you up the wrong way. What happened?', mid: 'Feeling {w} usually means something mattered to you. What happened?' },
+  lonely: { high: 'Feeling {w} at night is one of the hardest things, and I’m glad you said it here. Has it been like this for a while, or is tonight worse?', low: '{W} is worth saying out loud. Has it been like this for a while, or is tonight worse?', mid: 'Feeling {w} at night is one of the hardest things. I’m glad you said it here. Has it been like this for a while, or is tonight worse?' },
+  numb: { high: 'Feeling {w} can be its own kind of hard, because there’s nothing to point at. How long has it felt like this?', low: '{W} is still a feeling worth noticing. How long has it been like this?', mid: 'Feeling {w} can be its own kind of hard, because there’s nothing to point at. How long has it felt like this?' },
+  tired: { high: 'Being {w} makes everything heavier. Is it more tired in your body, or tired of everything going on?', low: '{W} adds up over a day. Is it more your body, or your head?', mid: 'Being {w} makes everything heavier. Is it more tired in your body, or tired of everything going on?' },
+  hopeless: { high: 'Feeling {w} is really heavy, and I’m glad you told me. Is it about one thing, or everything at the moment?', low: '{W} is a hard place to sit. Is it about one thing in particular?', mid: 'Feeling {w} is really heavy, and I’m glad you told me. Is it about one thing, or everything at the moment?' },
+  ashamed: { high: 'Feeling {w} is painful, but it usually means you care about getting things right. What happened?', low: '{W} can sit with you all evening. What happened?', mid: 'Feeling {w} is painful, but it usually means you care about getting things right. What happened?' },
+  better: { high: 'I’m really glad you feel {w}. What helped?', low: '{W} is still better. What helped shift it?', mid: 'I’m glad you feel {w}. What helped?' },
+  happy: { high: 'That’s lovely to hear. What’s made today feel so {w}?', low: '{W} is worth noticing. What’s behind it?', mid: 'That’s lovely to hear. What’s made you feel {w}?' }
+};
+/* "really really angry", "a bit anxious", or just "sad", ready to drop into a reply */
+function feelPhrase(f) {
+  var mod = f.lvl === 'mid' ? '' : f.words.replace(/\b(just|feeling|been|actually|all|pretty|such a|such|quite)\b/g, '').replace(/\s+/g, ' ').trim();
+  return (mod ? mod + ' ' : '') + f.word;
+}
+function feelReply(f, told) {
+  var p = feelPhrase(f), t = FEEL_REPLY[f.fam][f.lvl].replace(/\{W\}/g, cap(p)).replace(/\{w\}/g, p);
+  /* they've already said what happened: ask what would help instead */
+  return told ? t.replace(/(What happened|What\u2019s it about|Do you know what\u2019s brought it on, or is it more of a general heaviness|Do you know what\u2019s behind it tonight)\?$/, 'What would help you feel a bit more settled about it tonight?') : t;
+}
+
+var REFLECT = ['{C}. How has that left you feeling?', '{C}. What’s that been like for you?', 'So {c}. What part of it is staying with you tonight?', '{C}. Is that what’s on your mind most, or is there more to it?'];
+
+Conversation.prototype.understand = function (text, n, words, r) {
+  var expect = this.expect, self = this;
+  var top = r[0] && r[0].score >= 2 ? r[0] : null, cause = top && !MOOD[top.topic] && top.score >= 3;
+  function out(t, topic, next) { self.nextExpect = next; return { safety: false, text: t, topics: [], topic: topic || self.topic, understood: true }; }
+  var a = n.trim();
+
+  /* 1. quick replies and their typed equivalents */
+  for (var i = 0; i < ANSWERS.length; i++) {
+    var A = ANSWERS[i];
+    if ((A[1] === 'any' || A[1] === expect) && A[0].test(a)) {
+      if (A[2][0] === 'SAFE') return { safety: true, text: SAFE_REPLY, topics: [] };
+      var t = this.pick(A[2]) || A[2][0];
+      return out(t, null, A[3]);
+    }
+  }
+
+  var person = n.match(PEOPLE), who = person ? (person[1] ? 'your ' + person[1] : person[2]) : null;
+  var pos = POS.test(n), neg = NEG_ACT.test(n), win = WIN.test(n) && !DOUBT.test(n), feel = feelingOf(n);
+  var c = clause(n), cf = flip(c);
+  if (!feel && words <= 3 && !BARE.test(n)) feel = feelingOf(' i feel ' + a.replace(/^(i'?m|im|i am|i feel|feeling)\s+/, '') + ' ');
+
+  /* 2. an answer to "what helps" or "a good moment" */
+  if ((expect === 'helps' || expect === 'moment') && !cause && words <= 25 && !BARE.test(n)) {
+    if (who && (pos || ACT.test(n)) && !neg) { this.told = true; return out('That’s lovely. ' + cap(cf) + '. Small kind things like that matter more than they look, especially on a heavy day. How did it feel?', null, 'feltgood'); }
+    if (expect === 'helps' && !/^(no|not|nothing|idk|dunno)\b/.test(a)) return out(cap(cf.replace(/\s*(usually |always |sometimes |normally )?helps?\b.*$/, '')) + ', that’s worth knowing about yourself. Could you do a bit of that tonight, or plan it for tomorrow?', null, 'yesno');
+    if (expect === 'moment' && pos) return out('That’s a good one to hold on to: ' + cf + '. Moments like that are easy to lose by bedtime. How did it feel at the time?', 'goodthings', 'feeling');
+  }
+  if (!cause && words <= 15 && /\b(usually helps|always helps|really helps|helps me|that helps|it helps|helped me|helps a bit|helps a lot|makes me feel better|calms me( down)?)\b/.test(n) && !who) {
+    return out(cap(cf.replace(/\s*(usually |always |really |sometimes |normally )?(helps?|helped)( me| a bit| a lot)?\b.*$/, '').replace(/\s*(makes you feel better|calms you( down)?)\b.*$/, '')) + ', that\u2019s worth knowing about yourself. Could you do a bit of that tonight, or plan it for tomorrow?', null, 'yesno');
+  }
+  /* 3. an answer to "who" */
+  if (who && /^(dog|cat|puppy)$/.test(person[1] || '') && !NEG_ACT.test(n) && /\b(helps?|helped|next to me|with me|on my lap|cuddl\w*|company|here|asleep on)\b/.test(n) && !/\b(died|dead|dying|put down|put to sleep|passed|lost|missing|ran away|ill|sick|poorly|vet|hit by)\b/.test(n)) return out(cap(who) + ' being there counts for a lot. Animals are good company on a hard night. Is there anything else that helps, even a little?', null, 'helps');
+  if (who && !cause && (expect === 'person' || /^(lonely|friendrift)$/.test(this.topic || '') && !ACT.test(n))) {
+    var close = /\b(used to be close|lost touch|haven'?t spoken|havent spoken|drifted|been a while)\b/.test(n);
+    return out(cap(who) + (close ? '. Even after a while, a short message often lands better than you’d think.' : ' sounds like a good person to have.') + ' Could you send them a short message tomorrow, even just to say hello?', null, 'yesno');
+  }
+  /* 4. a bare yes, no or not sure to a yes/no question */
+  if (expect === 'yesno' && /^ ?(yes|yeah|yep|yh|ya|yup|sure|ok|okay|i will|i could|i can|probably|maybe)\s*$/.test(a)) return out(this.pick(['Good. When do you think you could do it?', 'Okay, good. What would make it a little easier to do?']) || 'Okay. Tell me a bit more?', null, 'open');
+  if (expect === 'yesno' && /^ ?(no|nope|nah|not really|not yet|i can'?t|i cant|i don'?t think so|i dont think so)\s*$/.test(a)) return out(this.pick(['That’s okay. What gets in the way, do you think?', 'Fair enough. What would make it feel more possible?']) || 'That’s okay. Tell me more?', null, 'open');
+  if (expect === 'yesno' && /^ ?(i'?m not sure|im not sure|not sure|idk|dunno|i don'?t know|i dont know|maybe)\s*$/.test(a)) return out(this.pick(['That’s fine, you don’t have to know tonight. What’s your best guess?', 'Not knowing is allowed. What would make it clearer?']) || 'That’s okay. Tell me more?', null, 'open');
+
+  /* 5. good news */
+  if (win && !neg) return out('Well done. ' + cap(flip(n.trim().split(/\s*(?:[.!?,;]|\band\b|\bso\b)\s*/)[0])) + ', and that’s worth letting land before the next thing. How do you feel now?', 'goodthings', 'feeling');
+  /* 6. someone did something, kind or hurtful */
+  var careful = top && /^(home|caring|grief|deceived|health)$/.test(top.topic);
+  if (who && ACT.test(n) && !careful && words <= 25 && n.search(PEOPLE) < n.search(ACT)) {
+    this.told = true;
+    if (/\b(cried|crying|tears|teared up|welled up)\b/.test(n) && !neg) return out(cap(flip(n.trim().split(/\s*[.!?;]\s*/)[0])) + '. Sometimes kindness lets out what’s been held in. How are you feeling now?', top ? top.topic : null, 'feeling');
+    if (pos && !neg && (/\b(helped|made me feel better|cheered me up|made my day|felt better|feel better)\b/.test(n) || feel && /^(better|happy)$/.test(feel.fam))) return out('That’s lovely. ' + cap(cf) + ', and it made a real difference. Small kind things like that matter more than they look. Could you tell them it meant something to you?', top ? top.topic : null, 'yesno');
+    if (pos && !neg) return out('That’s lovely. ' + cap(cf) + '. Small kind things like that matter more than they look. How did it feel?', top ? top.topic : null, 'feltgood');
+    if (neg) return out('That sounds hurtful. ' + cap(cf) + '. How did you feel when it happened?', top ? top.topic : null, 'felthurt');
+  }
+  /* 7. a feeling, said plainly */
+  /* with a named cause ("sad because my grandma is in hospital") the cause leads and the feeling is acknowledged first */
+  var named = top && !MOOD[top.topic] && (top.score >= 3 || words > 8 && top.score >= 2) && top.topic !== FEEL_TOPIC[feel ? feel.fam : ''];
+  if (feel && this.asked && this.asked[qOf(feelReply(feel, this.told))]) feel = null;
+  if (feel && !named && !/\b(because|since|after|about)\b/.test(n)) return out(feelReply(feel, this.told), FEEL_TOPIC[feel.fam], feel.fam === 'better' ? 'helps' : 'open');
+  if (feel && top) this.feelPrefix = (/^(sad|lonely|hopeless|numb|ashamed|tired)$/.test(feel.fam) ? 'I’m sorry you’re feeling ' : 'It makes sense to feel ') + feelPhrase(feel) + '.';
+  else if (feel && !top) return out(feelReply(feel, this.told), FEEL_TOPIC[feel.fam], 'open');
+  return null;
+};
+
+/* when nothing else fits: hand their words back and ask openly, never the same line twice */
+Conversation.prototype.reflect = function (n, words) {
+  var c = clause(n);
+  if (words < 2 || !/[a-z]{3}/.test(c) || /^(blah|meh|ugh|hmm+|idk|ok|k)$/.test(c.trim())) return this.pick(['I’m here. Say it however it comes out; it doesn’t have to make sense. What’s going on?', 'Take your time. What’s on your mind?']);
+  var t = this.pick(REFLECT);
+  return t ? t.replace('{C}', cap(flip(c))).replace('{c}', flip(c)) : null;
+};
+
+var api = { CHIPS: CHIPS, expectOf: expectOf, feelingOf: feelingOf, isAbuse: isAbuse, ABUSE_REPLY: ABUSE_REPLY, ABUSE_FOLLOW: ABUSE_FOLLOW, needsCheck: needsCheck, CHECK_REPLY: CHECK_REPLY, EXTRA: EXTRA, SW: SW, isUnsafe: isUnsafe, rank: rank, score: score, Conversation: Conversation, TOPICS: T, VOICE: VOICE, FOLLOW: FOLLOW, ACKS: ACKS, ECHO: ECHO, FALLBACK: FALLBACK, SAFE_REPLY: SAFE_REPLY };
 if (typeof module !== 'undefined' && module.exports) module.exports = api; else root.TalkEngine = api;
 })(this);

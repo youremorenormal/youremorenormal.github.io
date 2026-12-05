@@ -203,21 +203,33 @@ function show(m) {
   add('bot', links(esc(m.t)) + (m.page ?'<br><span class="small">More on ' + esc(m.name) + ': <a href="' + F + esc(m.page) + '/">Chapter ' + esc(m.ch) + '</a></span>' : ''));
 }
 add('bot', 'Hello. What\u2019s still going round your head tonight? Write it however it comes out.');
+var chipBox = $('chips');
+function chips(list) {
+  list = Array.isArray(list) ? list.filter(function (c) { return typeof c === 'string'; }).slice(0, 5) : [];
+  chipBox.innerHTML = list.map(function (c) { return '<button type="button" class="chip">' + esc(c) + '</button>'; }).join('');
+  chipBox.hidden = !list.length;
+}
+chipBox.addEventListener('click', function (e) {
+  var b = e.target.closest('button'); if (!b || busy) return;
+  $('say').value = b.textContent; $('talk-form').requestSubmit();
+});
 var log = (Array.isArray(state.chat) ? state.chat : []).filter(function (m) { return m && typeof m.t === 'string'; }),
   sent = typeof state.sent === 'number' ? state.sent : 0, c0 = state.conv;
 /* copy only known fields, so stored data can't reach the engine's prototype */
 if (c0 && typeof c0 === 'object') {
   ['said', 'answered', 'cued'].forEach(function (k) { if (c0[k] && typeof c0[k] === 'object' && !Array.isArray(c0[k])) conv[k] = c0[k]; });
-  ['name', 'who', 'context', 'last', 'lastPrefix'].forEach(function (k) { if (typeof c0[k] === 'string') conv[k] = c0[k]; });
-  ['turns', 'fb'].forEach(function (k) { if (typeof c0[k] === 'number') conv[k] = c0[k]; });
+  ['name', 'who', 'context', 'last', 'lastPrefix', 'expect', 'rel', 'lastQ'].forEach(function (k) { if (typeof c0[k] === 'string') conv[k] = c0[k]; });
+  ['turns', 'fb', 'checkTurn'].forEach(function (k) { if (typeof c0[k] === 'number') conv[k] = c0[k]; });
+  ['checked', 'answeredCheck', 'abuse', 'told'].forEach(function (k) { if (c0[k] === true) conv[k] = true; });
+  if (c0.asked && typeof c0.asked === 'object' && !Array.isArray(c0.asked)) conv.asked = c0.asked;
   if (Object.prototype.hasOwnProperty.call(TalkEngine.TOPICS, c0.topic)) conv.topic = c0.topic;
   if (Array.isArray(c0.pro) && c0.pro.length === 2) conv.pro = [String(c0.pro[0]), String(c0.pro[1])];
   conv.far = c0.far === true;
 }
 $('talk-form').addEventListener('submit', function (e) {
   e.preventDefault(); var v = $('say').value.trim(); if (!v || busy && !TalkEngine.isUnsafe(v)) return; /* a crisis message is never held back */
-  var mine = { me: 1, t: v }; show(mine); $('say').value = '';
-  var r = conv.reply(v), m = { t: r.text, safe: r.safety };
+  var mine = { me: 1, t: v }; show(mine); $('say').value = ''; chips(null);
+  var r = conv.reply(v), m = { t: r.text, safe: r.safety, chips: r.chips || null };
   if (!r.safety) {
     sent++;
     /* the chapter link only when the topic changes, or every third reply */
@@ -225,11 +237,11 @@ $('talk-form').addEventListener('submit', function (e) {
   }
   /* saved before the typing delay, so a reload cannot lose the reply */
   log.push(mine, m); state.chat = log; state.conv = conv; state.sent = sent; keep();
-  if (r.safety) { show(m); return; }
+  if (r.safety) { show(m); chips(m.chips); return; }
   busy = true;
   var dots = add('bot typing', '<span aria-label="Typing">&hellip;</span>');
   /* keep the newest reply on screen above a phone keyboard */
-  setTimeout(function () { dots.remove(); show(m); chat.lastChild.scrollIntoView({ block: 'nearest' }); busy = false; }, Math.min(900 + 25 * r.text.length, 3500));
+  setTimeout(function () { dots.remove(); show(m); chips(m.chips); chat.lastChild.scrollIntoView({ block: 'nearest' }); busy = false; }, Math.min(900 + 25 * r.text.length, 3500));
 });
 $('say').addEventListener('keydown', function (e) { if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); $('talk-form').requestSubmit(); } });
 
@@ -241,7 +253,8 @@ if (Array.isArray(state.quiz) && state.quiz.length === QS.length && state.quiz.e
 }
 if (items.length) back.push('<a href="#sorter">your list of ' + items.length + (items.length === 1 ? ' thing' : ' things') + '</a>');
 if (state.morning && items.length) makeList();
-if (log.length) { log.forEach(show); back.push('<a href="#talk">our conversation</a>'); }
+if (log.length) { log.forEach(show); back.push('<a href="#talk">our conversation</a>'); if (!log[log.length - 1].me) chips(log[log.length - 1].chips); }
+else chips(TalkEngine.CHIPS.start);
 if (back.length) { $('welcome').innerHTML = '<b>Welcome back.</b> Still here: ' + back.join(', ') + '.'; $('fresh').hidden = false; }
 $('fresh').addEventListener('click', function () {
   if (!confirm('Clear your quiz result, your list and the conversation from this device?')) return;
