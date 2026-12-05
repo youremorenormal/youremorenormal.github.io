@@ -1,8 +1,6 @@
 """One-off, safe to re-run: adds the MailerLite form + privacy page. Works on built files (build-site.py is not re-runnable)."""
 import re, glob
-UNI = ("<!-- MailerLite Universal -->\n<script>\n(function(w,d,e,u,f,l,n){w[f]=w[f]||function(){(w[f].q=w[f].q||[])\n"
-       ".push(arguments);},l=d.createElement(e),l.async=1,l.src=u,\nn=d.getElementsByTagName(e)[0],n.parentNode.insertBefore(l,n);})\n"
-       "(window,document,'script','https://assets.mailerlite.com/js/universal.js','ml');\nml('account', '2803635');\n</script>\n<!-- End MailerLite Universal -->\n")
+UNI = (       "<!-- MailerLite Universal -->\n<script>\n/* the form's script (and the reCAPTCHA it brings) loads only when the form is near the screen or the reader first touches the page */\n(function(w,d,e,u,f){w[f]=w[f]||function(){(w[f].q=w[f].q||[]).push(arguments);};var done=0;\nfunction go(){if(done)return;done=1;var l=d.createElement(e);l.async=1;l.src=u;d.head.appendChild(l);}\nd.addEventListener('DOMContentLoaded',function(){var t=d.querySelector('.ml-embedded');if(!t||!('IntersectionObserver' in w))return go();\nnew IntersectionObserver(function(x,o){if(x[0].isIntersecting){o.disconnect();go();}},{rootMargin:'800px 0px'}).observe(t);\n['pointerdown','keydown'].forEach(function(v){w.addEventListener(v,go,{once:true,passive:true});});});})\n(window,document,'script','https://assets.mailerlite.com/js/universal.js','ml');\nml('account', '2803635');\n</script>\n<!-- End MailerLite Universal -->\n")
 FORM = '<div class="ml-embedded" data-form="j1marl"></div>'
 def edit(path, fn):
     s = open(path, encoding="utf8").read(); t = fn(s)
@@ -67,7 +65,7 @@ head = re.sub(r"<style>\.pbook.*?</style>", "", head, flags=re.S)
 body = ('<div class="press"><p class="crumb"><a href="https://youremorenormal.com/">The book</a> / Privacy note</p><h1>Privacy note</h1>'
  '<p class="lede">Short version: this site does not track you. The only personal thing it ever collects is an email address, and only if you type one into the form.</p>'
  '<h2>The website</h2><p>The pages are plain static files. There are no analytics, advertising or tracking scripts. Your browser may remember your light or dark choice on your own device. Nothing about that is sent to me.</p>'
- '<h2>The email list</h2><p>If you use the form, I receive your email address (and your first name if you give it). It is used to send you a short note when a new guide is published or the paperback is out. You confirm by email first, and every email has an unsubscribe link. The form and the emails are handled by an email service provider, which loads its own script on the pages where the form appears. I do not sell or share the list.</p>'
+ '<h2>The email list</h2><p>If you use the form, I receive your email address (and your first name if you give it). It is used to send you a short note when a new guide is published or the paperback is out. You confirm by email first, and every email has an unsubscribe link. The form and the emails are handled by MailerLite, an email service provider. When you scroll near the form, its script loads, and with it Google reCAPTCHA, which checks that a person is signing up. I do not sell or share the list.</p>'
  '<h2>Buying the book</h2><p>Purchases are handled by Gumroad or the store you buy from. I do not see your card details.</p>'
  '<h2>Removing your details</h2><p>Use the unsubscribe link in any email, or write to <a href="mailto:hello@youremorenormal.com">hello@youremorenormal.com</a> and I will delete your address.</p></div>')
 page = head + body + s[j:]
