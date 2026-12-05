@@ -665,7 +665,7 @@ Conversation.prototype.reply = function (text) {
   if (this.abuse || isAbuse(text)) {
     var first = !this.abuse; this.abuse = true;
     var t = first ? ABUSE_REPLY : (this.pick(ABUSE_FOLLOW) || ABUSE_FOLLOW[this.turns % ABUSE_FOLLOW.length]);
-    if (isUnsafe(text) || needsCheck(text)) t += ' If you\u2019re thinking about ending your life, please call Samaritans on 116 123 (UK), Umang on 0311 7786264 (Pakistan) or 988 (US) now.';
+    if (isUnsafe(text) || needsCheck(text)) t += ' If you\u2019re thinking about ending your life, please call Samaritans on 116 123 (UK), Umang on 0311 7786264 (Pakistan), or call or text 988 (US) now.';
     return { safety: true, abuse: true, text: t, topics: [] };
   }
   if (isUnsafe(text)) return { safety: true, text: SAFE_REPLY, topics: [] };
