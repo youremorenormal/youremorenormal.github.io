@@ -99,7 +99,8 @@ form.addEventListener('submit', function (e) {
   e.preventDefault();
   var answers = QS.map(function (q, i) { return form['q' + i].value; });
   state.quiz = answers; keep();
-  showResult(answers); $('quiz-result').focus();
+  /* a tall result focused on its own lands mid-way on phones; show its heading first */
+  showResult(answers); $('quiz-result').scrollIntoView({ block: 'start' }); $('quiz-result').focus({ preventScroll: true });
 });
 
 /* ---------- Part 2: sorter ---------- */
@@ -142,15 +143,16 @@ function makeList() {
   var m = $('morning'), L = listText();
   if (!items.length) { m.innerHTML = '<p>Add a few things first, even small ones. Getting them out of your head is the point.</p>'; m.hidden = false; return; }
   var unsorted = items.filter(function (x) { return !x.s; }).length;
-  m.innerHTML = (unsorted ? '<p class="small">' + unsorted + ' still unsorted; they are left off the list.</p>' : '') +
+  m.innerHTML = (unsorted ? '<p class="small">' + unsorted + (unsorted === 1 ? ' thing is still unsorted, so it is' : ' things are still unsorted, so they are') + ' left off the list.</p>' : '') +
     '<h3>Your morning list</h3>' + (L.t.length ? '<ol>' + L.t.map(function (x) { return '<li>' + esc(x.t) + '</li>'; }).join('') + '</ol>' : '<p>Nothing that needs doing. Lovely.</p>') +
     (L.l.length ? '<p class="small">Let go tonight: ' + L.l.length + (L.l.length === 1 ? ' thing' : ' things') + '. They don&rsquo;t need you before morning.</p>' : '') +
-    '<p><em>' + esc(line) + '</em></p><div class="row"><button class="btn btn1" type="button" id="copy">Copy</button><button class="btn btn2" type="button" id="img">Save as image</button><button class="btn btn2" type="button" id="clear">Start again</button></div><p class="small" id="note" aria-live="polite"></p>';
+    '<p><em>' + esc(line) + '</em></p><div class="row"><button class="btn btn1" type="button" id="copy">Copy</button><button class="btn btn2" type="button" id="img">Save as image</button><button class="btn btn2" type="button" id="clear">Start again</button></div><p class="small" id="note" aria-live="polite"></p><p><a class="btn btn2" href="#talk">Next: talk it through</a></p>';
   m.hidden = false;
   state.morning = line; keep();
   $('copy').onclick = function () {
     var done = function () { $('note').textContent = 'Copied. It’s safe until morning.'; };
-    if (navigator.clipboard) navigator.clipboard.writeText(L.text).then(done, function () { $('note').textContent = 'Copy did not work here. Try Save as image.'; });
+    var fail = function () { $('note').textContent = 'Copy did not work here. Try Save as image.'; };
+    if (navigator.clipboard) navigator.clipboard.writeText(L.text).then(done, fail); else fail();
   };
   $('img').onclick = function () { saveImage(L); };
   $('clear').onclick = function () { items = []; save(); draw(); m.hidden = true; delete state.morning; keep(); };
@@ -226,7 +228,8 @@ $('talk-form').addEventListener('submit', function (e) {
   if (r.safety) { show(m); return; }
   busy = true;
   var dots = add('bot typing', '<span aria-label="Typing">&hellip;</span>');
-  setTimeout(function () { dots.remove(); show(m); busy = false; }, Math.min(900 + 25 * r.text.length, 3500));
+  /* keep the newest reply on screen above a phone keyboard */
+  setTimeout(function () { dots.remove(); show(m); chat.lastChild.scrollIntoView({ block: 'nearest' }); busy = false; }, Math.min(900 + 25 * r.text.length, 3500));
 });
 $('say').addEventListener('keydown', function (e) { if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); $('talk-form').requestSubmit(); } });
 
@@ -241,6 +244,7 @@ if (state.morning && items.length) makeList();
 if (log.length) { log.forEach(show); back.push('<a href="#talk">our conversation</a>'); }
 if (back.length) { $('welcome').innerHTML = '<b>Welcome back.</b> Still here: ' + back.join(', ') + '.'; $('fresh').hidden = false; }
 $('fresh').addEventListener('click', function () {
+  if (!confirm('Clear your quiz result, your list and the conversation from this device?')) return;
   try { localStorage.removeItem(KEY); localStorage.removeItem(STATE); } catch (e) { /* nothing was saved */ }
   form.reset(); location.reload();
 });
