@@ -193,7 +193,7 @@ function add(cls, h) { var d = document.createElement('div'); d.className = 'msg
 function links(h) {
   return h.replace('findahelpline.com', '<a href="https://findahelpline.com/" rel="noopener" target="_blank">findahelpline.com</a>').replace('116 123', '<a href="tel:116123">116 123</a>')
     .replace('0311 7786264', '<a href="tel:+923117786264">0311 7786264</a>').replace('text 988', 'text <a href="tel:988">988</a>')
-    .replace('0800 1111', '<a href="tel:08001111">0800 1111</a>').replace('childline.org.uk', '<a href="https://www.childline.org.uk/" rel="noopener" target="_blank">childline.org.uk</a>');
+    .replace('0800 1111', '<a href="tel:08001111">0800 1111</a>').replace('0808 500 2222', '<a href="tel:08085002222">0808 500 2222</a>').replace('on 1121', 'on <a href="tel:1121">1121</a>').replace('0304 1111741', '<a href="tel:+923041111741">0304 1111741</a>').replace('800 656 4673', '<a href="tel:+18006564673">800 656 4673</a>').replace('childline.org.uk', '<a href="https://www.childline.org.uk/" rel="noopener" target="_blank">childline.org.uk</a>');
 }
 function show(m) {
   if (m.me) return add('me', esc(m.t));

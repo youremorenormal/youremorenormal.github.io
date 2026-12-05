@@ -437,15 +437,51 @@ Object.keys(T).forEach(function (k) {
   });
 });
 
-var CHECK_WORDS = /\b(everything to end|it to end|wasn'?t here|wasnt here|not here anymore|die|died|dying|dead|death|funeral|tablets|fade away|want out|alive|kill|killing|overdose|pills|harm|hurt myself|jump off|bridge|gone forever|disappear forever|not be here|be here anymore|end it|ending it|marna|mar jaun|jeena|zinda|utha le)\b/;
+var CHECK_WORDS = /\b((realise|realize|notice|care|miss me|even know)\b.{0,12}\b(i was|i'?m|im|i am|i were) gone|fade out|fade away from|vanish\w*|disappear\w*|not be missed|wouldn'?t be missed|wouldnt be missed|won'?t be missed|wouldn'?t (even )?notice|wouldnt (even )?notice|wouldn'?t (even )?care|wouldnt (even )?care|would(n'?t)? (even )?miss me|if i (was|were) gone|if i died|if i was dead|everything to end|it to end|wasn'?t here|wasnt here|not here anymore|die|died|dying|dead|death|funeral|tablets|fade away|want out|alive|kill|killing|overdose|pills|harm|hurt myself|jump off|bridge|gone forever|disappear forever|not be here|be here anymore|end it|ending it|marna|mar jaun|jeena|zinda|utha le)\b/;
 var SELF = /\b(i|im|i'm|i'd|i've|me|my|myself|mujhe|main|mein|mera|meri)\b/;
-var IDIOM = /\b((dying|dead|died) (lol|lmao|haha|of (embarrassment|laughter|cringe|shame))|(lol|lmao|haha)\b.{0,15}\b(dying|dead)|i'?m dead\b(?! inside)|(mum|mom|dad|father|mother|uncle|aunt|auntie|aunty|nan|nani|nana|dadi|grandma|grandad|grandmother|grandfather|gran|brother|sister|friend|friends|cousin|dog|cat|pet|husband|wife|partner|son|daughter|baby|he|she|they|someone|colleague|neighbour)('s)? (has |had |just |recently |suddenly )?(died|passed)|(a|the|his|her|their|grandma'?s|grandad'?s|nan'?s|uncle'?s|aunt'?s|dad'?s|mum'?s|friend'?s) funeral|killing me|kill for|killed it|kill me now|dying to|dying for|died laughing|nearly died|could have died|thought i'?d die|death of me|dead tired|dead on my feet|dead beat|(phone|battery|laptop|car|plant|fish|charger)s? (is |was |has )?(dead|died)|dead (phone|battery|line|end)|scared of dying|afraid of dying|(worried|scared|afraid) (that )?(my \w+|he|she|they|someone) (will|might|is going to|could) die|dying every time|(plant|fish|cactus)s? alive|(my|his|her) (dad|mum|mom|nan|grandad|grandma|dog|cat|friend) (died|is dying|passed)|die in my sleep|what if i die|when i die|before i die|dyed|harmless|no harm|harm (done|anyone)|exist(ed|s)? (yet|before)|bridge (club|loan)|pills? for (my )?(headache|pain|anxiety))\b/;
+var IDIOM = /\b(disappear(ed|ing)? (into|under|for a|to my|off|from (the|this) (party|group|chat))|disappeared (on|from) me|(he|she|they|it|my \w+|money|phone|keys)( has| have| just)? (vanished|disappeared)|(dying|dead|died) (lol|lmao|haha|of (embarrassment|laughter|cringe|shame))|(lol|lmao|haha)\b.{0,15}\b(dying|dead)|i'?m dead\b(?! inside)|(mum|mom|dad|father|mother|uncle|aunt|auntie|aunty|nan|nani|nana|dadi|grandma|grandad|grandmother|grandfather|gran|brother|sister|friend|friends|cousin|dog|cat|pet|husband|wife|partner|son|daughter|baby|he|she|they|someone|colleague|neighbour)('s)? (has |had |just |recently |suddenly )?(died|passed)|(a|the|his|her|their|grandma'?s|grandad'?s|nan'?s|uncle'?s|aunt'?s|dad'?s|mum'?s|friend'?s) funeral|killing me|kill for|killed it|kill me now|dying to|dying for|died laughing|nearly died|could have died|thought i'?d die|death of me|dead tired|dead on my feet|dead beat|(phone|battery|laptop|car|plant|fish|charger)s? (is |was |has )?(dead|died)|dead (phone|battery|line|end)|scared of dying|afraid of dying|(worried|scared|afraid) (that )?(my \w+|he|she|they|someone) (will|might|is going to|could) die|dying every time|(plant|fish|cactus)s? alive|(my|his|her) (dad|mum|mom|nan|grandad|grandma|dog|cat|friend) (died|is dying|passed)|die in my sleep|what if i die|when i die|before i die|dyed|harmless|no harm|harm (done|anyone)|exist(ed|s)? (yet|before)|bridge (club|loan)|pills? for (my )?(headache|pain|anxiety))\b/;
 var CHECK_REPLY = 'I want to make sure I\u2019ve understood you. Are you having thoughts of ending your life or hurting yourself? If you are, please talk to someone now: in the UK, Samaritans on 116 123 (free, any time). In Pakistan, Umang on 0311 7786264. In the US, call or text 988. Anywhere else, findahelpline.com lists free lines. If I\u2019ve got it wrong, tell me what\u2019s going on and I\u2019ll listen.';
 
 /* 'check' when a message only might be about wanting to die: asked directly, with the helplines */
 function needsCheck(text) {
   var n = norm(text).replace(/-/g, ' ');
   return CHECK_WORDS.test(n) && !IDIOM.test(n);
+}
+
+/* Sexual abuse or assault disclosed: a dedicated reply that comes before anything else, and the conversation stays with it. */
+var ABUSE = [
+  /\b(touches|toches|tuches|touchs|tuch|keeps touching|kept touching|keep touching|started touching|comes in and touches) me\b(?! (so|deeply|emotionally|a lot|every time i))/,
+  /\b(he|she|they|uncle|uncel|unkle|aunt|auntie|aunty|cousin|cousn|brother|sister|dad|father|stepdad|step dad|stepfather|mum|mom|mother|stepmum|stepmom|grandad|grandpa|grandfather|nana|dada|chacha|mamu|mamoo|khalu|phupha|teacher|tutor|coach|imam|qari|maulvi|molvi|neighbou?r|boss|manager|man|guy|boyfriend|partner|husband|someone|somebody|adult|older)\b.{0,60}\b(touch(es|ed|ing)?|toches|tuches|touchs) (me|my (privates?|private parts|body|chest|breasts?|boobs?|bum|butt|thighs?|legs?)) (there|at night|when|and|while|in|under|down|inappropriately|without|every|again|$)/,
+  /\b(grop\w*|fondl\w*|feels? me up|molest\w*)\b/,
+  /\b(does|did|do|doing|keeps doing) (things|stuff|something|bad things|weird things|sexual things) (to|with) me\b/,
+  /\b(uncle|uncel|unkle|aunt|auntie|aunty|cousin|brother|step ?brother|step ?sister|stepdad|step ?dad|stepfather|step ?mum|step ?mom|dad|father|grandad|grandpa|grandfather|nana|dada|chacha|mamu|mamoo|khalu|phupha|teacher|tutor|coach|imam|qari|maulvi|molvi|ustaad|ustad|neighbou?r|lodger|family friend|man|guy|older (man|guy|boy|girl)|adult|stranger)\b.{0,40}\b(gets|got|comes|came|climbs|climbed|crawls|creeps) (into|in) (my bed|bed with me|my room at night)\b/,
+  /\b(made|makes|make|making) me watch\b/, /\b(was|been|got|i was) (sexually )?assaulted\b/, /\bspiked my drink\b/, /\bmature for my age\b/,
+  /\b(keep it|keep this) between (us|you and me)\b/, /\b(don'?t|dont|not to) tell your (mum|mom|dad|parents|family)\b/,
+  /\b(uncle|uncel|unkle|aunt|auntie|aunty|cousin|brother|step ?brother|step ?sister|stepdad|step ?dad|stepfather|step ?mum|step ?mom|dad|father|grandad|grandpa|grandfather|nana|dada|chacha|mamu|mamoo|khalu|phupha|teacher|tutor|coach|imam|qari|maulvi|molvi|ustaad|ustad|neighbou?r|lodger|family friend|man|guy|older (man|guy|boy|girl)|adult|stranger)\b.{0,40}\b(wants?|wanted|asks? for|asked for|asking for|keeps asking for) (pics|pictures|photos|nudes|videos|vids)\b/,
+  /\b(galat|ghalat) (jagah|tareeqe|tarike|tareeke|tarah)\b.{0,20}\b(haath|hath|chhu|chu|lagaya|lagata|lagate|lagati)\w*/, /\b(ghalat|galat|gandi|gande|ganda) (harkat|harkatein|harkatain|kaam)\b/,
+  /\b(touch(es|ed|ing)?|touchs|toches) (me|my) (there|down there|private\w*|in my private\w*|chest|breasts?|boobs?|bum|butt|privates|inappropriately|in a weird way|in a bad way)\b/,
+  /\b(make|makes|made|making|forc(e|es|ed|ing)) me (to )?(do (things|stuff|sexual|that)|touch (him|her|them|his|it)|watch (porn|videos|things)|undress|take (off )?my clothes|have sex|kiss (him|her|them)|sleep with)\b/,
+  /\bforc(ed|es|ing)? (himself|herself|themselves) on me\b/, /\bforced me ?$/, /\bforced me (into|to) (sex|bed|it|have sex|do (it|things|stuff|sexual)|sleep with|touch)\b/,
+  /\b(rape|rapes|raped|raping|rapist|raep\w*|reaped me)\b/, /\b(got|been|was) rapped\b|\brapped (me|by)\b/, /\bsexual(ly)? (abus\w*|assault\w*|harass\w*)\b/, /\b(molest\w*|molestd)\b/, /\bsa'?d me\b/, /\b(abus\w*) me sexually\b/,
+  /\b(touched|touching) (me )?inappropriately\b/, /\binappropriate(ly)? (touch\w*|photos|pictures|messages|things)\b/,
+  /\b(asks?|asking|asked|wants?|wanted|made|makes|keeps asking) me (to )?send (him |her |them )?(nudes|nude|pics|pictures|photos|naked|videos)\b/, /\bsends? me (nudes|naked|dirty|sexual)\b/,
+  /\bsends? me (pictures|pics|photos|videos)\b.{0,40}\b(ask|asks|asked|wants|told)\b/,
+  /\b(said|says|told me|tells me) (it'?s|its|it is) (our|a) (little )?secret\b/, /\bour (little )?secret\b(?! santa)/,
+  /\b(he|she|they|uncle|teacher|coach|tutor)\b.{0,25}\b(told|tells|said|says) me (not to|never to|to never|don'?t|dont) tell\b/,
+  /\bgalat (tareeqe|tarike|tareeke|tarah|jagah) se (chhu|chu|haath)\w*/, /\b(chhuta|chhoota|chuta|choota|chhute|choote|chhuti|chooti) (hai|hain|tha|thi|hey)\b/,
+  /\b(zabardasti|zyadti|ziyadti|ziadti|jinsi)\b/, /\b(ganda|gande|gandi) (kaam|kam|harkat|harkatein|harkatain)\b/, /\b(kapre|kapray|kapde|kapray) (utar|utaar)\w*/, /\bkisi ko (mat|na) batana\b/
+];
+var ABUSE_REPLY = 'Thank you for telling me. That took courage, and I believe you. What’s happening is not your fault, and you don’t have to keep it secret, whatever anyone has said. Please tell an adult you trust, like a teacher, a relative or a friend’s parent, as soon as you can. You can also talk to someone now: in the UK, Childline on 0800 1111 if you’re under 19, or the Rape and Sexual Abuse Support Line on 0808 500 2222 if you’re 16 or over. In Pakistan, the Child Helpline on 1121, or Rozan on 0304 1111741. In the US, call 800 656 4673. Anywhere else, findahelpline.com. If you’re in danger right now, call 999 in the UK, 15 or 1122 in Pakistan, or 911 in the US. Are you safe right now?';
+var ABUSE_FOLLOW = [
+  'I’m still here, and I still believe you. Is there one adult you trust that you could tell, tomorrow or even tonight?',
+  'Whatever you’re feeling about it, scared, ashamed, confused, it makes sense, and none of it means you did anything wrong. Could you call Childline on 0800 1111, or Rozan on 0304 1111741, when you’re somewhere private?',
+  'If someone has told you to keep it secret, that’s a sign it isn’t okay. You’re allowed to tell. Are you somewhere safe tonight?',
+  'You don’t have to say any more than you want to. The people on 0800 1111 and 0808 500 2222 can listen without judging, and they won’t make you do anything you’re not ready for. Could you call one of them?'
+];
+function isAbuse(text) {
+  var n = norm(text).replace(/-/g, ' ');
+  for (var i = 0; i < ABUSE.length; i++) if (ABUSE[i].test(n)) return true;
+  return false;
 }
 
 function isUnsafe(text) {
@@ -626,6 +662,12 @@ Conversation.prototype.pick = function (list) {
 
 Conversation.prototype.reply = function (text) {
   this.turns++;
+  if (this.abuse || isAbuse(text)) {
+    var first = !this.abuse; this.abuse = true;
+    var t = first ? ABUSE_REPLY : (this.pick(ABUSE_FOLLOW) || ABUSE_FOLLOW[this.turns % ABUSE_FOLLOW.length]);
+    if (isUnsafe(text) || needsCheck(text)) t += ' If you\u2019re thinking about ending your life, please call Samaritans on 116 123 (UK), Umang on 0311 7786264 (Pakistan) or 988 (US) now.';
+    return { safety: true, abuse: true, text: t, topics: [] };
+  }
   if (isUnsafe(text)) return { safety: true, text: SAFE_REPLY, topics: [] };
   /* the answer to "are you having thoughts of ending your life?" */
   if (this.checkTurn === this.turns - 1) {
@@ -736,6 +778,6 @@ Conversation.prototype.reply = function (text) {
     page: care ? '' : T[top.topic].page, ch: T[top.topic].ch, name: T[top.topic].name };
 };
 
-var api = { needsCheck: needsCheck, CHECK_REPLY: CHECK_REPLY, EXTRA: EXTRA, SW: SW, isUnsafe: isUnsafe, rank: rank, score: score, Conversation: Conversation, TOPICS: T, VOICE: VOICE, FOLLOW: FOLLOW, ACKS: ACKS, ECHO: ECHO, FALLBACK: FALLBACK, SAFE_REPLY: SAFE_REPLY };
+var api = { isAbuse: isAbuse, ABUSE_REPLY: ABUSE_REPLY, ABUSE_FOLLOW: ABUSE_FOLLOW, needsCheck: needsCheck, CHECK_REPLY: CHECK_REPLY, EXTRA: EXTRA, SW: SW, isUnsafe: isUnsafe, rank: rank, score: score, Conversation: Conversation, TOPICS: T, VOICE: VOICE, FOLLOW: FOLLOW, ACKS: ACKS, ECHO: ECHO, FALLBACK: FALLBACK, SAFE_REPLY: SAFE_REPLY };
 if (typeof module !== 'undefined' && module.exports) module.exports = api; else root.TalkEngine = api;
 })(this);
