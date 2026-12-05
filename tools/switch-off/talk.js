@@ -586,7 +586,7 @@ function kindOf(n) { for (var i = 0; i < KINDS.length; i++) if (KINDS[i][1].test
 function Conversation() { this.said = {}; this.topic = null; this.turns = 0; this.cued = {}; this.fb = 0; this.lastPrefix = ''; }
 
 /* Hearing what was actually said. */
-var WHO = /\bmy (?:best |close |old )?(friend|mate|brother|sister|mum|mom|dad|cousin|partner|boyfriend|girlfriend|husband|wife|nan|grandma)\b/;
+var WHO = /\bmy (?:best |close |old )?(friend|mate|brother|sister|mum|mom|mother|dad|father|cousin|partner|boyfriend|girlfriend|husband|wife|nan|grandma)\b/;
 var FAR = /\b(far|unreachable|abroad|another (country|city)|moved away|overseas|can'?t reach|miles away|long distance)\b/;
 var AGAIN = /\b(like i (said|told)|as i said|i (just|already) (said|told)|i told you|i said (that|this) already|you'?re not (listening|hearing)|you are not (listening|hearing)|you (didn'?t|did not|don'?t) (listen|hear|read))\b/;
 var SOMEONE = /^ ?(just |maybe |probably )?(having )?(someone|somebody|a person) (i can |to )?(talk|speak)( to| with)?\b/;
@@ -704,13 +704,15 @@ Conversation.prototype._reply = function (text) {
     this.checked = true; this.answeredCheck = false; this.checkTurn = this.turns; return { safety: true, check: true, text: CHECK_REPLY, topics: [] };
   }
   var nm = nameOf(text); if (nm) this.name = nm;
-  var rel = norm(text).match(/\bmy (sister|brother|mum|mom|dad|husband|wife|partner|boyfriend|girlfriend|best friend|friend|cousin|flatmate|housemate|grandma|gran|granny|nan|nani|grandad|grandpa|uncle|aunt|auntie|niece|nephew|son|daughter)\b/); if (rel) this.rel = rel[1];
+  var rel = norm(text).match(PEOPLE); if (rel && rel[1] && !/^(dog|cat|puppy|friends|mates|kids|children)$/.test(rel[1])) { if (this.who && this.who !== rel[1]) { this.far = false; this.pro = null; } this.rel = rel[1]; this.who = rel[1]; }
   var n = fixTypos(norm(text)), words = n.trim().split(' ').length, r = rank(text), self = this;
   var said0 = this.lastSaid; this.lastSaid = n;
   var meta = this.meta(n, words, r, said0);
   if (meta) return meta;
   this.answered = this.answered || {};
   Object.keys(ANSWERED).forEach(function (k) { if (ANSWERED[k][0].test(n)) self.answered[k] = 1; });
+  var o = this.own(n);
+  if (o) return o;
   var h = this.heard(text, n);
   if (h) return h;
   var u = this.understand(text, n, words, r);
@@ -881,7 +883,7 @@ var CHIPS = {
   onething: ['One thing', 'Everything', 'I\u2019m not sure'],
   feltgood: ['It really helped', 'I felt cared for', 'It made me cry a bit'],
   felthurt: ['Hurt', 'Embarrassed', 'Angry', 'Numb'],
-  open: ['Something happened today', 'It’s been building for a while', 'It’s hard to explain']
+  open: []
 };
 /* what a reply's closing question is asking for */
 function expectOf(text) {
@@ -1022,6 +1024,18 @@ Conversation.prototype.understand = function (text, n, words, r) {
   if (feel && top) this.feelPrefix = (/^(sad|lonely|hopeless|numb|ashamed|tired)$/.test(feel.fam) ? 'I’m sorry you’re feeling ' : 'It makes sense to feel ') + feelPhrase(feel) + '.';
   else if (feel && !top) return out(feelReply(feel, this.told), FEEL_TOPIC[feel.fam], 'open');
   return null;
+};
+
+/* owning up to having been absent, and saying they're trying */
+Conversation.prototype.own = function (n) {
+  var who = this.rel ? 'your ' + this.rel : 'them', list = null;
+  if (/\b(haven'?t|havent|have not|wasn'?t|wasnt|was not) (really )?(been )?there for (him|her|them|my)\b|\bi('ve|ve| have)?( been)? (ignored|ignoring|neglected|neglecting) (him|her|them|my)\b/.test(n)) {
+    list = ['That sounds like it’s sitting heavily with you. Noticing you’ve been distant from ' + who + ' already counts for something. What’s one small thing you could do for ' + who + ' this week?'];
+  } else if (n.trim().split(' ').length <= 14 && /\b(i am|i'?m|im) (still |really )?(trying|working on (it|that))\b/.test(n) && !/\btrying (not )?to (sleep|die|cope)\b/.test(n)) {
+    list = ['Trying counts, especially when it’s been this way for a long time. What has trying looked like with ' + who + ' so far?'];
+  }
+  var t = list && this.pick(list);
+  return t ? { safety: false, text: t, topics: ['regret'], topic: this.topic || 'regret', changed: false } : null;
 };
 
 /* when nothing else fits: hand their words back and ask openly, never the same line twice */
