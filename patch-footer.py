@@ -22,7 +22,7 @@ CSS = ('<style id="foot-css">footer.site-foot{max-width:none!important;margin:0!
        'footer.site-foot a:focus-visible{outline:3px solid var(--accent,#b4472a);outline-offset:3px;border-radius:6px}.sf-legal{margin:28px 0 0;font-size:13.5px}'
        'body:has(#sticky) footer.site-foot{padding-bottom:70px!important}@media (max-width:560px){.sf-brand{flex-direction:column;gap:12px;font-size:20px}footer.site-foot{padding:44px 20px 32px!important}.sf-nav{gap:10px 20px}}</style>')
 n = 0
-for p in glob.glob("**/index.html", recursive=True):
+for p in glob.glob("**/index.html", recursive=True) + ["404.html"]:  # 404.html has the same footer
     if p.replace("\\", "/") == "read/ebook/index.html": continue
     s = o = open(p, encoding="utf8").read()
     s = re.sub(r'<footer[^>]*>.*?</footer>', lambda m: FOOT, s, count=1, flags=re.S)

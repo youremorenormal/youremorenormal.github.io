@@ -39,7 +39,7 @@ a{color:inherit}
 .status{position:fixed;right:14px;bottom:14px;z-index:15;font:500 14px/1 var(--body);background:var(--bar);border:1px solid var(--rule);border-radius:999px;padding:9px 14px;color:var(--muted)}
 main{max-width:46rem;margin:0 auto;padding:110px 20px 40px}
 article{background:var(--page);border:1px solid var(--rule);border-radius:14px;padding:clamp(24px,5vw,56px);font-size:var(--size);line-height:1.75}
-article h1{font:600 clamp(32px,5vw,46px)/1.1 var(--display);letter-spacing:-.02em;margin:0 0 .3em}
+article h1,article .rh1{font:600 clamp(32px,5vw,46px)/1.1 var(--display);letter-spacing:-.02em;margin:0 0 .3em}
 article h2{font:600 1.1em/1.3 var(--display);margin:1.6em 0 .4em}
 article p{margin:0 0 1.1em}
 article blockquote{margin:1.4em 0;padding-left:1.1em;border-left:3px solid var(--rule);color:var(--muted)}
@@ -165,7 +165,7 @@ html body .g-signup .ml-embedded input.form-control:not(#a):not(#b){background:v
 <p>One promise: nothing in here asks you to become someone else.</p>
 <p>Ahsan Raza</p><hr><p class="chno">Chapter 1</p>
 
-<h1 id="h-whyitsnormaltofeelnotnormal">Why It&#8217;s Normal to Feel Not Normal</h1>
+<h2 class="rh1" id="h-whyitsnormaltofeelnotnormal">Why It&#8217;s Normal to Feel Not Normal</h2>
 <blockquote>
 <p>&#8220;I am a man, and feel for all mankind.&#8221;</p>
 <p>Terence, <em>The Self-Tormentor</em>, Act 1, Scene 1, translated by George Colman (1768)</p>
@@ -246,7 +246,7 @@ html body .g-signup .ml-embedded input.form-control:not(#a):not(#b){background:v
 <script>
 (function(){
   var root=document.documentElement, art=document.getElementById('article');
-  var h=art.querySelectorAll('h1'); if(h[0]) h[0].id='intro'; if(h[1]) h[1].id='ch1';
+  var h=art.querySelectorAll('h1,.rh1'); if(h[0]) h[0].id='intro'; if(h[1]) h[1].id='ch1';
   var K='ymn-reader', st={t:'paper',s:20,p:0};
   function load(){try{var v=JSON.parse(localStorage.getItem(K)||'{}');if(v.t)st.t=v.t;if(v.s)st.s=v.s;if(v.p)st.p=v.p;}catch(e){}}
   function save(){try{localStorage.setItem(K,JSON.stringify(st));}catch(e){}}

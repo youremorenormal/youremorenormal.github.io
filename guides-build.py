@@ -21,6 +21,7 @@ for f in sorted(glob.glob(GDIR + "/*.md")):
     guides.append(dict(slug=slug, title=m["page title"], desc=m["meta description"], links=links, html=art, mtime=os.path.getmtime(f), date=m.get("published","2026-11-16")))
 
 titles = {slug: (h1, ch) for slug, ch, h1, *_r in P}
+num = {slug: i for i, (slug, *_r) in enumerate(P, 1)}
 urls_g = []
 for g in guides:
     url = f"{BASE}guides/{g['slug']}/"
@@ -28,7 +29,7 @@ for g in guides:
     k = guides.index(g)
     others = [guides[(k + d) % len(guides)] for d in (1, 2, 3, 4) if guides[(k + d) % len(guides)] is not g][:4]
     more = '<h2>More guides</h2><ol class="list">' + ''.join(f'<li><a href="{BASE}guides/{o["slug"]}/">{sm_(o["title"])}</a></li>' for o in others) + '</ol>' if others else ''
-    rel = "".join(f'<li><a href="{BASE}feelings/{s}/">{sm_(titles[s][0])}</a><span>From chapter: {sm_(titles[s][1])}</span></li>' for s in g["links"] if s in titles)
+    rel = "".join(f'<li><a href="{BASE}feelings/{s}/">{sm_(chapter_h1(num[s]))}</a><span>{sm_(titles[s][0])}</span></li>' for s in g["links"] if s in titles)
     ld = json.dumps({"@context": "https://schema.org", "@type": "Article", "headline": g["title"], "description": g["desc"], "url": url,
                      "inLanguage": "en-GB", "author": {"@type": "Person", "name": "Ahsan Raza"},
                      "datePublished": g["date"], "dateModified": g["date"],
@@ -48,8 +49,9 @@ for g in guides:
 
 hub_url = BASE + "guides/"
 items = "".join(f'<li><a href="{g["slug"]}/">{sm_(g["title"])}</a><span>{sm_(g["desc"])}</span></li>' for g in guides)
-hub = head("Guides: plain help for worry, comparing and the harsh voice | You're More Normal Than You Think",
-           "Plain, evidence-honest guides on the feelings almost everyone has, from the author of You're More Normal Than You Think.", hub_url).replace("../../assets", "../assets") + f"""<p class="crumb"><a href="{BASE}">The book</a> / Guides</p>
+hub = head("Guides: plain help for worry, comparing and the harsh voice",
+           "Plain, evidence-honest guides on the feelings almost everyone has, from the author of You're More Normal Than You Think.", hub_url,
+           hub_ld("Guides", hub_url, [(g["title"], f"{BASE}guides/{g['slug']}/") for g in guides])).replace("../../assets", "../assets") + f"""<p class="crumb"><a href="{BASE}">The book</a> / Guides</p>
 <h1>Guides</h1><p class="lede">Short, plain guides on the feelings almost everyone has. Each one links to the chapter of the book that goes further.</p>
 <ol class="list">{items}</ol>
 <div class="btns"><a class="btn btn1" href="{BUY}&utm_source=site&utm_medium=guides&utm_campaign=hub" rel="noopener">Get the book, $6.99</a><a class="btn btn2" href="{BASE}feelings/">The twelve feelings</a></div>""" + FORM + FOOT

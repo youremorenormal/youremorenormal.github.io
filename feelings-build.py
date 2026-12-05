@@ -4,6 +4,7 @@ import os, re, html
 
 BASE = "https://youremorenormal.com/"
 BUY = "https://ahsanrazabooks.gumroad.com/l/sdpapr?wanted=true"
+import json
 E = html.escape
 
 # slug, chapter title, page H1, feeling, what the chapter covers, exercise
@@ -69,6 +70,15 @@ P = [
   "why you feel lit up more brightly in your own head than anyone else sees you, and what to do with your hands in an empty room.",
   "Ten minutes: phone face down, then write what your hands did."),
 ]
+# The feelings pages are titled by chapter; the question each one answers belongs to the matching guide in search.
+CHAPTER_TOPIC = ["feeling behind everyone", "worrying at night", "asking everyone first", "days that look grey", "rejection and setbacks",
+                 "the harsh inner voice", "crying over small things", "feeling like a fraud", "the good in a day", "reaching out", "perfectionism", "feeling watched"]
+def chapter_title(i): return f"{P[i-1][1]}: Chapter {i}, on {CHAPTER_TOPIC[i-1]}"
+def chapter_desc(i): return f"{P[i-1][1]} is Chapter {i} of You're More Normal Than You Think, on {CHAPTER_TOPIC[i-1]}. What it covers, and one thing to try now."
+def chapter_h1(i): return f"Chapter {i}: {P[i-1][1]}"
+def hub_ld(name, url, items):  # CollectionPage + ItemList for the /feelings/ and /guides/ hubs
+    return '<script type="application/ld+json">' + json.dumps({"@context": "https://schema.org", "@type": "CollectionPage", "name": name, "url": url, "inLanguage": "en-GB",
+        "mainEntity": {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": k, "name": n, "url": u} for k, (n, u) in enumerate(items, 1)]}}) + "</script>"
 N = len(P)
 KW = [
  "feeling not normal, everyone else has it figured out, comparing yourself to others, social media comparison, self help book",
@@ -166,9 +176,8 @@ urls = [BASE + "feelings/"]
 for i, (slug, ch, h1, feel, covers, ex) in enumerate(P, 1):
     d = f"feelings/{slug}"; os.makedirs(d, exist_ok=True)
     url = f"{BASE}{d}/"; urls.append(url)
-    title = f"{h1} | You're More Normal Than You Think"
-    desc = f"{feel} Chapter {i} of You're More Normal Than You Think looks at {covers}"
-    desc = desc if len(desc) <= 300 else desc[:297].rsplit(" ", 1)[0] + "..."
+    q, h1 = h1, chapter_h1(i)  # the question stays in the text; titles go by chapter
+    title, desc = chapter_title(i), chapter_desc(i)
     prev = P[i - 2] if i > 1 else None
     nxt = P[i] if i < N else None
     ld = ('{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":['
@@ -178,13 +187,13 @@ for i, (slug, ch, h1, feel, covers, ex) in enumerate(P, 1):
     ld2 = ('{"@context":"https://schema.org","@type":"WebPage","name":"' + h1.replace('"', "'") + '","url":"' + url +
            '","inLanguage":"en-GB","author":{"@type":"Person","name":"Ahsan Raza"},"isPartOf":{"@type":"Book","name":"You\'re More Normal Than You Think","author":{"@type":"Person","name":"Ahsan Raza"}}}')
     extra = f'<meta name="keywords" content="{E(KW[i-1])}"><script type="application/ld+json">{ld}</script><script type="application/ld+json">{ld2}</script>'
-    pn = "<div class=\"pn\"><span>" + (f'<a href="../{prev[0]}/">&larr; {E(prev[2])}</a>' if prev else "") + "</span><span>" + (f'<a href="../{nxt[0]}/">{E(nxt[2])} &rarr;</a>' if nxt else "") + "</span></div>"
+    pn = "<div class=\"pn\"><span>" + (f'<a href="../{prev[0]}/">&larr; {E(chapter_h1(i - 1))}</a>' if prev else "") + "</span><span>" + (f'<a href="../{nxt[0]}/">{E(chapter_h1(i + 1))} &rarr;</a>' if nxt else "") + "</span></div>"
     body = f"""<p class="crumb"><a href="{BASE}">The book</a> / <a href="{BASE}feelings/">Twelve feelings</a> / Chapter {i}</p>
 <div class="cat"><b>Shelf {SHELF_OF[i][0]}</b> &middot; {E(SHELF_OF[i][1])} &middot; Chapter {i:02d} of 12</div>
 <h1>{E(h1)}</h1>
 <p class="lede">{E(feel)}</p>
 <h2>You are not the only one</h2>
-<p>This is one of the twelve feelings almost everyone has, and almost nobody mentions. It does not mean something is wrong with you.</p>
+<p>If you have ever asked yourself &ldquo;{E(q)}&rdquo;, you are in good company. This is one of the twelve feelings almost everyone has, and almost nobody mentions. It does not mean something is wrong with you.</p>
 <h2>What Chapter {i} does with it</h2>
 <p>Chapter {i} of <em>You&rsquo;re More Normal Than You Think</em> is called &ldquo;{E(ch)}&rdquo;. It looks at {E(covers)}</p>
 <div class="box"><b>Do this now</b>{E(ex)} Every chapter ends with something small like this, so you finish it in a few minutes.</div>
@@ -193,10 +202,10 @@ for i, (slug, ch, h1, feel, covers, ex) in enumerate(P, 1):
     open(f"{d}/index.html", "w", encoding="utf8").write(head(title, desc, url, extra) + body + FOOT)
 
 # hub
-hub_title = "Twelve feelings almost everyone has | You're More Normal Than You Think"
+hub_title = "Twelve feelings almost everyone has, one chapter each"
 hub_desc = "The worry at 2 a.m., the comparing, the harsh voice, the fear of being found out. Twelve common feelings, and what to do about each one."
-items = "".join(f'<li><a href="{s}/">{E(h)}</a><span>Chapter {i}: {E(c)}</span></li>' for i, (s, c, h, *_r) in enumerate(P, 1))
-hub = head(hub_title, hub_desc, BASE + "feelings/").replace("../../assets", "../assets") + f"""<p class="crumb"><a href="{BASE}">The book</a> / Twelve feelings</p>
+items = "".join(f'<li><a href="{s}/">{E(chapter_h1(i))}</a><span>{E(h)}</span></li>' for i, (s, c, h, *_r) in enumerate(P, 1))
+hub = head(hub_title, hub_desc, BASE + "feelings/", hub_ld(hub_title, BASE + "feelings/", [(chapter_h1(i), f"{BASE}feelings/{x[0]}/") for i, x in enumerate(P, 1)])).replace("../../assets", "../assets") + f"""<p class="crumb"><a href="{BASE}">The book</a> / Twelve feelings</p>
 <h1>Twelve feelings almost everyone has</h1><p class="lede">Pick the one that sounds like tonight. Each links to the chapter of the book that deals with it.</p>
 <ol class="list">{items}</ol>
 <div class="btns"><a class="btn btn1" href="{BUY}&utm_source=site&utm_medium=feelings&utm_campaign=hub" rel="noopener">Get the book, $6.99</a><a class="btn btn2" href="{BASE}read/">Read the first chapter free</a></div>""" + FORM + FOOT
