@@ -27,7 +27,7 @@ for s in re.split(r"\n## ", idx)[1:]:
             ents.append({"s": sit.replace("'", "’"), "g": go}); sit = None
         else: sit = para
     cats.append({"h": head.strip(), "e": ents})
-N = sum(len(c["e"]) for c in cats); assert N == 23 and len(cats) == 5, (N, len(cats))
+N = sum(len(c["e"]) for c in cats); assert N == 23 and len(cats) == 6, (N, len(cats))
 
 common = [
  ("The author wrote this book for the version of himself who was sure everyone else had it figured out.", "The author wrote this book for the version of himself who was sure everyone else had it worked out."),
