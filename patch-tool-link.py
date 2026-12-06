@@ -3,10 +3,10 @@
 import glob, os
 BOX = ('<div class="box tool-link"><b>Free tool</b>Mind busy at night? <a href="https://youremorenormal.com/tools/switch-off/">'
        'Take the two-minute overthinking quiz and empty your head onto a morning list</a>. No sign up.</div>')
-HOME = ('<section class="tool-link" style="max-width:720px;margin:48px auto;padding:0 20px"><p class="eyebrow">Free tool</p>'
+HOME = ('<section class="tool-link" style="max-width:720px;margin:64px auto;padding:0 20px;text-align:center"><p class="eyebrow">Free tool</p>'
         '<h2 style="margin-top:10px">Overthinking at night?</h2><p>Take the two-minute quiz to find out what kind of overthinker you are, '
         'then empty your head onto a list for the morning. Free, no sign up, and nothing leaves your browser.</p>'
-        '<p><a class="btn btn--ink" href="https://youremorenormal.com/tools/switch-off/">Try the switch-off tool</a></p></section>')
+        '<p style="margin-top:26px"><a class="btn btn--ink" href="https://youremorenormal.com/tools/switch-off/">Try the switch-off tool</a></p></section>')
 
 def patch(path, marker, block):
     s = open(path, encoding='utf8').read()
