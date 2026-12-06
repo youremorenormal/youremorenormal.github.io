@@ -3,10 +3,7 @@
 import glob, os
 BOX = ('<div class="box tool-link"><b>Free tool</b>Mind busy at night? <a href="https://youremorenormal.com/tools/switch-off/">'
        'Take the two-minute overthinking quiz and empty your head onto a morning list</a>. No sign up.</div>')
-HOME = ('<section class="tool-link" style="max-width:720px;margin:64px auto;padding:0 20px;text-align:center"><p class="eyebrow">Free tool</p>'
-        '<h2 style="margin-top:10px">Overthinking at night?</h2><p>Take the two-minute quiz to find out what kind of overthinker you are, '
-        'then empty your head onto a list for the morning. Free, no sign up, and nothing leaves your browser.</p>'
-        '<p style="margin-top:26px"><a class="btn btn--ink" href="https://youremorenormal.com/tools/switch-off/">Try the switch-off tool</a></p></section>')
+HOME = ('<section class="tool-link"><style>section.tool-link{padding:0 0 72px!important}.tl-card{display:grid;grid-template-columns:1fr auto;gap:24px 44px;align-items:center;padding:38px 44px;background:var(--card,#fffdfa);border:1px solid var(--rule,#ddd2c9);border-radius:14px;box-shadow:var(--lift,none);text-align:left}.tl-card h2{margin:10px 0 0;font-size:clamp(26px,3.2vw,36px);line-height:1.1}.tl-card p:not(.eyebrow){margin:12px 0 0;max-width:50ch;color:var(--ink-2,inherit)}@media (max-width:720px){.tl-card{grid-template-columns:1fr;padding:28px 22px}.tl-card .btn{width:100%}}</style><div class="wrap" style="max-width:920px"><div class="tl-card"><div><p class="eyebrow">Free tool</p><h2>Overthinking at night?</h2><p>Take the two-minute quiz to find out what kind of overthinker you are, then empty your head onto a list for the morning. Free, no sign up, and nothing leaves your browser.</p></div><a class="btn btn--ink" href="https://youremorenormal.com/tools/switch-off/">Try the switch-off tool</a></div></div></section>')
 
 def patch(path, marker, block):
     s = open(path, encoding='utf8').read()
