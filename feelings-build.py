@@ -34,7 +34,7 @@ P = [
   "You can tell it is bad news from the polite subject line, and the evening stretches out in front of you.",
   "what a setback actually is, how long you expect it to hurt, and a plan for the evening after something goes wrong.",
   "Two minutes: check your Worry log against what happened."),
- ("why-am-i-so-hard-on-myself", "Voice in Your Head",
+ ("why-am-i-so-hard-on-myself", "The Voice in Your Head",
   "Why am I so hard on myself?",
   "A line runs in your head that nobody else hears: typical, everyone else managed it.",
   "what that voice is doing, what constant comparison does to you, and talking to yourself by name.",
