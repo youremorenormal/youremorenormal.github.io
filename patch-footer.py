@@ -4,7 +4,7 @@ B = "https://youremorenormal.com/"
 SVG = ('<svg class="sf-mark" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="currentColor"/>'
        '<g fill="var(--paper,var(--bg,#f8f4f1))" opacity=".34"><rect x="6" y="6" width="8.5" height="8.5" rx="2.2"/><rect x="17.5" y="6" width="8.5" height="8.5" rx="2.2"/><rect x="6" y="17.5" width="8.5" height="8.5" rx="2.2"/></g>'
        '<rect x="17.5" y="17.5" width="8.5" height="8.5" rx="2.2" fill="#f2a23a"/></svg>')
-LINKS = [("Read chapter 1 free", "read/"), ("Ebook reader", "read/ebook/"), ("All twelve feelings", "feelings/"), ("Guides", "guides/"), ("Overthinking at night quiz", "tools/switch-off/"),
+LINKS = [("Read chapter 1 free", "read/"), ("Ebook reader", "read/ebook/"), ("All twelve feelings", "feelings/"), ("Guides", "guides/"), ("Overthinking at night quiz", "tools/switch-off/"), ("Free workbook", "workbook/"),
          ("About the author", "about/"), ("For reviewers and podcast hosts", "press/"), ("Privacy", "privacy/")]
 nav = "".join(f'<a href="{B}{u}">{t}</a>' for t, u in LINKS) + '<a href="mailto:hello@youremorenormal.com">Contact</a>'
 FOOT = ('<footer class="site-foot"><div class="sf-in">'

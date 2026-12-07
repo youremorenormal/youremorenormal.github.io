@@ -25,11 +25,14 @@ for p in glob.glob('guides/*/index.html'):
 
 # header menu on every page that has one
 T = '<a href="https://youremorenormal.com/tools/switch-off/">Overthinking at night quiz</a>'
+W = '<a href="https://youremorenormal.com/workbook/">Free workbook</a>'
 G = '<a href="https://youremorenormal.com/guides/">Guides</a>'
 for p in glob.glob('**/index.html', recursive=True):
-    s = open(p, encoding='utf8').read()
-    i = s.find('<div class="mega-f">')
-    if i < 0 or T in s[i:s.find('</div>', i)]:
-        continue
-    j = s.index(G, i) + len(G)
-    open(p, 'w', encoding='utf8').write(s[:j] + T + s[j:])
+    s = o = open(p, encoding='utf8').read()
+    for after, link in ((G, T), (T, W)):
+        i = s.find('<div class="mega-f">')
+        if i >= 0 and link not in s[i:s.find('</div>', i)]:
+            j = s.index(after, i) + len(after)
+            s = s[:j] + link + s[j:]
+    if s != o:
+        open(p, 'w', encoding='utf8').write(s)
