@@ -243,7 +243,7 @@ $('talk-form').addEventListener('submit', function (e) {
   /* keep the newest reply on screen above a phone keyboard */
   setTimeout(function () { dots.remove(); show(m); chips(m.chips); chat.lastChild.scrollIntoView({ block: 'nearest' }); busy = false; }, Math.min(900 + 25 * r.text.length, 3500));
 });
-$('say').addEventListener('keydown', function (e) { if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); $('talk-form').requestSubmit(); } });
+$('say').addEventListener('keydown', function (e) { if (e.key === 'Enter' && !e.shiftKey && !e.isComposing) { e.preventDefault(); $('talk-form').requestSubmit(); } });
 
 /* ---------- welcome back ---------- */
 var back = [];
