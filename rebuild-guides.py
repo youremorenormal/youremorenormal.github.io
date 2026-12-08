@@ -12,7 +12,7 @@ _keep = {f: open(f, "rb").read() for f in _g.glob("**/*.html", recursive=True) i
 # Patch only guide pages: re-patching old pages reorders their <style> blocks (harmless but noisy diffs).
 _real_glob = _g.glob
 _g.glob = lambda pat, *a, **k: [x for x in _real_glob(pat, *a, **k) if x.replace("\\", "/").startswith("guides/")]
-for _p in ("patch-viewer.py", "patch-form.py", "patch-form-style.py", "patch-logo.py", "patch-steps.py", "patch-nav.py", "patch-mobile.py", "patch-footer.py", "patch-buttons.py", "patch-overflow.py", "patch-tool-link.py"):
+for _p in ("patch-viewer.py", "patch-form.py", "patch-form-style.py", "patch-logo.py", "patch-steps.py", "patch-nav.py", "patch-mobile.py", "patch-footer.py", "patch-buttons.py", "patch-overflow.py", "patch-tool-link.py", "patch-analytics.py"):
     exec(open(_p, encoding="utf8").read())
 for _f, _b in _keep.items():
     open(_f, "wb").write(_b)
