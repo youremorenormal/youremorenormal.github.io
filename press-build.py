@@ -49,6 +49,7 @@ body = f"""<div class="press"><p class="crumb"><a href="{BASE}">The book</a> / F
 <dt>Formats</dt><dd>Ebook (EPUB and PDF), with a free printable workbook. A paperback is planned.</dd>
 <dt>Price</dt><dd>$6.99</dd></dl></div>
 <ul>{APPLE_LI}
+<li><a href="https://www.kobo.com/us/en/ebook/you-re-more-normal-than-you-think-1" rel="noopener">Kobo</a></li>
 <li><a href="{BUY}&utm_source=site&utm_medium=press" rel="noopener">Gumroad (EPUB, PDF and workbook)</a></li>
 <li>Free sample: <a href="{BASE}sample/Youre-More-Normal-Than-You-Think-free-sample.pdf">PDF</a> or <a href="{BASE}sample/Youre-More-Normal-Than-You-Think-free-sample.epub" download>EPUB</a></li><li><a href="{BASE}read/">Read the first chapter free</a></li></ul>
 <h2>A short description</h2>
